@@ -1,0 +1,13 @@
+.venv/
+.venv-train/
+.cache/
+__pycache__/
+*.py[cod]
+runtime/
+dataset/
+runs/
+检测结果/
+分割结果/
+06-食物分割-训练集/
+06-食物分割-测试集/
+*.zip

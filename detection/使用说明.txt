@@ -1,0 +1,37 @@
+﻿菜品检测 · Windows 64 位 CPU 版
+
+在 Windows 10/11 x64 的普通电脑上，把 ZIP 完整解压到有写入权限的文件夹再使用。
+包中自带 Python、OpenCV 和 ONNX Runtime。电脑使用 CPU 推理，日常使用可离线。
+
+开始使用
+1. 双击「运行图片示例.cmd」，查看预置餐盘的标注效果。
+2. 双击「打开图片或视频.cmd」，在弹出的文件窗口选择 JPG、PNG、MP4、AVI、MOV 等文件。
+3. 双击「摄像头实时检测.cmd」，使用摄像头 0。预览窗口中按 Q 或 Esc 退出。
+
+图片检测生成标注图片.jpg 和检测结果.json。
+视频检测生成标注视频.mp4、逐帧检测.jsonl 和视频信息.json。
+结果统一保存在包内「检测结果」文件夹，每次处理生成独立子目录。
+视频按帧输出，记录的时间由帧序号与源视频 FPS 计算。标注视频仅含画面，音轨保留在原视频中。
+摄像头直接显示识别画面。
+
+命令行用法
+在解压后的文件夹内，可执行：
+runtime\python.exe -B -X utf8 infer.py "D:\示例\餐盘.mp4"
+runtime\python.exe -B -X utf8 infer.py "D:\示例\照片.jpg" --preview
+runtime\python.exe -B -X utf8 infer.py --camera 1
+runtime\python.exe -B -X utf8 infer.py --demo
+
+默认置信度 0.25。测试新阈值时可添加 --conf 0.4。
+--output 可指定输出目录。命令行处理图片或视频默认只保存结果，添加 --preview 打开窗口。
+
+模型说明
+model/food_yolo26n.onnx 从训练好的 best.pt 导出，可检测同一画面里的多种菜品。
+类别顺序与中文名称保存在 model/classes.json，标注画面使用简短英文名，JSON 同时记录中文名。
+训练模型尺寸为 416。运行时等比缩放，按模型步长补边，并将框映射回原始画面。
+同一批 8 张测试图、置信度 0.25 下，与原 PyTorch 推理的类别及数量一致。
+仓库与许可证见 licenses 文件夹和模型元数据。上游源码：https://github.com/ultralytics/ultralytics
+
+遇到启动问题
+若提示缺少 MSVCP140.dll 或 Visual C++ 运行库，使用 Microsoft 官方的 x64 运行库：
+https://aka.ms/vs/17/release/vc_redist.x64.exe
+若摄像头打开失败，请检查 Windows 的相机访问权限，关闭正在使用摄像头的软件，再试不同的摄像头编号。

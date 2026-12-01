@@ -1,0 +1,8 @@
+ultralytics==8.4.211
+numpy==2.5.4
+opencv-python==5.0.0.93
+pillow==13.0.0
+pyyaml==6.0.3
+scipy==1.18.1
+polars==2.1.0
+matplotlib==3.11.2

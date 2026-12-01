@@ -1,0 +1,28 @@
+﻿菜品语义分割 · Windows 64 位 CPU 离线版
+
+把整个 ZIP 解压到可写目录后使用。包内附 Python、OpenCV 和 ONNX Runtime。
+支持 31 种菜品和背景，模型为 YOLO26n-sem 的训练后 ONNX。默认推理最长边为 512 像素。
+
+1. 双击「运行分割示例.cmd」，查看随包餐盘的分割结果。
+2. 双击「打开图片或视频.cmd」，选择图片或视频。结果保存在包内的「分割结果」文件夹。
+3. 双击「摄像头实时分割.cmd」打开摄像头，预览窗口中按 Q 或 Esc 退出。
+
+图片输出分割叠图、单通道像素类别图 PNG 和统计 JSON。
+视频输出带分割颜色的 MP4 和逐帧区域统计 JSONL。音轨留在原视频中。
+同一颜色代表同一菜品类别，区域统计按像素面积计算。
+英文图例和中文类别映射见 model/classes.json。像素类别图的数值直接对应其中的 id。
+
+本地训练使用 33 轮，最佳验证 mIoU 为 0.4347。
+交付模型以 512 输入在 8 张测试图上复测，mIoU 为 0.5369（含背景），
+30 种实际出现菜品的 mIoU 为 0.5224，
+像素准确率 0.9617。逐图与逐类结果见 测试评估.json。
+原始图片采样场景较少，验证集未覆盖所有菜品，测试结果以这 8 张餐盘图为限。
+
+命令提示符调用示例
+runtime\python.exe -B -X utf8 infer_semantic.py --demo
+runtime\python.exe -B -X utf8 infer_semantic.py "D:\示例\餐盘.mp4"
+runtime\python.exe -B -X utf8 infer_semantic.py --camera 1
+
+若电脑提示缺少 Microsoft Visual C++ 运行库，可以使用官方 x64 安装程序：
+https://aka.ms/vs/17/release/vc_redist.x64.exe
+上游模型源码：https://github.com/ultralytics/ultralytics

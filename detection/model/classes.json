@@ -1,0 +1,188 @@
+[
+  {
+    "id": 0,
+    "name": "roastlamb",
+    "display": "Roast lamb",
+    "label_zh": "烤羊肉"
+  },
+  {
+    "id": 1,
+    "name": "beeftomatocasserole",
+    "display": "Tomato beef",
+    "label_zh": "番茄炖牛肉"
+  },
+  {
+    "id": 2,
+    "name": "ham",
+    "display": "Ham",
+    "label_zh": "火腿"
+  },
+  {
+    "id": 3,
+    "name": "bean",
+    "display": "Beans",
+    "label_zh": "豆类"
+  },
+  {
+    "id": 4,
+    "name": "cucumber",
+    "display": "Cucumber",
+    "label_zh": "黄瓜"
+  },
+  {
+    "id": 5,
+    "name": "leaf",
+    "display": "Greens",
+    "label_zh": "叶菜"
+  },
+  {
+    "id": 6,
+    "name": "tomato",
+    "display": "Tomato",
+    "label_zh": "番茄"
+  },
+  {
+    "id": 7,
+    "name": "boiledrice",
+    "display": "Rice",
+    "label_zh": "米饭"
+  },
+  {
+    "id": 8,
+    "name": "beefmexicanmeatballs",
+    "display": "Beef meatballs",
+    "label_zh": "墨西哥牛肉丸"
+  },
+  {
+    "id": 9,
+    "name": "spinachandpumpkinrisotto",
+    "display": "Risotto",
+    "label_zh": "菠菜南瓜烩饭"
+  },
+  {
+    "id": 10,
+    "name": "bakedfish",
+    "display": "Baked fish",
+    "label_zh": "烤鱼"
+  },
+  {
+    "id": 11,
+    "name": "gravy",
+    "display": "Gravy",
+    "label_zh": "肉汁"
+  },
+  {
+    "id": 12,
+    "name": "zucchini",
+    "display": "Zucchini",
+    "label_zh": "西葫芦"
+  },
+  {
+    "id": 13,
+    "name": "pumpkin",
+    "display": "Pumpkin",
+    "label_zh": "南瓜"
+  },
+  {
+    "id": 14,
+    "name": "sandwich",
+    "display": "Sandwich",
+    "label_zh": "三明治"
+  },
+  {
+    "id": 15,
+    "name": "sidesalad",
+    "display": "Side salad",
+    "label_zh": "配菜沙拉"
+  },
+  {
+    "id": 16,
+    "name": "tartaresauce",
+    "display": "Tartare sauce",
+    "label_zh": "塔塔酱"
+  },
+  {
+    "id": 17,
+    "name": "jacketpotato",
+    "display": "Baked potato",
+    "label_zh": "带皮烤土豆"
+  },
+  {
+    "id": 18,
+    "name": "creamedpotato",
+    "display": "Mashed potato",
+    "label_zh": "土豆泥"
+  },
+  {
+    "id": 19,
+    "name": "bread",
+    "display": "Bread",
+    "label_zh": "面包"
+  },
+  {
+    "id": 20,
+    "name": "margarine",
+    "display": "Margarine",
+    "label_zh": "人造黄油"
+  },
+  {
+    "id": 21,
+    "name": "soup",
+    "display": "Soup",
+    "label_zh": "汤"
+  },
+  {
+    "id": 22,
+    "name": "cannedfruit",
+    "display": "Canned fruit",
+    "label_zh": "水果罐头"
+  },
+  {
+    "id": 23,
+    "name": "milk",
+    "display": "Milk",
+    "label_zh": "牛奶"
+  },
+  {
+    "id": 24,
+    "name": "vanillayogurt",
+    "display": "Vanilla yogurt",
+    "label_zh": "香草酸奶"
+  },
+  {
+    "id": 25,
+    "name": "jelly",
+    "display": "Jelly",
+    "label_zh": "果冻"
+  },
+  {
+    "id": 26,
+    "name": "custard",
+    "display": "Custard",
+    "label_zh": "蛋奶冻"
+  },
+  {
+    "id": 27,
+    "name": "lemonsponge",
+    "display": "Lemon sponge",
+    "label_zh": "柠檬海绵蛋糕"
+  },
+  {
+    "id": 28,
+    "name": "applejuice",
+    "display": "Apple juice",
+    "label_zh": "苹果汁"
+  },
+  {
+    "id": 29,
+    "name": "orangejuice",
+    "display": "Orange juice",
+    "label_zh": "橙汁"
+  },
+  {
+    "id": 30,
+    "name": "water",
+    "display": "Water",
+    "label_zh": "水"
+  }
+]
