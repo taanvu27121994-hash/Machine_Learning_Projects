@@ -6,8 +6,9 @@ YOLO2 餐盘多模型食物识别、透视矫正与营养分析 · 离线免安�
 
 【一键启动脚本】
 1. 1_一键运行示例_融合分割与营养分析.cmd
-   -> 自动对「示例测试图\4003a.jpg」运行：YOLO26n-sem v2 + YOLO26n-det v2 融合
-      + 餐盘 Homography 透视拉正 + 标准化面积(cm²)与热量/营养素估算，弹出可视化报告并保存至 pipeline_results/。
+   -> 自动对「示例测试图\4003a.jpg」运行：512 检测 + 640 语义分割 + 512 实例分割。
+      在分割有分歧的像素上使用训练好的融合模型，并用语义概率核验实例模型补出的检测框。
+      系统随后拉正餐盘透视，估算面积、热量和营养素，弹出可视化报告并保存至 pipeline_results/。
 
 2. 2_选择图片_融合透视与营养分析.cmd
    -> 弹窗选择任意餐盘图片（或直接把图片拖到该图标上），输出融合分割图、拉正俯视图与中文营养清单。
@@ -34,6 +35,14 @@ YOLO2 餐盘多模型食物识别、透视矫正与营养分析 · 离线免安�
 - detection/, semantic/, instance/, tools/ : 全部基线模型、推理脚本、训练源码与评测脚本
 
 【常见说明】
+- 入口 1 至 3 默认启用上述精度模式。如需比较原双模型配置，在 yolo2 目录执行：
+  runtime\python.exe -B -X utf8 pipeline\run_full_pipeline.py --demo --mode original --preview
+- 如需保留精度模式的分割轮廓，仅使用原检测与语义融合得到的框计数：
+  runtime\python.exe -B -X utf8 pipeline\run_full_pipeline.py --demo --conservative-count --preview
+- 训练好的融合模型位于 runs_v2/fusion/pixel_gate.xml。使用本项目原始数据重训与复测：
+  runtime\python.exe -B -X utf8 tools\train_pixel_fusion.py
+  runtime\python.exe -B -X utf8 tools\evaluate_precision.py --split validation --output pipeline_results/precision_validation.json
+  runtime\python.exe -B -X utf8 tools\evaluate_precision.py --split test --output pipeline_results/precision_test.json
 - 如需自定义餐盘物理尺寸（默认 42.0cm × 26.0cm），可在命令行中加参数：
   runtime\python.exe -B -X utf8 pipeline\run_full_pipeline.py --image 示例测试图\4003a.jpg --tray-width-cm 42 --tray-height-cm 26 --preview
 - 如需在 GPU 上重新训练 PyTorch 模型，请参考 TRAINING.md 与 requirements-training.txt。

@@ -92,13 +92,22 @@ class UnifiedFoodAnalyzer:
         det_conf: float = 0.25,
         sem_prob_thr: float = 0.42,
         tta: bool = True,
+        precision: bool = False,
+        sem_size: int | None = None,
+        recover_instances: bool = True,
     ):
         self.imgsz = imgsz
+        self.sem_size = sem_size if sem_size is not None else (640 if precision else imgsz)
         self.det_conf = det_conf
         self.sem_prob_thr = sem_prob_thr
         self.tta = tta
+        self.recover_instances = recover_instances
         self.sem_classes = json.loads(sem_classes_path.read_text(encoding="utf-8"))
         self.det_classes = json.loads(det_classes_path.read_text(encoding="utf-8"))
+        self.precision = None
+        if precision:
+            from precision_fusion import PrecisionFusion
+            self.precision = PrecisionFusion(self.sem_classes)
         self.db = load_nutrition_db()
 
         cfg = ort.SessionOptions()
@@ -114,9 +123,9 @@ class UnifiedFoodAnalyzer:
 
     def _run_sem_probs(self, frame: np.ndarray) -> np.ndarray:
         h, w = frame.shape[:2]
-        ratio = min(self.imgsz / h, self.imgsz / w)
+        ratio = min(self.sem_size / h, self.sem_size / w)
         sw, sh = max(1, round(w * ratio)), max(1, round(h * ratio))
-        pad_x, pad_y = (self.imgsz - sw) % 32, (self.imgsz - sh) % 32
+        pad_x, pad_y = (self.sem_size - sw) % 32, (self.sem_size - sh) % 32
         left, top = round(pad_x / 2 - 0.1), round(pad_y / 2 - 0.1)
         resized = cv2.resize(frame, (sw, sh), interpolation=cv2.INTER_LINEAR)
         padded = cv2.copyMakeBorder(resized, top, pad_y - top, left, pad_x - left, cv2.BORDER_CONSTANT, value=(114, 114, 114))
@@ -174,18 +183,27 @@ class UnifiedFoodAnalyzer:
                 })
         return dets
 
+    def semantic_probabilities(self, frame: np.ndarray) -> np.ndarray:
+        probs = self._run_sem_probs(frame)
+        if self.tta:
+            probs_f = self._run_sem_probs(cv2.flip(frame, 1))[:, :, ::-1]
+            probs = 0.5 * (probs + probs_f)
+        return probs
+
     def analyze_image(
         self,
         frame: np.ndarray,
         tray_width_cm: float | None = None,
         tray_height_cm: float | None = None,
     ) -> dict[str, Any]:
-        probs = self._run_sem_probs(frame)
-        if self.tta:
-            probs_f = self._run_sem_probs(cv2.flip(frame, 1))[:, :, ::-1]
-            probs = 0.5 * (probs + probs_f)
+        probs = self.semantic_probabilities(frame)
         dets = self._run_det(frame)
         fused_mask, fused_dets = fuse_det_and_sem(probs, dets, self.sem_classes, prob_threshold=self.sem_prob_thr)
+        if self.precision is not None:
+            instances, masks = self.precision.segmenter.predict(frame)
+            fused_mask = self.precision.refine(probs, fused_mask, instances, masks)
+            if self.recover_instances:
+                fused_dets = self.precision.confirm_instances(probs, fused_dets, instances, masks)
         rect = rectify_tray(frame, fused_mask, tray_class_id=32, out_w=480, out_h=300)
         nutrition = estimate_nutrition(rect.warped_mask, self.sem_classes, self.db, tray_width_cm, tray_height_cm)
         return {
@@ -477,12 +495,19 @@ def main():
     parser.add_argument("--preview", action="store_true", help="弹窗可视化预览分析结果")
     parser.add_argument("--sem-onnx", type=Path, default=DEFAULT_SEM_ONNX)
     parser.add_argument("--det-onnx", type=Path, default=DEFAULT_DET_ONNX)
+    parser.add_argument("--mode", choices=("precision", "original"),
+                        help="precision 使用训练后的融合模型；original 使用原 512 双模型配置")
+    parser.add_argument("--conservative-count", action="store_true", help="保留优化分割，计数时关闭实例补框")
     parser.add_argument("--output", type=Path, default=PROJECT / "pipeline_results")
     parser.add_argument("--tray-width-cm", type=float, default=None)
     parser.add_argument("--tray-height-cm", type=float, default=None)
     args = parser.parse_args()
 
-    analyzer = UnifiedFoodAnalyzer(sem_onnx=args.sem_onnx, det_onnx=args.det_onnx)
+    precision = args.mode == "precision" if args.mode else (
+        args.sem_onnx == DEFAULT_SEM_ONNX and args.det_onnx == DEFAULT_DET_ONNX
+    )
+    analyzer = UnifiedFoodAnalyzer(sem_onnx=args.sem_onnx, det_onnx=args.det_onnx, precision=precision,
+                                   recover_instances=not args.conservative_count)
     args.output.mkdir(parents=True, exist_ok=True)
 
     if args.progressive_ablation:

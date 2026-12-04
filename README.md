@@ -1,5 +1,32 @@
 # 菜品识别训练与推理
 
+## 餐盘融合推理（yolo2）
+
+默认模式同时运行长边 512 的目标检测、640 的语义分割和 512 的实例分割。两个分割模型对同一像素给出不同结果时，使用随机森林选择轮廓。它在已有的 11 个训练场景上学习，使用了 64,328 个分歧像素。计数时，语义概率支持且没有与已有框重复的实例可以补入检测结果。[融合代码](pipeline/precision_fusion.py) · [融合权重](runs_v2/fusion/pixel_gate.xml)
+
+在仓库根目录、已激活的 Python 3.13 环境中运行以下命令。演示使用仓库自带的餐盘图片，结果默认保存到 `pipeline_results/`。
+
+```powershell
+python -m pip install -r requirements.txt
+python -X utf8 pipeline/run_full_pipeline.py --demo --preview
+```
+
+使用自己的图片时，将 `--demo` 换为 `--image "餐盘.jpg"`。加 `--conservative-count` 可保留同样的分割轮廓并关闭实例补框。加 `--mode original` 可复现原演示的 512 双模型配置。
+
+| 指标 | 原演示 | 默认融合 | 融合＋保守计数 |
+| --- | ---: | ---: | ---: |
+| 验证集菜品 mIoU | 67.55% | 80.02% | 80.02% |
+| 验证集整盘计数全对 | 255/438 | 275/438 | 252/438 |
+| 测试集菜品 mIoU | 73.53% | 80.03% | 80.03% |
+| 测试集整盘计数全对 | 6/8 | 5/8 | 6/8 |
+| 测试集漏检 / 误检 | 3 / 2 | 2 / 2 | 3 / 1 |
+| 测试集 CPU 单图中位耗时（原评测） | 127.4 ms | 198.9 ms | 198.6 ms |
+| 测试集 CPU 单图中位耗时（发布前复测） | 392.4 ms | 782.2 ms | 781.1 ms |
+
+验证集的 438 张图来自 6 个场景，包含同场景变体。测试集有 8 张图。菜品 mIoU 是对有真值的菜品类别取平均，整盘计数全对要求每类份数都正确。耗时统计模型推理与掩码融合，不含透视矫正和界面绘制。默认模式在测试集中找回了一个漏检，但整盘计数全对的图片少了一张。测试集塔塔酱 IoU 仍为 0。[验证结果](pipeline_results/precision_validation.json) · [测试结果](pipeline_results/precision_test.json)
+
+## 单模型训练与推理
+
 | 方法 | 输出 | 训练入口 | ONNX 推理入口 |
 | --- | --- | --- | --- |
 | YOLO26n 目标检测 | 31 种菜品的矩形框、置信度和各类别数量 | [food_detector.py](detection/food_detector.py) | [infer.py](detection/infer.py) |
