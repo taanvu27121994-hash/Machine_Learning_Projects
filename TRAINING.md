@@ -1,5 +1,7 @@
 # 训练与导出
 
+本页说明检测与分割基线的训练和导出。当前 `yolo2` 分支的错检漏检复核、像素融合和三个 v2 基础模型见 [training 训练目录](training/README.md)。
+
 ## 环境
 
 原训练环境为 Windows x64、Python 3.13.5、Ultralytics 8.4.211、PyTorch 2.10.0+cu128、CUDA 12.8，GPU 为 RTX 4060 Laptop。已有兼容环境可直接使用它的 Python。新环境用以下命令。训练和推理各使用自己的虚拟环境，推理所需的 Python 和 OpenCV 版本记录在 requirements.txt 中。

@@ -41,8 +41,9 @@ EXTRA_CLASSES = [
     {"id": 33, "name": "cutlery", "display": "Cutlery", "original_id": 2, "label_zh": "餐具", "color_rgb": [200, 200, 200]},
 ]
 
-TRAIN_SCENES = {"1006a", "2003a", "3001a", "4001a", "5007a", "5011a", "6001a", "7004a", "8001a", "8005a", "8007a"}
-VAL_SCENES = {"1001a", "2001a", "4002a", "5001a", "6010a", "7001a"}
+_scene_split = json.loads((PROJECT / "training" / "scenes.json").read_text(encoding="utf-8"))
+TRAIN_SCENES = set(_scene_split["train"])
+VAL_SCENES = set(_scene_split["validation"])
 
 # Oversampling targets for Copy-Paste patch bank (food names)
 RARE_PRIORITY_WEIGHTS = {

@@ -2,6 +2,8 @@
 
 ## 餐盘融合推理（yolo2）
 
+重新训练局部菜品分类器和像素融合模型时，从 [training 训练目录](training/README.md) 开始。目录包含训练源码、场景划分、运行命令，以及三个 YOLO 模型的训练记录和权重入口。
+
 默认模式同时运行长边 512 的目标检测、640 的语义分割和 512 的实例分割。两个分割模型对同一像素给出不同结果时，使用随机森林选择轮廓。它在已有的 11 个训练场景上学习，使用了 64,328 个分歧像素。计数时，语义概率支持且没有与已有框重复的实例可以补入检测结果。[融合代码](pipeline/precision_fusion.py) · [融合权重](runs_v2/fusion/pixel_gate.xml)
 
 在仓库根目录、已激活的 Python 3.13 环境中运行以下命令。演示使用仓库自带的餐盘图片，结果默认保存到 `pipeline_results/`。
@@ -15,7 +17,7 @@ python -X utf8 pipeline/run_full_pipeline.py --demo --preview
 
 ### 本次更新：减少错检和漏检
 
-默认模式会裁出候选框，用随机森林根据颜色、纹理和形状复核低置信候选的菜名。训练素材全部取自原有 11 个训练场景，共 10,474 个菜品裁剪样本和 2,161 个背景裁剪样本。补框时还会检查新增掩码被已有同类框覆盖的比例，避免把同一份菜的碎片重复计数。[推理实现](pipeline/crop_review.py) · [训练脚本](tools/train_crop_review.py) · [模型权重](runs_v2/fusion/crop_classifier.xml)
+默认模式会裁出候选框，用随机森林根据颜色、纹理和形状复核低置信候选的菜名。训练素材全部取自原有 11 个训练场景，共 10,474 个菜品裁剪样本和 2,161 个背景裁剪样本。补框时还会检查新增掩码被已有同类框覆盖的比例，避免把同一份菜的碎片重复计数。[推理实现](pipeline/crop_review.py) · [训练脚本](training/train_crop_review.py) · [模型权重](runs_v2/fusion/crop_classifier.xml)
 
 对塔塔酱与人造黄油等已有的易混类别，默认模式还参考同盘其他菜品。至少有三种其他菜品得到可靠识别，且相近的训练菜单对候选类别给出一致判断时，系统才使用这条证据。补入新框还需要翻转图检测或实例分割提供位置支持。预览里的黄色“复核”框和结果 JSON 的 `review_method` 可用于检查改判。[识别示例](pipeline_results/crop_demo/7010a_report.jpg) · [逐框结果](pipeline_results/crop_demo/7010a_nutrition.json)
 

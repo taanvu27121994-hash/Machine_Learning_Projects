@@ -12,6 +12,7 @@ PROJECT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PROJECT / "pipeline"))
 from crop_review import (
     CropReviewer,
+    MODEL_PATH,
     remove_contained_additions,
     review_candidates,
     mirrored_proposals,
@@ -20,6 +21,7 @@ from crop_review import (
     contained_fraction,
 )
 from evaluate_precision import Metrics
+from precision_fusion import GATE_PATH, PrecisionFusion
 from prepare_enhanced_datasets import (
     DEFAULT_TRAIN,
     DEFAULT_TEST,
@@ -130,11 +132,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--split", choices=("selection", "validation", "test"), required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--original-train", type=Path, default=DEFAULT_TRAIN)
+    parser.add_argument("--original-test", type=Path, default=DEFAULT_TEST)
+    parser.add_argument("--crop-model", type=Path, default=MODEL_PATH)
+    parser.add_argument("--pixel-gate", type=Path, default=GATE_PATH)
     parser.add_argument("--vote", type=float, default=0.60)
     args = parser.parse_args()
     selection = args.split == "selection"
     test = args.split == "test"
-    root = DEFAULT_TEST if test else DEFAULT_TRAIN
+    root = args.original_test if test else args.original_train
     image_dir = root / ("XTest" if test else "XTrain")
     images = sorted(p for p in image_dir.iterdir() if p.suffix.lower() == ".jpg")
     if not test:
@@ -145,9 +151,9 @@ def main():
     gt_boxes = {k: v["labels"] for group in annotations["splits"].values() for k, v in group.items()}
     classes, remap = load_class_schema()
     names = [c["name"] for c in classes]
-    model = UnifiedFoodAnalyzer(precision=True, recover_instances=False)
-    gate = model.precision
-    reviewer = CropReviewer()
+    model = UnifiedFoodAnalyzer(sem_size=640)
+    gate = PrecisionFusion(model.sem_classes, args.pixel_gate)
+    reviewer = CropReviewer(args.crop_model)
     policies = sorted({0.45, args.vote, 0.75}) if selection else (args.vote,)
     scores = {}
     details = {}

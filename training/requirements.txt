@@ -1,0 +1,8 @@
+# Windows x64, CPython 3.13.13. Versions used to retrain and evaluate both forests.
+numpy==2.5.4
+opencv-python==4.13.0.92
+onnxruntime==1.26.0
+pillow==13.0.0
+flatbuffers==25.12.19
+packaging==26.4
+protobuf==7.36.2
