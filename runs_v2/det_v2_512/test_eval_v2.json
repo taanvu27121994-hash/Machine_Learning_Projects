@@ -1,0 +1,106 @@
+{
+  "best_pt": "C:\\Users\\xxr\\Desktop\\Machine_Learning_Projects\\runs_v2\\det_v2_512\\weights\\best.pt",
+  "pytorch_test_metrics": {
+    "metrics/precision(B)": 0.9490308018853111,
+    "metrics/recall(B)": 0.8891746474459119,
+    "metrics/mAP50(B)": 0.9601666666666667,
+    "metrics/mAP50-95(B)": 0.7909402777777778,
+    "fitness": 0.7909402777777778
+  },
+  "onnx_test_eval": {
+    "onnx": "C:\\Users\\xxr\\Desktop\\Machine_Learning_Projects\\runs_v2\\det_v2_512\\food_yolo26n_v2.onnx",
+    "imgsz": 512,
+    "conf": 0.25,
+    "tp": 55,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.9649,
+    "recall": 0.9483,
+    "f1": 0.9565,
+    "exact_count_images": "6/8",
+    "per_image": [
+      {
+        "image": "1005a.jpg",
+        "tp": 7,
+        "fp": 1,
+        "fn": 1,
+        "count_exact": false,
+        "missed": [
+          "custard"
+        ],
+        "extra": [
+          "bakedfish"
+        ]
+      },
+      {
+        "image": "2002a.jpg",
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "3004a.jpg",
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "4003a.jpg",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "5006a.jpg",
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "6004a.jpg",
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "7010a.jpg",
+        "tp": 7,
+        "fp": 1,
+        "fn": 2,
+        "count_exact": false,
+        "missed": [
+          "tartaresauce",
+          "custard"
+        ],
+        "extra": []
+      },
+      {
+        "image": "8006a.jpg",
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      }
+    ],
+    "zero_recall_classes": [
+      "tartaresauce"
+    ]
+  }
+}

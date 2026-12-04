@@ -1,0 +1,162 @@
+{
+  "homography": {
+    "method": "4edge_hull_huber",
+    "tray_aspect_ratio": 1.5806,
+    "quality_ok": true,
+    "warning": null
+  },
+  "detections": [
+    {
+      "class_id": 8,
+      "class_name": "beefmexicanmeatballs",
+      "label_zh": "墨西哥牛肉丸",
+      "confidence": 0.9617,
+      "box_xyxy": [
+        144.16,
+        97.87,
+        200.06,
+        157.07
+      ]
+    },
+    {
+      "class_id": 30,
+      "class_name": "water",
+      "label_zh": "水",
+      "confidence": 0.926,
+      "box_xyxy": [
+        228.49,
+        114.11,
+        341.65,
+        182.5
+      ]
+    },
+    {
+      "class_id": 7,
+      "class_name": "boiledrice",
+      "label_zh": "米饭",
+      "confidence": 0.9007,
+      "box_xyxy": [
+        91.07,
+        98.34,
+        138.28,
+        168.54
+      ]
+    },
+    {
+      "class_id": 12,
+      "class_name": "zucchini",
+      "label_zh": "西葫芦",
+      "confidence": 0.8449,
+      "box_xyxy": [
+        118.79,
+        93.5,
+        154.5,
+        139.18
+      ]
+    },
+    {
+      "class_id": 13,
+      "class_name": "pumpkin",
+      "label_zh": "南瓜",
+      "confidence": 0.786,
+      "box_xyxy": [
+        130.11,
+        134.43,
+        174.77,
+        176.45
+      ]
+    }
+  ],
+  "nutrition": {
+    "tray_calibration_cm": {
+      "width_cm": 42.0,
+      "height_cm": 26.0,
+      "area_cm2": 1092.0
+    },
+    "items": [
+      {
+        "class_id": 9,
+        "class_name": "beefmexicanmeatballs",
+        "label_zh": "墨西哥牛肉丸",
+        "geometry": "mound",
+        "method": "平面面积密度换算",
+        "rectified_pixels": 6449,
+        "tray_area_pct": 4.48,
+        "area_cm2": 48.9,
+        "estimated_weight_g": 130.1,
+        "kcal": 257.6,
+        "protein_g": 18.9,
+        "fat_g": 15.0,
+        "carbs_g": 11.1
+      },
+      {
+        "class_id": 8,
+        "class_name": "boiledrice",
+        "label_zh": "米饭",
+        "geometry": "mound",
+        "method": "平面面积密度换算",
+        "rectified_pixels": 6055,
+        "tray_area_pct": 4.2,
+        "area_cm2": 45.92,
+        "estimated_weight_g": 161.3,
+        "kcal": 209.7,
+        "protein_g": 4.4,
+        "fat_g": 0.5,
+        "carbs_g": 45.5
+      },
+      {
+        "class_id": 14,
+        "class_name": "pumpkin",
+        "label_zh": "南瓜",
+        "geometry": "mound",
+        "method": "平面面积密度换算",
+        "rectified_pixels": 3033,
+        "tray_area_pct": 2.11,
+        "area_cm2": 23.0,
+        "estimated_weight_g": 78.5,
+        "kcal": 20.4,
+        "protein_g": 0.8,
+        "fat_g": 0.1,
+        "carbs_g": 5.1
+      },
+      {
+        "class_id": 13,
+        "class_name": "zucchini",
+        "label_zh": "西葫芦",
+        "geometry": "flat",
+        "method": "平面面积密度换算",
+        "rectified_pixels": 2121,
+        "tray_area_pct": 1.47,
+        "area_cm2": 16.08,
+        "estimated_weight_g": 36.6,
+        "kcal": 6.2,
+        "protein_g": 0.4,
+        "fat_g": 0.1,
+        "carbs_g": 1.1
+      },
+      {
+        "class_id": 31,
+        "class_name": "water",
+        "label_zh": "水",
+        "geometry": "container",
+        "method": "容器折算(标准份×面积比)",
+        "rectified_pixels": 11447,
+        "tray_area_pct": 7.95,
+        "area_cm2": 86.81,
+        "estimated_weight_g": 376.5,
+        "kcal": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "carbs_g": 0.0
+      }
+    ],
+    "totals": {
+      "area_cm2": 220.7,
+      "weight_g": 783.0,
+      "kcal": 494.0,
+      "protein_g": 24.4,
+      "fat_g": 15.6,
+      "carbs_g": 62.8
+    }
+  }
+}

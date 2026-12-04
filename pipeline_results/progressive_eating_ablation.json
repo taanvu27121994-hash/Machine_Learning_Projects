@@ -1,0 +1,166 @@
+{
+  "summary": {
+    "eaten_0pct": {
+      "expected_remaining": 1.0,
+      "mean_sem_homography_area_ratio": 1.0,
+      "mean_sem_homography_kcal_ratio": 1.0,
+      "mean_det_bbox_area_ratio": 1.0,
+      "sem_homography_mae": 0.0,
+      "det_bbox_mae": 0.0
+    },
+    "eaten_25pct": {
+      "expected_remaining": 0.75,
+      "mean_sem_homography_area_ratio": 0.796,
+      "mean_sem_homography_kcal_ratio": 0.833,
+      "mean_det_bbox_area_ratio": 0.986,
+      "sem_homography_mae": 0.115,
+      "det_bbox_mae": 0.236
+    },
+    "eaten_50pct": {
+      "expected_remaining": 0.5,
+      "mean_sem_homography_area_ratio": 0.489,
+      "mean_sem_homography_kcal_ratio": 0.463,
+      "mean_det_bbox_area_ratio": 0.7,
+      "sem_homography_mae": 0.21,
+      "det_bbox_mae": 0.2
+    },
+    "eaten_75pct": {
+      "expected_remaining": 0.25,
+      "mean_sem_homography_area_ratio": 0.206,
+      "mean_sem_homography_kcal_ratio": 0.069,
+      "mean_det_bbox_area_ratio": 0.273,
+      "sem_homography_mae": 0.177,
+      "det_bbox_mae": 0.123
+    }
+  },
+  "records": [
+    {
+      "stem": "1005a",
+      "eaten_frac_gt": 0.0,
+      "expected_remaining_ratio": 1.0,
+      "sem_homography_area_ratio": 1.0,
+      "sem_homography_kcal_ratio": 1.0,
+      "det_bbox_area_ratio": 1.0
+    },
+    {
+      "stem": "1005a",
+      "eaten_frac_gt": 0.25,
+      "expected_remaining_ratio": 0.75,
+      "sem_homography_area_ratio": 0.904,
+      "sem_homography_kcal_ratio": 1.263,
+      "det_bbox_area_ratio": 0.978
+    },
+    {
+      "stem": "1005a",
+      "eaten_frac_gt": 0.5,
+      "expected_remaining_ratio": 0.5,
+      "sem_homography_area_ratio": 0.746,
+      "sem_homography_kcal_ratio": 1.169,
+      "det_bbox_area_ratio": 0.74
+    },
+    {
+      "stem": "1005a",
+      "eaten_frac_gt": 0.75,
+      "expected_remaining_ratio": 0.25,
+      "sem_homography_area_ratio": 0.095,
+      "sem_homography_kcal_ratio": 0.069,
+      "det_bbox_area_ratio": 0.315
+    },
+    {
+      "stem": "2002a",
+      "eaten_frac_gt": 0.0,
+      "expected_remaining_ratio": 1.0,
+      "sem_homography_area_ratio": 1.0,
+      "sem_homography_kcal_ratio": 1.0,
+      "det_bbox_area_ratio": 1.0
+    },
+    {
+      "stem": "2002a",
+      "eaten_frac_gt": 0.25,
+      "expected_remaining_ratio": 0.75,
+      "sem_homography_area_ratio": 0.655,
+      "sem_homography_kcal_ratio": 0.594,
+      "det_bbox_area_ratio": 0.991
+    },
+    {
+      "stem": "2002a",
+      "eaten_frac_gt": 0.5,
+      "expected_remaining_ratio": 0.5,
+      "sem_homography_area_ratio": 0.256,
+      "sem_homography_kcal_ratio": 0.17,
+      "det_bbox_area_ratio": 0.534
+    },
+    {
+      "stem": "2002a",
+      "eaten_frac_gt": 0.75,
+      "expected_remaining_ratio": 0.25,
+      "sem_homography_area_ratio": 0.05,
+      "sem_homography_kcal_ratio": 0.04,
+      "det_bbox_area_ratio": 0.21
+    },
+    {
+      "stem": "4003a",
+      "eaten_frac_gt": 0.0,
+      "expected_remaining_ratio": 1.0,
+      "sem_homography_area_ratio": 1.0,
+      "sem_homography_kcal_ratio": 1.0,
+      "det_bbox_area_ratio": 1.0
+    },
+    {
+      "stem": "4003a",
+      "eaten_frac_gt": 0.25,
+      "expected_remaining_ratio": 0.75,
+      "sem_homography_area_ratio": 0.918,
+      "sem_homography_kcal_ratio": 0.849,
+      "det_bbox_area_ratio": 0.991
+    },
+    {
+      "stem": "4003a",
+      "eaten_frac_gt": 0.5,
+      "expected_remaining_ratio": 0.5,
+      "sem_homography_area_ratio": 0.653,
+      "sem_homography_kcal_ratio": 0.301,
+      "det_bbox_area_ratio": 0.644
+    },
+    {
+      "stem": "4003a",
+      "eaten_frac_gt": 0.75,
+      "expected_remaining_ratio": 0.25,
+      "sem_homography_area_ratio": 0.516,
+      "sem_homography_kcal_ratio": 0.124,
+      "det_bbox_area_ratio": 0.476
+    },
+    {
+      "stem": "8006a",
+      "eaten_frac_gt": 0.0,
+      "expected_remaining_ratio": 1.0,
+      "sem_homography_area_ratio": 1.0,
+      "sem_homography_kcal_ratio": 1.0,
+      "det_bbox_area_ratio": 1.0
+    },
+    {
+      "stem": "8006a",
+      "eaten_frac_gt": 0.25,
+      "expected_remaining_ratio": 0.75,
+      "sem_homography_area_ratio": 0.707,
+      "sem_homography_kcal_ratio": 0.627,
+      "det_bbox_area_ratio": 0.985
+    },
+    {
+      "stem": "8006a",
+      "eaten_frac_gt": 0.5,
+      "expected_remaining_ratio": 0.5,
+      "sem_homography_area_ratio": 0.302,
+      "sem_homography_kcal_ratio": 0.211,
+      "det_bbox_area_ratio": 0.883
+    },
+    {
+      "stem": "8006a",
+      "eaten_frac_gt": 0.75,
+      "expected_remaining_ratio": 0.25,
+      "sem_homography_area_ratio": 0.162,
+      "sem_homography_kcal_ratio": 0.042,
+      "det_bbox_area_ratio": 0.09
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+[
+  {
+    "id": 0,
+    "name": "background",
+    "display": "Background",
+    "original_id": 0,
+    "label_zh": "背景",
+    "color_rgb": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": 1,
+    "name": "roastlamb",
+    "display": "Roast lamb",
+    "original_id": 7,
+    "label_zh": "烤羊肉",
+    "color_rgb": [
+      65,
+      119,
+      250
+    ]
+  },
+  {
+    "id": 2,
+    "name": "beeftomatocasserole",
+    "display": "Tomato beef",
+    "original_id": 8,
+    "label_zh": "番茄炖牛肉",
+    "color_rgb": [
+      173,
+      250,
+      65
+    ]
+  },
+  {
+    "id": 3,
+    "name": "ham",
+    "display": "Ham",
+    "original_id": 9,
+    "label_zh": "火腿",
+    "color_rgb": [
+      250,
+      65,
+      227
+    ]
+  },
+  {
+    "id": 4,
+    "name": "bean",
+    "display": "Beans",
+    "original_id": 10,
+    "label_zh": "豆类",
+    "color_rgb": [
+      65,
+      250,
+      219
+    ]
+  },
+  {
+    "id": 5,
+    "name": "cucumber",
+    "display": "Cucumber",
+    "original_id": 11,
+    "label_zh": "黄瓜",
+    "color_rgb": [
+      250,
+      165,
+      65
+    ]
+  },
+  {
+    "id": 6,
+    "name": "leaf",
+    "display": "Greens",
+    "original_id": 12,
+    "label_zh": "叶菜",
+    "color_rgb": [
+      111,
+      65,
+      250
+    ]
+  },
+  {
+    "id": 7,
+    "name": "tomato",
+    "display": "Tomato",
+    "original_id": 13,
+    "label_zh": "番茄",
+    "color_rgb": [
+      73,
+      250,
+      65
+    ]
+  },
+  {
+    "id": 8,
+    "name": "boiledrice",
+    "display": "Rice",
+    "original_id": 14,
+    "label_zh": "米饭",
+    "color_rgb": [
+      250,
+      65,
+      127
+    ]
+  },
+  {
+    "id": 9,
+    "name": "beefmexicanmeatballs",
+    "display": "Beef meatballs",
+    "original_id": 15,
+    "label_zh": "墨西哥牛肉丸",
+    "color_rgb": [
+      65,
+      181,
+      250
+    ]
+  },
+  {
+    "id": 10,
+    "name": "spinachandpumpkinrisotto",
+    "display": "Risotto",
+    "original_id": 16,
+    "label_zh": "菠菜南瓜烩饭",
+    "color_rgb": [
+      235,
+      250,
+      65
+    ]
+  },
+  {
+    "id": 11,
+    "name": "bakedfish",
+    "display": "Baked fish",
+    "original_id": 17,
+    "label_zh": "烤鱼",
+    "color_rgb": [
+      211,
+      65,
+      250
+    ]
+  },
+  {
+    "id": 12,
+    "name": "gravy",
+    "display": "Gravy",
+    "original_id": 18,
+    "label_zh": "肉汁",
+    "color_rgb": [
+      65,
+      250,
+      157
+    ]
+  },
+  {
+    "id": 13,
+    "name": "zucchini",
+    "display": "Zucchini",
+    "original_id": 19,
+    "label_zh": "西葫芦",
+    "color_rgb": [
+      250,
+      103,
+      65
+    ]
+  },
+  {
+    "id": 14,
+    "name": "pumpkin",
+    "display": "Pumpkin",
+    "original_id": 22,
+    "label_zh": "南瓜",
+    "color_rgb": [
+      65,
+      81,
+      250
+    ]
+  },
+  {
+    "id": 15,
+    "name": "sandwich",
+    "display": "Sandwich",
+    "original_id": 24,
+    "label_zh": "三明治",
+    "color_rgb": [
+      135,
+      250,
+      65
+    ]
+  },
+  {
+    "id": 16,
+    "name": "sidesalad",
+    "display": "Side salad",
+    "original_id": 25,
+    "label_zh": "配菜沙拉",
+    "color_rgb": [
+      250,
+      65,
+      189
+    ]
+  },
+  {
+    "id": 17,
+    "name": "tartaresauce",
+    "display": "Tartare sauce",
+    "original_id": 26,
+    "label_zh": "塔塔酱",
+    "color_rgb": [
+      65,
+      243,
+      250
+    ]
+  },
+  {
+    "id": 18,
+    "name": "jacketpotato",
+    "display": "Baked potato",
+    "original_id": 27,
+    "label_zh": "带皮烤土豆",
+    "color_rgb": [
+      250,
+      203,
+      65
+    ]
+  },
+  {
+    "id": 19,
+    "name": "creamedpotato",
+    "display": "Mashed potato",
+    "original_id": 28,
+    "label_zh": "土豆泥",
+    "color_rgb": [
+      149,
+      65,
+      250
+    ]
+  },
+  {
+    "id": 20,
+    "name": "bread",
+    "display": "Bread",
+    "original_id": 29,
+    "label_zh": "面包",
+    "color_rgb": [
+      65,
+      250,
+      95
+    ]
+  },
+  {
+    "id": 21,
+    "name": "margarine",
+    "display": "Margarine",
+    "original_id": 30,
+    "label_zh": "人造黄油",
+    "color_rgb": [
+      250,
+      65,
+      89
+    ]
+  },
+  {
+    "id": 22,
+    "name": "soup",
+    "display": "Soup",
+    "original_id": 31,
+    "label_zh": "汤",
+    "color_rgb": [
+      65,
+      143,
+      250
+    ]
+  },
+  {
+    "id": 23,
+    "name": "cannedfruit",
+    "display": "Canned fruit",
+    "original_id": 33,
+    "label_zh": "水果罐头",
+    "color_rgb": [
+      197,
+      250,
+      65
+    ]
+  },
+  {
+    "id": 24,
+    "name": "milk",
+    "display": "Milk",
+    "original_id": 34,
+    "label_zh": "牛奶",
+    "color_rgb": [
+      249,
+      65,
+      250
+    ]
+  },
+  {
+    "id": 25,
+    "name": "vanillayogurt",
+    "display": "Vanilla yogurt",
+    "original_id": 35,
+    "label_zh": "香草酸奶",
+    "color_rgb": [
+      65,
+      250,
+      195
+    ]
+  },
+  {
+    "id": 26,
+    "name": "jelly",
+    "display": "Jelly",
+    "original_id": 36,
+    "label_zh": "果冻",
+    "color_rgb": [
+      250,
+      141,
+      65
+    ]
+  },
+  {
+    "id": 27,
+    "name": "custard",
+    "display": "Custard",
+    "original_id": 37,
+    "label_zh": "蛋奶冻",
+    "color_rgb": [
+      87,
+      65,
+      250
+    ]
+  },
+  {
+    "id": 28,
+    "name": "lemonsponge",
+    "display": "Lemon sponge",
+    "original_id": 38,
+    "label_zh": "柠檬海绵蛋糕",
+    "color_rgb": [
+      96,
+      250,
+      65
+    ]
+  },
+  {
+    "id": 29,
+    "name": "applejuice",
+    "display": "Apple juice",
+    "original_id": 40,
+    "label_zh": "苹果汁",
+    "color_rgb": [
+      250,
+      65,
+      150
+    ]
+  },
+  {
+    "id": 30,
+    "name": "orangejuice",
+    "display": "Orange juice",
+    "original_id": 41,
+    "label_zh": "橙汁",
+    "color_rgb": [
+      65,
+      204,
+      250
+    ]
+  },
+  {
+    "id": 31,
+    "name": "water",
+    "display": "Water",
+    "original_id": 42,
+    "label_zh": "水",
+    "color_rgb": [
+      250,
+      241,
+      65
+    ]
+  },
+  {
+    "id": 32,
+    "name": "tray",
+    "display": "Tray",
+    "original_id": 1,
+    "label_zh": "餐盘",
+    "color_rgb": [
+      128,
+      128,
+      128
+    ]
+  },
+  {
+    "id": 33,
+    "name": "cutlery",
+    "display": "Cutlery",
+    "original_id": 2,
+    "label_zh": "餐具",
+    "color_rgb": [
+      200,
+      200,
+      200
+    ]
+  }
+]

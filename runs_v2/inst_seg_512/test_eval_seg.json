@@ -1,0 +1,82 @@
+{
+  "best_pt": "C:\\Users\\xxr\\Desktop\\Machine_Learning_Projects\\runs_v2\\inst_seg_512\\weights\\best.pt",
+  "box_and_mask_test_metrics": {
+    "metrics/precision(B)": 0.9644565931251111,
+    "metrics/recall(B)": 0.778435634886815,
+    "metrics/mAP50(B)": 0.8898055555555558,
+    "metrics/mAP50-95(B)": 0.7456183333333333,
+    "metrics/precision(M)": 0.9046847390966661,
+    "metrics/recall(M)": 0.8174539197106956,
+    "metrics/mAP50(M)": 0.9119166666666668,
+    "metrics/mAP50-95(M)": 0.7038502546296297,
+    "fitness": 1.449468587962963
+  },
+  "food_mean_iou_30": 0.799538843437643,
+  "per_class_food_iou": {
+    "roastlamb": 0.6627,
+    "beeftomatocasserole": 0.9429,
+    "ham": 0.8315,
+    "bean": 0.7963,
+    "cucumber": 0.0,
+    "leaf": 0.8342,
+    "tomato": 0.7475,
+    "boiledrice": 0.8262,
+    "beefmexicanmeatballs": 0.9175,
+    "spinachandpumpkinrisotto": 0.9209,
+    "bakedfish": 0.8307,
+    "gravy": 0.8275,
+    "zucchini": 0.8973,
+    "pumpkin": 0.9049,
+    "sandwich": 0.9047,
+    "sidesalad": 0.6231,
+    "tartaresauce": 0.0,
+    "jacketpotato": 0.9162,
+    "creamedpotato": 0.8951,
+    "bread": 0.9099,
+    "margarine": 0.8406,
+    "soup": 0.9358,
+    "cannedfruit": 0.9131,
+    "milk": 0.8864,
+    "vanillayogurt": 0.9012,
+    "jelly": 0.8954,
+    "custard": 0.6877,
+    "lemonsponge": null,
+    "applejuice": 0.926,
+    "orangejuice": 0.9331,
+    "water": 0.8779
+  },
+  "images": [
+    {
+      "image": "1005a.jpg",
+      "instances": 7
+    },
+    {
+      "image": "2002a.jpg",
+      "instances": 7
+    },
+    {
+      "image": "3004a.jpg",
+      "instances": 10
+    },
+    {
+      "image": "4003a.jpg",
+      "instances": 5
+    },
+    {
+      "image": "5006a.jpg",
+      "instances": 4
+    },
+    {
+      "image": "6004a.jpg",
+      "instances": 8
+    },
+    {
+      "image": "7010a.jpg",
+      "instances": 9
+    },
+    {
+      "image": "8006a.jpg",
+      "instances": 7
+    }
+  ]
+}

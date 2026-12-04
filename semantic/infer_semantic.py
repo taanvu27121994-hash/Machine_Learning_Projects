@@ -17,6 +17,10 @@ import onnxruntime as ort
 
 
 ROOT = Path(__file__).resolve().parent
+MODEL_V2 = ROOT.parent / "runs_v2" / "sem_v2_512" / "food_yolo26n_sem_v2_uint8.onnx"
+MODEL_V1 = ROOT / "model" / "food_yolo26n_sem.onnx"
+CLASSES_34 = ROOT.parent / "datasets_v2" / "semantic_34" / "classes.json"
+CLASSES_32 = ROOT / "model" / "classes.json"
 IMAGE_FORMATS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 VIDEO_FORMATS = {".mp4", ".avi", ".mov", ".mkv", ".wmv", ".m4v", ".mpeg", ".mpg"}
 TITLE = "Food semantic segmentation  |  Q / Esc"
@@ -24,16 +28,27 @@ MAX_SIDE = 512
 STRIDE = 32
 
 
+def _default_model_and_classes(model, classes):
+    if model is None:
+        model = MODEL_V2 if MODEL_V2.is_file() else MODEL_V1
+    if classes is None:
+        if Path(model).name.startswith("food_yolo26n_sem_v2") and CLASSES_34.is_file():
+            classes = CLASSES_34
+        else:
+            classes = CLASSES_32
+    return Path(model), Path(classes)
+
+
 class Segmenter:
     def __init__(self, model=None, classes=None):
-        self.classes = json.loads((classes or ROOT / "model" / "classes.json").read_text(encoding="utf-8"))
+        model, classes = _default_model_and_classes(model, classes)
+        self.classes = json.loads(classes.read_text(encoding="utf-8"))
         if [item["id"] for item in self.classes] != list(range(len(self.classes))) or self.classes[0]["name"] != "background":
             raise ValueError("类别表必须从背景 0 开始，且编号连续。")
         self.colors = np.asarray([item["color_rgb"][::-1] for item in self.classes], dtype=np.uint8)
         settings = ort.SessionOptions()
         settings.intra_op_num_threads = max(1, min(os.cpu_count() or 1, 4))
-        self.session = ort.InferenceSession(str(model or ROOT / "model" / "food_yolo26n_sem.onnx"),
-                                            sess_options=settings, providers=["CPUExecutionProvider"])
+        self.session = ort.InferenceSession(str(model), sess_options=settings, providers=["CPUExecutionProvider"])
         inputs = self.session.get_inputs()
         if len(inputs) != 1 or len(inputs[0].shape) != 4 or inputs[0].shape[1] != 3:
             raise ValueError("ONNX 模型输入应为 RGB 图像张量。")
@@ -257,10 +272,11 @@ def pick_media():
     import tkinter as tk
     from tkinter import filedialog
 
-    tcl = ROOT / "runtime" / "tcl"
-    if tcl.is_dir():
-        os.environ.setdefault("TCL_LIBRARY", str(tcl / "tcl8.6"))
-        os.environ.setdefault("TK_LIBRARY", str(tcl / "tk8.6"))
+    for tcl in (ROOT / "runtime" / "tcl", ROOT.parent / "runtime" / "tcl"):
+        if tcl.is_dir():
+            os.environ.setdefault("TCL_LIBRARY", str(tcl / "tcl8.6"))
+            os.environ.setdefault("TK_LIBRARY", str(tcl / "tk8.6"))
+            break
     window = tk.Tk()
     window.withdraw()
     try:
@@ -277,6 +293,8 @@ def pick_media():
 def main():
     parser = argparse.ArgumentParser(description="菜品语义分割。支持图片、视频及摄像头。")
     parser.add_argument("source", nargs="?", type=Path)
+    parser.add_argument("--model", type=Path, default=None)
+    parser.add_argument("--classes", type=Path, default=None)
     parser.add_argument("--demo", action="store_true")
     parser.add_argument("--camera", type=int)
     parser.add_argument("--output", type=Path, default=ROOT / "分割结果")
@@ -289,7 +307,7 @@ def main():
     if args.frames < 0 or (args.camera is not None and args.camera < 0):
         parser.error("帧数和摄像头编号须为非负整数。")
     if args.camera is not None:
-        process_camera(Segmenter(), args.camera, args.frames, preview=not args.headless)
+        process_camera(Segmenter(args.model, args.classes), args.camera, args.frames, preview=not args.headless)
         return
     source = ROOT / "示例" / "餐盘.jpg" if args.demo else args.source or pick_media()
     if source is None:
@@ -299,7 +317,7 @@ def main():
     if suffix not in IMAGE_FORMATS | VIDEO_FORMATS:
         parser.error(f"不支持的媒体格式 {source.suffix}")
     handler = process_image if suffix in IMAGE_FORMATS else process_video
-    handler(Segmenter(), source, args.output.resolve(), args.preview)
+    handler(Segmenter(args.model, args.classes), source, args.output.resolve(), args.preview)
 
 
 if __name__ == "__main__":

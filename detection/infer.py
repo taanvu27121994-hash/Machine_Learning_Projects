@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import ast
 from collections import Counter
 from datetime import datetime
 import json
@@ -18,7 +19,9 @@ import onnxruntime as ort
 
 
 ROOT = Path(__file__).resolve().parent
-MODEL = ROOT / "model" / "food_yolo26n.onnx"
+MODEL_V2 = ROOT.parent / "runs_v2" / "det_v2_512" / "food_yolo26n_v2.onnx"
+MODEL_V1 = ROOT / "model" / "food_yolo26n.onnx"
+MODEL = MODEL_V2 if MODEL_V2.is_file() else MODEL_V1
 LABELS = ROOT / "model" / "classes.json"
 IMAGE_EXT = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 VIDEO_EXT = {".mp4", ".avi", ".mov", ".mkv", ".m4v", ".wmv", ".mpg", ".mpeg"}
@@ -27,19 +30,34 @@ COLORS = ((83, 208, 250), (119, 211, 98), (242, 156, 86), (190, 118, 231),
           (159, 220, 255), (227, 170, 145), (135, 126, 249), (209, 221, 97))
 
 
+def _infer_imgsz(session: ort.InferenceSession, default: int = 416) -> int:
+    meta = session.get_modelmeta().custom_metadata_map
+    raw = meta.get("imgsz")
+    if raw:
+        try:
+            vals = ast.literal_eval(raw)
+            if isinstance(vals, (list, tuple)) and vals:
+                return int(max(vals))
+            return int(vals)
+        except (ValueError, SyntaxError, TypeError):
+            pass
+    return default
+
+
 class Detector:
-    def __init__(self, confidence):
+    def __init__(self, confidence, model_path=None):
         self.confidence = confidence
         self.names = json.loads(LABELS.read_text(encoding="utf-8"))
         cfg = ort.SessionOptions()
         cfg.intra_op_num_threads = min(4, os.cpu_count() or 1)
-        self.session = ort.InferenceSession(str(MODEL), sess_options=cfg,
+        chosen = Path(model_path) if model_path is not None else MODEL
+        self.session = ort.InferenceSession(str(chosen), sess_options=cfg,
                                             providers=["CPUExecutionProvider"])
         inputs = self.session.get_inputs()
         if len(inputs) != 1 or len(inputs[0].shape) != 4 or inputs[0].shape[1] != 3:
             raise ValueError("模型输入尺寸或格式不兼容。")
         self.input_name = inputs[0].name
-        self.size = 416
+        self.size = _infer_imgsz(self.session, default=512 if chosen.name.endswith("_v2.onnx") else 416)
 
     def predict(self, frame):
         height, width = frame.shape[:2]
@@ -279,10 +297,11 @@ def choose_file():
     import tkinter as tk
     from tkinter import filedialog
 
-    runtime_tcl = ROOT / "runtime" / "tcl"
-    if runtime_tcl.is_dir():
-        os.environ.setdefault("TCL_LIBRARY", str(runtime_tcl / "tcl8.6"))
-        os.environ.setdefault("TK_LIBRARY", str(runtime_tcl / "tk8.6"))
+    for runtime_tcl in (ROOT / "runtime" / "tcl", ROOT.parent / "runtime" / "tcl"):
+        if runtime_tcl.is_dir():
+            os.environ.setdefault("TCL_LIBRARY", str(runtime_tcl / "tcl8.6"))
+            os.environ.setdefault("TK_LIBRARY", str(runtime_tcl / "tk8.6"))
+            break
     root = tk.Tk()
     root.withdraw()
     try:
@@ -299,8 +318,9 @@ def choose_file():
 def main():
     parser = argparse.ArgumentParser(description="菜品目标检测，支持图片、视频和摄像头。")
     parser.add_argument("source", nargs="?", type=Path, help="图片或视频路径")
-    parser.add_argument("--camera", type=int, help="摄像头编号，通常为 0")
+    parser.add_argument("--model", type=Path, default=None, help="自定义 ONNX 模型路径")
     parser.add_argument("--demo", action="store_true", help="检测随包示例图片")
+    parser.add_argument("--camera", type=int, help="摄像头编号，通常为 0")
     parser.add_argument("--conf", type=float, default=0.25, help="检测置信度，默认 0.25")
     parser.add_argument("--output", type=Path, default=ROOT / "检测结果", help="输出目录")
     parser.add_argument("--preview", action="store_true", help="显示图片或视频检测窗口")
@@ -312,7 +332,7 @@ def main():
     if not 0 <= args.conf <= 1 or args.frames < 0 or (args.camera is not None and args.camera < 0):
         parser.error("置信度须为 0 至 1，摄像头编号和帧数须为非负整数。")
     if args.camera is not None:
-        webcam(Detector(args.conf), args.camera, args.frames, preview=not args.headless)
+        webcam(Detector(args.conf, args.model), args.camera, args.frames, preview=not args.headless)
         return
     source = args.source
     if args.demo:
@@ -325,7 +345,7 @@ def main():
     handler = image_inference if source.suffix.lower() in IMAGE_EXT else video_inference
     if source.suffix.lower() not in IMAGE_EXT | VIDEO_EXT:
         parser.error(f"不支持的文件格式：{source.suffix}")
-    handler(Detector(args.conf), source, args.output.resolve(), args.preview)
+    handler(Detector(args.conf, args.model), source, args.output.resolve(), args.preview)
 
 
 if __name__ == "__main__":

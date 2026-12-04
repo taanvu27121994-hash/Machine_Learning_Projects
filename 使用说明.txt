@@ -1,0 +1,41 @@
+YOLO2 餐盘多模型食物识别、透视矫正与营养分析 · 离线免安装版
+================================================================
+
+本压缩包已内置完整 Windows x64 便携式 Python 3.13 运行环境（runtime/）与全部最新训练模型，
+解压到任意可写目录后，**无需安装 Python 或额外依赖库，直接双击即可运行**（CPU 离线可用）。
+
+【一键启动脚本】
+1. 1_一键运行示例_融合分割与营养分析.cmd
+   -> 自动对「示例测试图\4003a.jpg」运行：YOLO26n-sem v2 + YOLO26n-det v2 融合
+      + 餐盘 Homography 透视拉正 + 标准化面积(cm²)与热量/营养素估算，弹出可视化报告并保存至 pipeline_results/。
+
+2. 2_选择图片_融合透视与营养分析.cmd
+   -> 弹窗选择任意餐盘图片（或直接把图片拖到该图标上），输出融合分割图、拉正俯视图与中文营养清单。
+
+3. 3_餐前餐后对比_计算净摄入.cmd
+   -> 依次选择【餐前】和【餐后】餐盘照片，基于 Homography 对齐计算实际吃掉的克重与摄入热量。
+
+4. 4_目标检测v2_选图或视频.cmd
+   -> 使用最新 512 尺度 YOLO26n-det v2（runs_v2/det_v2_512/food_yolo26n_v2.onnx），弹窗选图片或视频识别。
+
+5. 5_语义分割v2_选图或视频.cmd
+   -> 使用最新 512 尺度 34 类 YOLO26n-sem v2（runs_v2/sem_v2_512/food_yolo26n_sem_v2_uint8.onnx，含餐盘/餐具）。
+
+6. 6_实例分割YOLO26n-seg_一键示例.cmd / 7_实例分割YOLO26n-seg_选图或视频.cmd
+   -> 使用新训练的 YOLO26n-seg 实例分割（runs_v2/inst_seg_512/food_yolo26n_seg.onnx，支持重叠菜品实例分离与计数）。
+
+【压缩包内所有模型权重与文件说明】
+- runs_v2/sem_v2_512/     : 34类语义分割 v2（best.pt + logits.onnx + uint8.onnx + 测试评估与训练日志）
+- runs_v2/det_v2_512/     : 31类目标检测 v2（best.pt + food_yolo26n_v2.onnx + 测试评估与训练日志）
+- runs_v2/inst_seg_512/   : 31类实例分割（best.pt + food_yolo26n_seg.onnx + 测试评估与训练日志）
+- pipeline/               : Homography 透视矫正、Det↔Sem 双向融合与 nutrition_db.json 营养数据库
+- 示例测试图/             : 8 张未参与训练的官方测试集餐盘图片（1005a.jpg ~ 8006a.jpg）
+- pipeline_results/       : 已生成好的全量对比评测数据 benchmark_summary.json 及可视化报告图
+- detection/, semantic/, instance/, tools/ : 全部基线模型、推理脚本、训练源码与评测脚本
+
+【常见说明】
+- 如需自定义餐盘物理尺寸（默认 42.0cm × 26.0cm），可在命令行中加参数：
+  runtime\python.exe -B -X utf8 pipeline\run_full_pipeline.py --image 示例测试图\4003a.jpg --tray-width-cm 42 --tray-height-cm 26 --preview
+- 如需在 GPU 上重新训练 PyTorch 模型，请参考 TRAINING.md 与 requirements-training.txt。
+- 若极少数精简版 Windows 提示缺少 MSVCP140.dll，可安装微软官方 VC++ x64 运行库：
+  https://aka.ms/vs/17/release/vc_redist.x64.exe

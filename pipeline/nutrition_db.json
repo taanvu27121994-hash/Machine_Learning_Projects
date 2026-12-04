@@ -1,0 +1,43 @@
+{
+  "tray_reference": {
+    "name": "Standard Hospital Meal Tray",
+    "width_cm": 42.0,
+    "height_cm": 26.0,
+    "area_cm2": 1092.0,
+    "canonical_px_w": 480,
+    "canonical_px_h": 300
+  },
+  "foods": {
+    "roastlamb": {"label_zh": "烤羊肉", "geometry": "flat", "std_area_cm2": 23.7, "std_serving_g": 85.0, "per_100g": {"kcal": 258, "protein_g": 25.0, "fat_g": 17.0, "carbs_g": 0.0}},
+    "beeftomatocasserole": {"label_zh": "番茄炖牛肉", "geometry": "mound", "std_area_cm2": 56.8, "std_serving_g": 135.0, "per_100g": {"kcal": 142, "protein_g": 13.5, "fat_g": 6.8, "carbs_g": 6.2}},
+    "ham": {"label_zh": "火腿", "geometry": "flat", "std_area_cm2": 49.7, "std_serving_g": 60.0, "per_100g": {"kcal": 145, "protein_g": 19.5, "fat_g": 6.0, "carbs_g": 1.5}},
+    "bean": {"label_zh": "豆类", "geometry": "mound", "std_area_cm2": 16.3, "std_serving_g": 45.0, "per_100g": {"kcal": 115, "protein_g": 7.5, "fat_g": 0.6, "carbs_g": 20.5}},
+    "cucumber": {"label_zh": "黄瓜", "geometry": "flat", "std_area_cm2": 5.5, "std_serving_g": 25.0, "per_100g": {"kcal": 15, "protein_g": 0.7, "fat_g": 0.1, "carbs_g": 3.6}},
+    "leaf": {"label_zh": "叶菜", "geometry": "flat", "std_area_cm2": 46.3, "std_serving_g": 35.0, "per_100g": {"kcal": 17, "protein_g": 1.4, "fat_g": 0.2, "carbs_g": 3.0}},
+    "tomato": {"label_zh": "番茄", "geometry": "mound", "std_area_cm2": 4.3, "std_serving_g": 30.0, "per_100g": {"kcal": 18, "protein_g": 0.9, "fat_g": 0.2, "carbs_g": 3.9}},
+    "boiledrice": {"label_zh": "米饭", "geometry": "mound", "std_area_cm2": 37.0, "std_serving_g": 130.0, "per_100g": {"kcal": 130, "protein_g": 2.7, "fat_g": 0.3, "carbs_g": 28.2}},
+    "beefmexicanmeatballs": {"label_zh": "墨西哥牛肉丸", "geometry": "mound", "std_area_cm2": 45.1, "std_serving_g": 120.0, "per_100g": {"kcal": 198, "protein_g": 14.5, "fat_g": 11.5, "carbs_g": 8.5}},
+    "spinachandpumpkinrisotto": {"label_zh": "菠菜南瓜烩饭", "geometry": "mound", "std_area_cm2": 38.8, "std_serving_g": 150.0, "per_100g": {"kcal": 125, "protein_g": 3.8, "fat_g": 3.4, "carbs_g": 19.6}},
+    "bakedfish": {"label_zh": "烤鱼", "geometry": "flat", "std_area_cm2": 25.1, "std_serving_g": 95.0, "per_100g": {"kcal": 138, "protein_g": 21.0, "fat_g": 5.2, "carbs_g": 1.2}},
+    "gravy": {"label_zh": "肉汁", "geometry": "flat", "std_area_cm2": 56.7, "std_serving_g": 50.0, "per_100g": {"kcal": 48, "protein_g": 1.5, "fat_g": 2.1, "carbs_g": 5.8}},
+    "zucchini": {"label_zh": "西葫芦", "geometry": "flat", "std_area_cm2": 22.0, "std_serving_g": 50.0, "per_100g": {"kcal": 17, "protein_g": 1.2, "fat_g": 0.3, "carbs_g": 3.1}},
+    "pumpkin": {"label_zh": "南瓜", "geometry": "mound", "std_area_cm2": 20.5, "std_serving_g": 70.0, "per_100g": {"kcal": 26, "protein_g": 1.0, "fat_g": 0.1, "carbs_g": 6.5}},
+    "sandwich": {"label_zh": "三明治", "geometry": "mound", "std_area_cm2": 79.6, "std_serving_g": 140.0, "per_100g": {"kcal": 225, "protein_g": 10.5, "fat_g": 8.2, "carbs_g": 26.8}},
+    "sidesalad": {"label_zh": "配菜沙拉", "geometry": "container", "std_area_cm2": 59.5, "std_serving_g": 80.0, "per_100g": {"kcal": 24, "protein_g": 1.2, "fat_g": 0.3, "carbs_g": 4.5}},
+    "tartaresauce": {"label_zh": "塔塔酱", "geometry": "flat", "std_area_cm2": 13.1, "std_serving_g": 20.0, "per_100g": {"kcal": 385, "protein_g": 1.0, "fat_g": 38.0, "carbs_g": 9.5}},
+    "jacketpotato": {"label_zh": "带皮烤土豆", "geometry": "mound", "std_area_cm2": 14.0, "std_serving_g": 95.0, "per_100g": {"kcal": 93, "protein_g": 2.5, "fat_g": 0.1, "carbs_g": 21.2}},
+    "creamedpotato": {"label_zh": "土豆泥", "geometry": "mound", "std_area_cm2": 17.3, "std_serving_g": 95.0, "per_100g": {"kcal": 98, "protein_g": 2.0, "fat_g": 3.6, "carbs_g": 15.0}},
+    "bread": {"label_zh": "面包", "geometry": "flat", "std_area_cm2": 62.5, "std_serving_g": 60.0, "per_100g": {"kcal": 265, "protein_g": 9.0, "fat_g": 3.2, "carbs_g": 49.0}},
+    "margarine": {"label_zh": "人造黄油", "geometry": "flat", "std_area_cm2": 12.1, "std_serving_g": 10.0, "per_100g": {"kcal": 717, "protein_g": 0.2, "fat_g": 80.7, "carbs_g": 0.7}},
+    "soup": {"label_zh": "汤", "geometry": "container", "std_area_cm2": 48.6, "std_serving_g": 180.0, "per_100g": {"kcal": 48, "protein_g": 1.8, "fat_g": 1.8, "carbs_g": 6.2}},
+    "cannedfruit": {"label_zh": "水果罐头", "geometry": "container", "std_area_cm2": 39.2, "std_serving_g": 110.0, "per_100g": {"kcal": 58, "protein_g": 0.4, "fat_g": 0.1, "carbs_g": 14.5}},
+    "milk": {"label_zh": "牛奶", "geometry": "container", "std_area_cm2": 32.4, "std_serving_g": 150.0, "per_100g": {"kcal": 61, "protein_g": 3.2, "fat_g": 3.3, "carbs_g": 4.8}},
+    "vanillayogurt": {"label_zh": "香草酸奶", "geometry": "container", "std_area_cm2": 26.6, "std_serving_g": 110.0, "per_100g": {"kcal": 94, "protein_g": 4.2, "fat_g": 2.6, "carbs_g": 13.5}},
+    "jelly": {"label_zh": "果冻", "geometry": "container", "std_area_cm2": 32.5, "std_serving_g": 110.0, "per_100g": {"kcal": 62, "protein_g": 1.2, "fat_g": 0.0, "carbs_g": 14.3}},
+    "custard": {"label_zh": "蛋奶冻", "geometry": "container", "std_area_cm2": 29.9, "std_serving_g": 110.0, "per_100g": {"kcal": 106, "protein_g": 3.4, "fat_g": 3.2, "carbs_g": 15.8}},
+    "lemonsponge": {"label_zh": "柠檬海绵蛋糕", "geometry": "mound", "std_area_cm2": 23.0, "std_serving_g": 55.0, "per_100g": {"kcal": 335, "protein_g": 5.2, "fat_g": 14.0, "carbs_g": 47.0}},
+    "applejuice": {"label_zh": "苹果汁", "geometry": "container", "std_area_cm2": 32.3, "std_serving_g": 110.0, "per_100g": {"kcal": 46, "protein_g": 0.1, "fat_g": 0.1, "carbs_g": 11.3}},
+    "orangejuice": {"label_zh": "橙汁", "geometry": "container", "std_area_cm2": 31.3, "std_serving_g": 110.0, "per_100g": {"kcal": 45, "protein_g": 0.7, "fat_g": 0.2, "carbs_g": 10.4}},
+    "water": {"label_zh": "水", "geometry": "container", "std_area_cm2": 80.7, "std_serving_g": 350.0, "per_100g": {"kcal": 0, "protein_g": 0.0, "fat_g": 0.0, "carbs_g": 0.0}}
+  }
+}

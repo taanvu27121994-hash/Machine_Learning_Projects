@@ -1,0 +1,574 @@
+{
+  "baseline_semantic": {
+    "food_mean_iou": 0.5224,
+    "zero_iou_classes": [
+      "cucumber",
+      "tartaresauce",
+      "tomato",
+      "vanillayogurt"
+    ]
+  },
+  "baseline_detection_onnx": {
+    "onnx": "C:\\Users\\xxr\\Desktop\\Machine_Learning_Projects\\detection\\model\\food_yolo26n.onnx",
+    "imgsz": 416,
+    "conf": 0.25,
+    "tp": 53,
+    "fp": 2,
+    "fn": 5,
+    "precision": 0.9636,
+    "recall": 0.9138,
+    "f1": 0.9381,
+    "exact_count_images": "5/8",
+    "per_image": [
+      {
+        "image": "1005a.jpg",
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "2002a.jpg",
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "3004a.jpg",
+        "tp": 9,
+        "fp": 1,
+        "fn": 1,
+        "count_exact": false,
+        "missed": [
+          "cucumber"
+        ],
+        "extra": [
+          "jelly"
+        ]
+      },
+      {
+        "image": "4003a.jpg",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "5006a.jpg",
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "6004a.jpg",
+        "tp": 7,
+        "fp": 0,
+        "fn": 1,
+        "count_exact": false,
+        "missed": [
+          "vanillayogurt"
+        ],
+        "extra": []
+      },
+      {
+        "image": "7010a.jpg",
+        "tp": 6,
+        "fp": 1,
+        "fn": 3,
+        "count_exact": false,
+        "missed": [
+          "tartaresauce",
+          "margarine",
+          "custard"
+        ],
+        "extra": [
+          "sandwich"
+        ]
+      },
+      {
+        "image": "8006a.jpg",
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      }
+    ],
+    "zero_recall_classes": [
+      "cucumber",
+      "tartaresauce",
+      "vanillayogurt"
+    ]
+  },
+  "improved_semantic_raw": {
+    "onnx": "C:\\Users\\xxr\\Desktop\\Machine_Learning_Projects\\runs_v2\\sem_v2_512\\food_yolo26n_sem_v2_logits.onnx",
+    "max_side": 512,
+    "prob_threshold": 0.0,
+    "tta": false,
+    "food_mean_iou_vs_baseline_0.5224": 0.6838,
+    "evaluated_food_classes": 30,
+    "all_34_mean_iou": 0.7013,
+    "all_34_pixel_accuracy": 0.9606,
+    "tray_iou": 0.9191,
+    "cutlery_iou": 0.7294,
+    "food_iou": {
+      "background": 0.9821,
+      "roastlamb": 0.4686,
+      "beeftomatocasserole": 0.914,
+      "ham": 0.8203,
+      "bean": 0.5838,
+      "cucumber": 0.5368,
+      "leaf": 0.7369,
+      "tomato": 0.3589,
+      "boiledrice": 0.8091,
+      "beefmexicanmeatballs": 0.8296,
+      "spinachandpumpkinrisotto": 0.8788,
+      "bakedfish": 0.6702,
+      "gravy": 0.7256,
+      "zucchini": 0.8043,
+      "pumpkin": 0.8453,
+      "sandwich": 0.8519,
+      "sidesalad": 0.0,
+      "tartaresauce": 0.0,
+      "jacketpotato": 0.8671,
+      "creamedpotato": 0.6313,
+      "bread": 0.7582,
+      "margarine": 0.6419,
+      "soup": 0.8875,
+      "cannedfruit": 0.3596,
+      "milk": 0.8357,
+      "vanillayogurt": 0.7535,
+      "jelly": 0.7369,
+      "custard": 0.7888,
+      "lemonsponge": null,
+      "applejuice": 0.7966,
+      "orangejuice": 0.817,
+      "water": 0.8047
+    },
+    "images": [
+      {
+        "image": "1005a.jpg",
+        "food_mean_iou": 0.7545,
+        "pixel_accuracy_34": 0.9639
+      },
+      {
+        "image": "2002a.jpg",
+        "food_mean_iou": 0.8766,
+        "pixel_accuracy_34": 0.9763
+      },
+      {
+        "image": "3004a.jpg",
+        "food_mean_iou": 0.7292,
+        "pixel_accuracy_34": 0.95
+      },
+      {
+        "image": "4003a.jpg",
+        "food_mean_iou": 0.7977,
+        "pixel_accuracy_34": 0.9712
+      },
+      {
+        "image": "5006a.jpg",
+        "food_mean_iou": 0.6525,
+        "pixel_accuracy_34": 0.9437
+      },
+      {
+        "image": "6004a.jpg",
+        "food_mean_iou": 0.8406,
+        "pixel_accuracy_34": 0.955
+      },
+      {
+        "image": "7010a.jpg",
+        "food_mean_iou": 0.61,
+        "pixel_accuracy_34": 0.9506
+      },
+      {
+        "image": "8006a.jpg",
+        "food_mean_iou": 0.8527,
+        "pixel_accuracy_34": 0.974
+      }
+    ]
+  },
+  "improved_semantic_tta_thr": {
+    "onnx": "C:\\Users\\xxr\\Desktop\\Machine_Learning_Projects\\runs_v2\\sem_v2_512\\food_yolo26n_sem_v2_logits.onnx",
+    "max_side": 512,
+    "prob_threshold": 0.42,
+    "tta": true,
+    "food_mean_iou_vs_baseline_0.5224": 0.6918,
+    "evaluated_food_classes": 30,
+    "all_34_mean_iou": 0.7088,
+    "all_34_pixel_accuracy": 0.9606,
+    "tray_iou": 0.9251,
+    "cutlery_iou": 0.739,
+    "food_iou": {
+      "background": 0.9796,
+      "roastlamb": 0.4643,
+      "beeftomatocasserole": 0.9199,
+      "ham": 0.8503,
+      "bean": 0.7432,
+      "cucumber": 0.2299,
+      "leaf": 0.8238,
+      "tomato": 0.4163,
+      "boiledrice": 0.8373,
+      "beefmexicanmeatballs": 0.8473,
+      "spinachandpumpkinrisotto": 0.8819,
+      "bakedfish": 0.7783,
+      "gravy": 0.6946,
+      "zucchini": 0.8287,
+      "pumpkin": 0.8453,
+      "sandwich": 0.8889,
+      "sidesalad": 0.0,
+      "tartaresauce": 0.0,
+      "jacketpotato": 0.8411,
+      "creamedpotato": 0.6974,
+      "bread": 0.795,
+      "margarine": 0.684,
+      "soup": 0.8987,
+      "cannedfruit": 0.2603,
+      "milk": 0.7815,
+      "vanillayogurt": 0.8022,
+      "jelly": 0.7159,
+      "custard": 0.7695,
+      "lemonsponge": null,
+      "applejuice": 0.8271,
+      "orangejuice": 0.8559,
+      "water": 0.7747
+    },
+    "images": [
+      {
+        "image": "1005a.jpg",
+        "food_mean_iou": 0.7319,
+        "pixel_accuracy_34": 0.9623
+      },
+      {
+        "image": "2002a.jpg",
+        "food_mean_iou": 0.8735,
+        "pixel_accuracy_34": 0.9756
+      },
+      {
+        "image": "3004a.jpg",
+        "food_mean_iou": 0.706,
+        "pixel_accuracy_34": 0.9464
+      },
+      {
+        "image": "4003a.jpg",
+        "food_mean_iou": 0.8181,
+        "pixel_accuracy_34": 0.9741
+      },
+      {
+        "image": "5006a.jpg",
+        "food_mean_iou": 0.6503,
+        "pixel_accuracy_34": 0.9447
+      },
+      {
+        "image": "6004a.jpg",
+        "food_mean_iou": 0.8461,
+        "pixel_accuracy_34": 0.9556
+      },
+      {
+        "image": "7010a.jpg",
+        "food_mean_iou": 0.5862,
+        "pixel_accuracy_34": 0.9506
+      },
+      {
+        "image": "8006a.jpg",
+        "food_mean_iou": 0.8654,
+        "pixel_accuracy_34": 0.9757
+      }
+    ]
+  },
+  "improved_detection_onnx": {
+    "onnx": "C:\\Users\\xxr\\Desktop\\Machine_Learning_Projects\\runs_v2\\det_v2_512\\food_yolo26n_v2.onnx",
+    "imgsz": 512,
+    "conf": 0.25,
+    "tp": 55,
+    "fp": 2,
+    "fn": 3,
+    "precision": 0.9649,
+    "recall": 0.9483,
+    "f1": 0.9565,
+    "exact_count_images": "6/8",
+    "per_image": [
+      {
+        "image": "1005a.jpg",
+        "tp": 7,
+        "fp": 1,
+        "fn": 1,
+        "count_exact": false,
+        "missed": [
+          "custard"
+        ],
+        "extra": [
+          "bakedfish"
+        ]
+      },
+      {
+        "image": "2002a.jpg",
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "3004a.jpg",
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "4003a.jpg",
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "5006a.jpg",
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "6004a.jpg",
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      },
+      {
+        "image": "7010a.jpg",
+        "tp": 7,
+        "fp": 1,
+        "fn": 2,
+        "count_exact": false,
+        "missed": [
+          "tartaresauce",
+          "custard"
+        ],
+        "extra": []
+      },
+      {
+        "image": "8006a.jpg",
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "count_exact": true,
+        "missed": [],
+        "extra": []
+      }
+    ],
+    "zero_recall_classes": [
+      "tartaresauce"
+    ]
+  },
+  "new_instance_seg_yolo26n_seg": {
+    "best_pt": "C:\\Users\\xxr\\Desktop\\Machine_Learning_Projects\\runs_v2\\inst_seg_512\\weights\\best.pt",
+    "box_and_mask_test_metrics": {
+      "metrics/precision(B)": 0.9644565931251111,
+      "metrics/recall(B)": 0.778435634886815,
+      "metrics/mAP50(B)": 0.8898055555555558,
+      "metrics/mAP50-95(B)": 0.7456183333333333,
+      "metrics/precision(M)": 0.9046847390966661,
+      "metrics/recall(M)": 0.8174539197106956,
+      "metrics/mAP50(M)": 0.9119166666666668,
+      "metrics/mAP50-95(M)": 0.7038502546296297,
+      "fitness": 1.449468587962963
+    },
+    "food_mean_iou_30": 0.799538843437643,
+    "per_class_food_iou": {
+      "roastlamb": 0.6627,
+      "beeftomatocasserole": 0.9429,
+      "ham": 0.8315,
+      "bean": 0.7963,
+      "cucumber": 0.0,
+      "leaf": 0.8342,
+      "tomato": 0.7475,
+      "boiledrice": 0.8262,
+      "beefmexicanmeatballs": 0.9175,
+      "spinachandpumpkinrisotto": 0.9209,
+      "bakedfish": 0.8307,
+      "gravy": 0.8275,
+      "zucchini": 0.8973,
+      "pumpkin": 0.9049,
+      "sandwich": 0.9047,
+      "sidesalad": 0.6231,
+      "tartaresauce": 0.0,
+      "jacketpotato": 0.9162,
+      "creamedpotato": 0.8951,
+      "bread": 0.9099,
+      "margarine": 0.8406,
+      "soup": 0.9358,
+      "cannedfruit": 0.9131,
+      "milk": 0.8864,
+      "vanillayogurt": 0.9012,
+      "jelly": 0.8954,
+      "custard": 0.6877,
+      "lemonsponge": null,
+      "applejuice": 0.926,
+      "orangejuice": 0.9331,
+      "water": 0.8779
+    },
+    "images": [
+      {
+        "image": "1005a.jpg",
+        "instances": 7
+      },
+      {
+        "image": "2002a.jpg",
+        "instances": 7
+      },
+      {
+        "image": "3004a.jpg",
+        "instances": 10
+      },
+      {
+        "image": "4003a.jpg",
+        "instances": 5
+      },
+      {
+        "image": "5006a.jpg",
+        "instances": 4
+      },
+      {
+        "image": "6004a.jpg",
+        "instances": 8
+      },
+      {
+        "image": "7010a.jpg",
+        "instances": 9
+      },
+      {
+        "image": "8006a.jpg",
+        "instances": 7
+      }
+    ]
+  },
+  "fused_det_plus_sem": {
+    "fused_food_mean_iou": 0.7353,
+    "fused_34_mean_iou": 0.7479,
+    "fused_food_iou_by_class": {
+      "roastlamb": 0.4643,
+      "beeftomatocasserole": 0.9199,
+      "ham": 0.8503,
+      "bean": 0.7432,
+      "cucumber": 0.2299,
+      "leaf": 0.8238,
+      "tomato": 0.5861,
+      "boiledrice": 0.8373,
+      "beefmexicanmeatballs": 0.8473,
+      "spinachandpumpkinrisotto": 0.8819,
+      "bakedfish": 0.7824,
+      "gravy": 0.6946,
+      "zucchini": 0.8287,
+      "pumpkin": 0.8453,
+      "sandwich": 0.8891,
+      "sidesalad": 0.7294,
+      "tartaresauce": 0.0,
+      "jacketpotato": 0.8411,
+      "creamedpotato": 0.7236,
+      "bread": 0.795,
+      "margarine": 0.7105,
+      "soup": 0.9078,
+      "cannedfruit": 0.6731,
+      "milk": 0.8033,
+      "vanillayogurt": 0.8022,
+      "jelly": 0.7159,
+      "custard": 0.6772,
+      "lemonsponge": null,
+      "applejuice": 0.8271,
+      "orangejuice": 0.8559,
+      "water": 0.774
+    },
+    "fused_det_tp": 55,
+    "fused_det_fp": 2,
+    "fused_det_fn": 3,
+    "fused_det_precision": 0.9649,
+    "fused_det_recall": 0.9483,
+    "fused_det_f1": 0.9565,
+    "fused_det_exact_count_images": "6/8"
+  },
+  "homography_viewpoint_stability": {
+    "val_2d_rotations": {
+      "1001a": {
+        "frames_tested": 10,
+        "quality_ok_rects": 10,
+        "mean_tray_aspect_ratio": 1.5642,
+        "std_tray_aspect_ratio": 0.0073,
+        "mean_raw_area_cv": 0.0869,
+        "mean_rectified_area_cv": 0.0885
+      },
+      "7001a": {
+        "frames_tested": 10,
+        "quality_ok_rects": 10,
+        "mean_tray_aspect_ratio": 1.5529,
+        "std_tray_aspect_ratio": 0.0076,
+        "mean_raw_area_cv": 0.1112,
+        "mean_rectified_area_cv": 0.1146
+      }
+    },
+    "test_3d_projective_6views": {
+      "total_views_evaluated": 48,
+      "quality_ok_rects": 47,
+      "mean_tray_aspect_ratio": 1.6825,
+      "std_tray_aspect_ratio": 0.1427,
+      "mean_raw_pixel_area_cv": 0.4925,
+      "mean_homography_cm2_area_cv": 0.3581
+    }
+  },
+  "progressive_eating_ablation": {
+    "eaten_0pct": {
+      "expected_remaining": 1.0,
+      "mean_sem_homography_area_ratio": 1.0,
+      "mean_sem_homography_kcal_ratio": 1.0,
+      "mean_det_bbox_area_ratio": 1.0,
+      "sem_homography_mae": 0.0,
+      "det_bbox_mae": 0.0
+    },
+    "eaten_25pct": {
+      "expected_remaining": 0.75,
+      "mean_sem_homography_area_ratio": 0.796,
+      "mean_sem_homography_kcal_ratio": 0.833,
+      "mean_det_bbox_area_ratio": 0.986,
+      "sem_homography_mae": 0.115,
+      "det_bbox_mae": 0.236
+    },
+    "eaten_50pct": {
+      "expected_remaining": 0.5,
+      "mean_sem_homography_area_ratio": 0.489,
+      "mean_sem_homography_kcal_ratio": 0.463,
+      "mean_det_bbox_area_ratio": 0.7,
+      "sem_homography_mae": 0.21,
+      "det_bbox_mae": 0.2
+    },
+    "eaten_75pct": {
+      "expected_remaining": 0.25,
+      "mean_sem_homography_area_ratio": 0.206,
+      "mean_sem_homography_kcal_ratio": 0.069,
+      "mean_det_bbox_area_ratio": 0.273,
+      "sem_homography_mae": 0.177,
+      "det_bbox_mae": 0.123
+    }
+  }
+}
