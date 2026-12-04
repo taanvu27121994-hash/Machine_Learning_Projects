@@ -35,6 +35,14 @@ YOLO2 餐盘多模型食物识别、透视矫正与营养分析 · 离线免安�
 - detection/, semantic/, instance/, tools/ : 全部基线模型、推理脚本、训练源码与评测脚本
 
 【常见说明】
+- 精度模式现在会复核低置信检测框。局部分类器比较框内的颜色和纹理；对易混包装食品，还会比较其余已识别菜品与训练菜单的搭配。黄色“复核”框标出修正过的检测。右侧营养估算使用像素分割面积。
+- 拍摄新菜单时可以关闭菜品搭配辅助，继续使用局部分类器：
+  runtime\python.exe -B -X utf8 pipeline\run_full_pipeline.py --image "餐盘.jpg" --no-menu-context --preview
+- 本次计数复测以此前的精度模式为基线。438 张验证图来自 6 个场景，误检由 125 降到 89，漏检由 125 降到 60，整盘全对由 275 增到 327。8 张课程测试图上，误检和漏检分别从 2 降到 1，整盘全对从 5 增到 6。检测 JSON 中 review_method 指明更改依据，context_match 表示其他菜品与训练菜单的相似度。复核框的 confidence 为综合评分。
+- 局部分类器及训练菜单保存在 runs_v2/fusion/crop_classifier.xml。重训和复测命令如下：
+  runtime\python.exe -B -X utf8 tools\train_crop_review.py
+  runtime\python.exe -B -X utf8 tools\evaluate_crop_review.py --split validation --output pipeline_results/crop_validation.json
+  runtime\python.exe -B -X utf8 tools\evaluate_crop_review.py --split test --output pipeline_results/crop_test.json
 - 入口 1 至 3 默认启用上述精度模式。如需比较原双模型配置，在 yolo2 目录执行：
   runtime\python.exe -B -X utf8 pipeline\run_full_pipeline.py --demo --mode original --preview
 - 如需保留精度模式的分割轮廓，仅使用原检测与语义融合得到的框计数：

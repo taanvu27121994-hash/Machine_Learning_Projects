@@ -1,0 +1,257 @@
+{
+  "homography": {
+    "method": "minAreaRect_hull_fallback",
+    "tray_aspect_ratio": 1.5775,
+    "quality_ok": true,
+    "warning": null
+  },
+  "detections": [
+    {
+      "class_id": 12,
+      "class_name": "zucchini",
+      "label_zh": "西葫芦",
+      "confidence": 0.906,
+      "box_xyxy": [
+        233.78,
+        84.27,
+        273.49,
+        130.27
+      ]
+    },
+    {
+      "class_id": 13,
+      "class_name": "pumpkin",
+      "label_zh": "南瓜",
+      "confidence": 0.8979,
+      "box_xyxy": [
+        269.69,
+        86.77,
+        322.85,
+        123.99
+      ]
+    },
+    {
+      "class_id": 30,
+      "class_name": "water",
+      "label_zh": "水",
+      "confidence": 0.8867,
+      "box_xyxy": [
+        131.51,
+        22.43,
+        191.44,
+        125.25
+      ]
+    },
+    {
+      "class_id": 18,
+      "class_name": "creamedpotato",
+      "label_zh": "土豆泥",
+      "confidence": 0.8451,
+      "box_xyxy": [
+        216.18,
+        61.34,
+        253.59,
+        94.09
+      ]
+    },
+    {
+      "class_id": 20,
+      "class_name": "margarine",
+      "label_zh": "人造黄油",
+      "confidence": 0.8184,
+      "box_xyxy": [
+        148.67,
+        5.19,
+        175.06,
+        24.05
+      ]
+    },
+    {
+      "class_id": 25,
+      "class_name": "jelly",
+      "label_zh": "果冻",
+      "confidence": 0.8096,
+      "box_xyxy": [
+        98.69,
+        52.64,
+        141.03,
+        93.17
+      ]
+    },
+    {
+      "class_id": 10,
+      "class_name": "bakedfish",
+      "label_zh": "烤鱼",
+      "confidence": 0.6566,
+      "box_xyxy": [
+        261.9,
+        36.54,
+        305.58,
+        73.05
+      ]
+    },
+    {
+      "class_id": 16,
+      "class_name": "tartaresauce",
+      "label_zh": "塔塔酱",
+      "confidence": 0.6316,
+      "box_xyxy": [
+        91.51,
+        33.96,
+        112.62,
+        59.04
+      ],
+      "context_match": 1.0,
+      "review_method": "menu_context"
+    },
+    {
+      "class_id": 26,
+      "class_name": "custard",
+      "label_zh": "蛋奶冻",
+      "confidence": 0.6428,
+      "box_xyxy": [
+        106.51,
+        0.0,
+        149.2,
+        32.19
+      ]
+    }
+  ],
+  "nutrition": {
+    "tray_calibration_cm": {
+      "width_cm": 42.0,
+      "height_cm": 26.0,
+      "area_cm2": 1092.0
+    },
+    "items": [
+      {
+        "class_id": 11,
+        "class_name": "bakedfish",
+        "label_zh": "烤鱼",
+        "geometry": "flat",
+        "method": "平面面积密度换算",
+        "rectified_pixels": 4431,
+        "tray_area_pct": 3.08,
+        "area_cm2": 33.6,
+        "estimated_weight_g": 127.2,
+        "kcal": 175.5,
+        "protein_g": 26.7,
+        "fat_g": 6.6,
+        "carbs_g": 1.5
+      },
+      {
+        "class_id": 27,
+        "class_name": "custard",
+        "label_zh": "蛋奶冻",
+        "geometry": "container",
+        "method": "容器折算(标准份×面积比)",
+        "rectified_pixels": 3180,
+        "tray_area_pct": 2.21,
+        "area_cm2": 24.12,
+        "estimated_weight_g": 88.7,
+        "kcal": 94.0,
+        "protein_g": 3.0,
+        "fat_g": 2.8,
+        "carbs_g": 14.0
+      },
+      {
+        "class_id": 19,
+        "class_name": "creamedpotato",
+        "label_zh": "土豆泥",
+        "geometry": "mound",
+        "method": "平面面积密度换算",
+        "rectified_pixels": 2128,
+        "tray_area_pct": 1.48,
+        "area_cm2": 16.14,
+        "estimated_weight_g": 88.6,
+        "kcal": 86.8,
+        "protein_g": 1.8,
+        "fat_g": 3.2,
+        "carbs_g": 13.3
+      },
+      {
+        "class_id": 26,
+        "class_name": "jelly",
+        "label_zh": "果冻",
+        "geometry": "container",
+        "method": "容器折算(标准份×面积比)",
+        "rectified_pixels": 4367,
+        "tray_area_pct": 3.03,
+        "area_cm2": 33.12,
+        "estimated_weight_g": 112.1,
+        "kcal": 69.5,
+        "protein_g": 1.3,
+        "fat_g": 0.0,
+        "carbs_g": 16.0
+      },
+      {
+        "class_id": 21,
+        "class_name": "margarine",
+        "label_zh": "人造黄油",
+        "geometry": "flat",
+        "method": "平面面积密度换算",
+        "rectified_pixels": 1131,
+        "tray_area_pct": 0.79,
+        "area_cm2": 8.58,
+        "estimated_weight_g": 7.1,
+        "kcal": 50.8,
+        "protein_g": 0.0,
+        "fat_g": 5.7,
+        "carbs_g": 0.0
+      },
+      {
+        "class_id": 14,
+        "class_name": "pumpkin",
+        "label_zh": "南瓜",
+        "geometry": "mound",
+        "method": "平面面积密度换算",
+        "rectified_pixels": 3539,
+        "tray_area_pct": 2.46,
+        "area_cm2": 26.84,
+        "estimated_weight_g": 91.6,
+        "kcal": 23.8,
+        "protein_g": 0.9,
+        "fat_g": 0.1,
+        "carbs_g": 6.0
+      },
+      {
+        "class_id": 13,
+        "class_name": "zucchini",
+        "label_zh": "西葫芦",
+        "geometry": "flat",
+        "method": "平面面积密度换算",
+        "rectified_pixels": 3457,
+        "tray_area_pct": 2.4,
+        "area_cm2": 26.22,
+        "estimated_weight_g": 59.6,
+        "kcal": 10.1,
+        "protein_g": 0.7,
+        "fat_g": 0.2,
+        "carbs_g": 1.8
+      },
+      {
+        "class_id": 31,
+        "class_name": "water",
+        "label_zh": "水",
+        "geometry": "container",
+        "method": "容器折算(标准份×面积比)",
+        "rectified_pixels": 12240,
+        "tray_area_pct": 8.5,
+        "area_cm2": 92.82,
+        "estimated_weight_g": 402.5,
+        "kcal": 0.0,
+        "protein_g": 0.0,
+        "fat_g": 0.0,
+        "carbs_g": 0.0
+      }
+    ],
+    "totals": {
+      "area_cm2": 261.4,
+      "weight_g": 977.4,
+      "kcal": 510.7,
+      "protein_g": 34.5,
+      "fat_g": 18.6,
+      "carbs_g": 52.7
+    }
+  }
+}

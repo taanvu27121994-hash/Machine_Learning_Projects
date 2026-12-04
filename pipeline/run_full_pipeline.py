@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import json
 import os
 from pathlib import Path
@@ -71,13 +72,14 @@ def _find_zh_font(size: int = 16) -> ImageFont.FreeTypeFont | ImageFont.ImageFon
     return ImageFont.load_default()
 
 
-def draw_zh_text(img_bgr: np.ndarray, lines: list[tuple[str, tuple[int, int], tuple[int, int, int]]], font_size: int = 15) -> np.ndarray:
+def draw_zh_text(img_bgr: np.ndarray, lines: list[tuple[str, tuple[int, int], tuple[int, int, int]]], font_size: int = 15, outline: bool = False) -> np.ndarray:
     """Render clean Chinese/English lines onto BGR image using Pillow."""
     pil_im = Image.fromarray(cv2.cvtColor(img_bgr, cv2.COLOR_BGR2RGB))
     draw = ImageDraw.Draw(pil_im)
     font = _find_zh_font(font_size)
     for text, (x, y), color_bgr in lines:
-        draw.text((x, y), text, font=font, fill=(color_bgr[2], color_bgr[1], color_bgr[0]))
+        draw.text((x, y), text, font=font, fill=(color_bgr[2], color_bgr[1], color_bgr[0]),
+                  stroke_width=int(outline), stroke_fill=(20, 20, 20))
     return cv2.cvtColor(np.asarray(pil_im), cv2.COLOR_RGB2BGR)
 
 
@@ -95,6 +97,7 @@ class UnifiedFoodAnalyzer:
         precision: bool = False,
         sem_size: int | None = None,
         recover_instances: bool = True,
+        menu_context: bool = True,
     ):
         self.imgsz = imgsz
         self.sem_size = sem_size if sem_size is not None else (640 if precision else imgsz)
@@ -102,12 +105,17 @@ class UnifiedFoodAnalyzer:
         self.sem_prob_thr = sem_prob_thr
         self.tta = tta
         self.recover_instances = recover_instances
+        self.menu_context = menu_context
+        self.crop_reviewer = None
         self.sem_classes = json.loads(sem_classes_path.read_text(encoding="utf-8"))
         self.det_classes = json.loads(det_classes_path.read_text(encoding="utf-8"))
         self.precision = None
         if precision:
             from precision_fusion import PrecisionFusion
             self.precision = PrecisionFusion(self.sem_classes)
+            if recover_instances:
+                from crop_review import CropReviewer
+                self.crop_reviewer = CropReviewer()
         self.db = load_nutrition_db()
 
         cfg = ort.SessionOptions()
@@ -137,7 +145,7 @@ class UnifiedFoodAnalyzer:
         probs = exp_l / np.maximum(exp_l.sum(axis=0, keepdims=True), 1e-8)
         return cv2.resize(probs.transpose(1, 2, 0), (w, h), interpolation=cv2.INTER_LINEAR).transpose(2, 0, 1)
 
-    def _run_det(self, frame: np.ndarray) -> list[dict]:
+    def _run_det(self, frame: np.ndarray, *, review: bool = False) -> list[dict]:
         h, w = frame.shape[:2]
         scale = min(self.imgsz / w, self.imgsz / h)
         rw, rh = max(1, round(w * scale)), max(1, round(h * scale))
@@ -149,7 +157,10 @@ class UnifiedFoodAnalyzer:
         raw = self.det_sess.run(None, {self.det_in: chw[None]})[0][0].T
         cats = raw[:, 4:].argmax(axis=1)
         scores = raw[np.arange(len(raw)), 4 + cats]
-        keep = (scores > self.det_conf) & np.isfinite(raw).all(axis=1)
+        threshold = min(self.det_conf, 0.04) if review else self.det_conf
+        keep = (scores > threshold) & np.isfinite(raw).all(axis=1)
+        if review:
+            class_scores = raw[keep, 4:]
         xywh, scores, cats = raw[keep, :4], scores[keep], cats[keep]
         half = xywh[:, 2:] * 0.5
         boxes = np.concatenate((xywh[:, :2] - half, xywh[:, :2] + half), axis=1)
@@ -181,7 +192,16 @@ class UnifiedFoodAnalyzer:
                     "confidence": round(float(scores[idx]), 4),
                     "box_xyxy": [round(float(v), 2) for v in (x1, y1, x2, y2)],
                 })
+                if review:
+                    dets[-1]["review_scores"] = class_scores[idx]
+                    dets[-1]["review_primary"] = bool(scores[idx] > self.det_conf)
         return dets
+
+    def detection_candidates(self, frame):
+        proposals = self._run_det(frame, review=True)
+        primary = [{k: v for k, v in det.items() if not k.startswith("review_")}
+                   for det in proposals if det["review_primary"]]
+        return primary, proposals
 
     def semantic_probabilities(self, frame: np.ndarray) -> np.ndarray:
         probs = self._run_sem_probs(frame)
@@ -197,13 +217,20 @@ class UnifiedFoodAnalyzer:
         tray_height_cm: float | None = None,
     ) -> dict[str, Any]:
         probs = self.semantic_probabilities(frame)
-        dets = self._run_det(frame)
+        if self.crop_reviewer is None:
+            dets = self._run_det(frame)
+        else:
+            dets, proposals = self.detection_candidates(frame)
         fused_mask, fused_dets = fuse_det_and_sem(probs, dets, self.sem_classes, prob_threshold=self.sem_prob_thr)
         if self.precision is not None:
             instances, masks = self.precision.segmenter.predict(frame)
             fused_mask = self.precision.refine(probs, fused_mask, instances, masks)
             if self.recover_instances:
-                fused_dets = self.precision.confirm_instances(probs, fused_dets, instances, masks)
+                confirmed = self.precision.confirm_instances(probs, fused_dets, instances, masks)
+                fused_dets = self.crop_reviewer.review(
+                    self, frame, fused_dets, confirmed, proposals, instances, masks,
+                    menu_context=self.menu_context,
+                )
         rect = rectify_tray(frame, fused_mask, tray_class_id=32, out_w=480, out_h=300)
         nutrition = estimate_nutrition(rect.warped_mask, self.sem_classes, self.db, tray_width_cm, tray_height_cm)
         return {
@@ -234,6 +261,15 @@ class UnifiedFoodAnalyzer:
             cv2.polylines(left, [rect.quad_xy.astype(np.int32)], True, (0, 255, 180), 2, cv2.LINE_AA)
             for pt in rect.quad_xy:
                 cv2.circle(left, (int(round(pt[0])), int(round(pt[1]))), 4, (0, 90, 255), -1)
+        reviewed_labels = []
+        for det in res.get("fused_dets", []):
+            if det.get("review_method"):
+                x1, y1, x2, y2 = (round(v) for v in det["box_xyxy"])
+                color = (30, 220, 255)
+                cv2.rectangle(left, (x1, y1), (x2, y2), color, 2)
+                reviewed_labels.append((f"复核 {det['label_zh']}", (x1, max(0, y1 - 17)), color))
+        if reviewed_labels:
+            left = draw_zh_text(left, reviewed_labels, font_size=14, outline=True)
 
         # Resize left to match rectified height (300)
         target_h = rect.warped_img.shape[0]
@@ -469,6 +505,8 @@ def _print_nutrition_summary(title: str, res: dict[str, Any]) -> None:
     print(f"\n=== {title} | Homography={rect.method} AR={rect.tray_aspect_ratio:.3f} ok={rect.quality_ok} ===", flush=True)
     if rect.warning:
         print(f"[注意] {rect.warning}", flush=True)
+    portions = Counter(det["label_zh"] for det in res["fused_dets"])
+    print("检测份数：" + ("、".join(f"{name} × {n}" for name, n in portions.items()) or "0"), flush=True)
     print(
         f"总计: 热量 {tot['kcal']:.1f} kcal | 估算重量 {tot['weight_g']:.1f} g | "
         f"蛋白 {tot['protein_g']:.1f}g  脂肪 {tot['fat_g']:.1f}g  碳水 {tot['carbs_g']:.1f}g",
@@ -498,6 +536,7 @@ def main():
     parser.add_argument("--mode", choices=("precision", "original"),
                         help="precision 使用训练后的融合模型；original 使用原 512 双模型配置")
     parser.add_argument("--conservative-count", action="store_true", help="保留优化分割，计数时关闭实例补框")
+    parser.add_argument("--no-menu-context", action="store_true", help="新菜单仅用图像复核，关闭训练菜单搭配辅助")
     parser.add_argument("--output", type=Path, default=PROJECT / "pipeline_results")
     parser.add_argument("--tray-width-cm", type=float, default=None)
     parser.add_argument("--tray-height-cm", type=float, default=None)
@@ -507,7 +546,7 @@ def main():
         args.sem_onnx == DEFAULT_SEM_ONNX and args.det_onnx == DEFAULT_DET_ONNX
     )
     analyzer = UnifiedFoodAnalyzer(sem_onnx=args.sem_onnx, det_onnx=args.det_onnx, precision=precision,
-                                   recover_instances=not args.conservative_count)
+                                   recover_instances=not args.conservative_count, menu_context=not args.no_menu_context)
     args.output.mkdir(parents=True, exist_ok=True)
 
     if args.progressive_ablation:
