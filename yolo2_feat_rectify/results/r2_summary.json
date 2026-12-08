@@ -1,0 +1,4493 @@
+{
+  "gt": {
+    "all": {
+      "n": 422,
+      "quality_ok_rate": 0.9976,
+      "fallback_rate": 0.0711,
+      "corner_px": {
+        "n": 422,
+        "mean": 18.1284,
+        "std": 11.1436,
+        "median": 16.38,
+        "p05": 3.8302,
+        "p95": 34.0471,
+        "min": 0.0,
+        "max": 49.384
+      },
+      "corner_norm": {
+        "n": 422,
+        "mean": 0.0599,
+        "std": 0.0387,
+        "median": 0.0506,
+        "p05": 0.0116,
+        "p95": 0.1161,
+        "min": 0.0,
+        "max": 0.1817
+      },
+      "projected_ar": {
+        "n": 422,
+        "mean": 1.5499,
+        "std": 0.0802,
+        "median": 1.5828,
+        "p05": 1.362,
+        "p95": 1.6095,
+        "min": 1.2129,
+        "max": 1.8314
+      },
+      "extent_iou": {
+        "n": 422,
+        "mean": 0.9192,
+        "std": 0.0143,
+        "median": 0.9207,
+        "p05": 0.8947,
+        "p95": 0.9376,
+        "min": 0.8722,
+        "max": 0.9666
+      },
+      "fg_coverage": {
+        "n": 422,
+        "mean": 0.8762,
+        "std": 0.0428,
+        "median": 0.8793,
+        "p05": 0.8032,
+        "p95": 0.9322,
+        "min": 0.6532,
+        "max": 0.9478
+      },
+      "fg_border": {
+        "n": 422,
+        "mean": 0.6813,
+        "std": 0.1189,
+        "median": 0.6603,
+        "p05": 0.5141,
+        "p95": 0.8748,
+        "min": 0.4528,
+        "max": 0.9309
+      },
+      "score": {
+        "n": 422,
+        "mean": 0.8389,
+        "std": 0.0624,
+        "median": 0.835,
+        "p05": 0.7447,
+        "p95": 0.934,
+        "min": 0.6881,
+        "max": 0.9457
+      },
+      "methods": {
+        "best_4edge_hull_huber": 152,
+        "best_approx_approxPolyDP_0.008": 2,
+        "best_minAreaRect_hull_fallback": 1,
+        "best_refined_4edge_hull_huber": 130,
+        "best_refined_subpixel_4edge": 4,
+        "best_refined_subpixel_minAreaRect": 6,
+        "best_refined_vp_4edge": 2,
+        "best_subpixel_4edge": 56,
+        "best_subpixel_approx": 14,
+        "best_subpixel_minAreaRect": 18,
+        "best_vp_4edge": 32,
+        "best_vp_minAreaRect": 5
+      }
+    },
+    "approx_gt_only": {
+      "n": 421,
+      "quality_ok_rate": 0.9976,
+      "fallback_rate": 0.0713,
+      "corner_px": {
+        "n": 421,
+        "mean": 18.1646,
+        "std": 11.132,
+        "median": 16.396,
+        "p05": 3.892,
+        "p95": 34.052,
+        "min": 0.0,
+        "max": 49.384
+      },
+      "corner_norm": {
+        "n": 421,
+        "mean": 0.06,
+        "std": 0.0387,
+        "median": 0.0506,
+        "p05": 0.0117,
+        "p95": 0.1161,
+        "min": 0.0,
+        "max": 0.1817
+      },
+      "projected_ar": {
+        "n": 421,
+        "mean": 1.5498,
+        "std": 0.0802,
+        "median": 1.5828,
+        "p05": 1.3619,
+        "p95": 1.6095,
+        "min": 1.2129,
+        "max": 1.8314
+      },
+      "extent_iou": {
+        "n": 421,
+        "mean": 0.9192,
+        "std": 0.0143,
+        "median": 0.9208,
+        "p05": 0.8947,
+        "p95": 0.9376,
+        "min": 0.8722,
+        "max": 0.9666
+      },
+      "fg_coverage": {
+        "n": 421,
+        "mean": 0.8764,
+        "std": 0.0427,
+        "median": 0.8795,
+        "p05": 0.8034,
+        "p95": 0.9322,
+        "min": 0.6532,
+        "max": 0.9478
+      },
+      "fg_border": {
+        "n": 421,
+        "mean": 0.6818,
+        "std": 0.1186,
+        "median": 0.6616,
+        "p05": 0.5142,
+        "p95": 0.8748,
+        "min": 0.4528,
+        "max": 0.9309
+      },
+      "score": {
+        "n": 421,
+        "mean": 0.839,
+        "std": 0.0624,
+        "median": 0.8351,
+        "p05": 0.7447,
+        "p95": 0.934,
+        "min": 0.6881,
+        "max": 0.9457
+      },
+      "methods": {
+        "best_4edge_hull_huber": 151,
+        "best_approx_approxPolyDP_0.008": 2,
+        "best_minAreaRect_hull_fallback": 1,
+        "best_refined_4edge_hull_huber": 130,
+        "best_refined_subpixel_4edge": 4,
+        "best_refined_subpixel_minAreaRect": 6,
+        "best_refined_vp_4edge": 2,
+        "best_subpixel_4edge": 56,
+        "best_subpixel_approx": 14,
+        "best_subpixel_minAreaRect": 18,
+        "best_vp_4edge": 32,
+        "best_vp_minAreaRect": 5
+      }
+    },
+    "by_scene": {
+      "1001a": {
+        "n": 25,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.08,
+        "corner_px": {
+          "n": 25,
+          "mean": 18.0502,
+          "std": 11.5166,
+          "median": 16.819,
+          "p05": 3.663,
+          "p95": 31.7816,
+          "min": 2.751,
+          "max": 39.258
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.0594,
+          "std": 0.0396,
+          "median": 0.054,
+          "p05": 0.0109,
+          "p95": 0.1065,
+          "min": 0.0091,
+          "max": 0.1364
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.5755,
+          "std": 0.075,
+          "median": 1.5871,
+          "p05": 1.4425,
+          "p95": 1.6623,
+          "min": 1.3618,
+          "max": 1.7883
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.9157,
+          "std": 0.0054,
+          "median": 0.9154,
+          "p05": 0.9069,
+          "p95": 0.9239,
+          "min": 0.9051,
+          "max": 0.9241
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.8718,
+          "std": 0.0434,
+          "median": 0.8804,
+          "p05": 0.8139,
+          "p95": 0.9236,
+          "min": 0.7724,
+          "max": 0.9369
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.6697,
+          "std": 0.1389,
+          "median": 0.6517,
+          "p05": 0.4714,
+          "p95": 0.8735,
+          "min": 0.4536,
+          "max": 0.8863
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.8434,
+          "std": 0.0601,
+          "median": 0.8308,
+          "p05": 0.7552,
+          "p95": 0.9248,
+          "min": 0.7499,
+          "max": 0.9289
+        },
+        "methods": {
+          "best_4edge_hull_huber": 11,
+          "best_refined_4edge_hull_huber": 7,
+          "best_subpixel_4edge": 3,
+          "best_subpixel_approx": 1,
+          "best_vp_4edge": 1,
+          "best_vp_minAreaRect": 2
+        }
+      },
+      "1005a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 6.027,
+          "std": 0.0,
+          "median": 6.027,
+          "p05": 6.027,
+          "p95": 6.027,
+          "min": 6.027,
+          "max": 6.027
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0181,
+          "std": 0.0,
+          "median": 0.0181,
+          "p05": 0.0181,
+          "p95": 0.0181,
+          "min": 0.0181,
+          "max": 0.0181
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.577,
+          "std": 0.0,
+          "median": 1.577,
+          "p05": 1.577,
+          "p95": 1.577,
+          "min": 1.577,
+          "max": 1.577
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.9038,
+          "std": 0.0,
+          "median": 0.9038,
+          "p05": 0.9038,
+          "p95": 0.9038,
+          "min": 0.9038,
+          "max": 0.9038
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9137,
+          "std": 0.0,
+          "median": 0.9137,
+          "p05": 0.9137,
+          "p95": 0.9137,
+          "min": 0.9137,
+          "max": 0.9137
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.8176,
+          "std": 0.0,
+          "median": 0.8176,
+          "p05": 0.8176,
+          "p95": 0.8176,
+          "min": 0.8176,
+          "max": 0.8176
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.8943,
+          "std": 0.0,
+          "median": 0.8943,
+          "p05": 0.8943,
+          "p95": 0.8943,
+          "min": 0.8943,
+          "max": 0.8943
+        },
+        "methods": {
+          "best_refined_4edge_hull_huber": 1
+        }
+      },
+      "1006a": {
+        "n": 24,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.1667,
+        "corner_px": {
+          "n": 24,
+          "mean": 18.1775,
+          "std": 11.3552,
+          "median": 15.793,
+          "p05": 4.2581,
+          "p95": 34.0373,
+          "min": 3.426,
+          "max": 37.309
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0598,
+          "std": 0.0396,
+          "median": 0.0497,
+          "p05": 0.0134,
+          "p95": 0.1161,
+          "min": 0.0109,
+          "max": 0.1319
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5424,
+          "std": 0.0725,
+          "median": 1.5762,
+          "p05": 1.3943,
+          "p95": 1.5886,
+          "min": 1.3453,
+          "max": 1.5904
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.9142,
+          "std": 0.0096,
+          "median": 0.9154,
+          "p05": 0.9091,
+          "p95": 0.9222,
+          "min": 0.8722,
+          "max": 0.9247
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8767,
+          "std": 0.0404,
+          "median": 0.8877,
+          "p05": 0.818,
+          "p95": 0.9238,
+          "min": 0.7867,
+          "max": 0.9238
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.6857,
+          "std": 0.1155,
+          "median": 0.6779,
+          "p05": 0.5421,
+          "p95": 0.8626,
+          "min": 0.5022,
+          "max": 0.8638
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8347,
+          "std": 0.0694,
+          "median": 0.8315,
+          "p05": 0.7303,
+          "p95": 0.9246,
+          "min": 0.7151,
+          "max": 0.9264
+        },
+        "methods": {
+          "best_4edge_hull_huber": 11,
+          "best_minAreaRect_hull_fallback": 1,
+          "best_refined_4edge_hull_huber": 6,
+          "best_subpixel_4edge": 1,
+          "best_subpixel_approx": 1,
+          "best_subpixel_minAreaRect": 3,
+          "best_vp_4edge": 1
+        }
+      },
+      "2001a": {
+        "n": 24,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 24,
+          "mean": 19.1699,
+          "std": 9.8223,
+          "median": 21.2535,
+          "p05": 4.2539,
+          "p95": 30.4396,
+          "min": 3.467,
+          "max": 30.7
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0631,
+          "std": 0.0338,
+          "median": 0.068,
+          "p05": 0.0127,
+          "p95": 0.102,
+          "min": 0.0103,
+          "max": 0.1037
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5527,
+          "std": 0.0746,
+          "median": 1.5879,
+          "p05": 1.3734,
+          "p95": 1.5962,
+          "min": 1.368,
+          "max": 1.6352
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.9037,
+          "std": 0.0082,
+          "median": 0.9051,
+          "p05": 0.8883,
+          "p95": 0.9129,
+          "min": 0.8764,
+          "max": 0.9138
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8606,
+          "std": 0.0371,
+          "median": 0.8616,
+          "p05": 0.8041,
+          "p95": 0.9135,
+          "min": 0.7852,
+          "max": 0.9192
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.6702,
+          "std": 0.1104,
+          "median": 0.6412,
+          "p05": 0.5033,
+          "p95": 0.8446,
+          "min": 0.488,
+          "max": 0.8913
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8245,
+          "std": 0.0584,
+          "median": 0.828,
+          "p05": 0.7443,
+          "p95": 0.9115,
+          "min": 0.727,
+          "max": 0.9156
+        },
+        "methods": {
+          "best_4edge_hull_huber": 12,
+          "best_refined_4edge_hull_huber": 6,
+          "best_subpixel_4edge": 3,
+          "best_subpixel_approx": 1,
+          "best_vp_4edge": 2
+        }
+      },
+      "2002a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 4.414,
+          "std": 0.0,
+          "median": 4.414,
+          "p05": 4.414,
+          "p95": 4.414,
+          "min": 4.414,
+          "max": 4.414
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0132,
+          "std": 0.0,
+          "median": 0.0132,
+          "p05": 0.0132,
+          "p95": 0.0132,
+          "min": 0.0132,
+          "max": 0.0132
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5916,
+          "std": 0.0,
+          "median": 1.5916,
+          "p05": 1.5916,
+          "p95": 1.5916,
+          "min": 1.5916,
+          "max": 1.5916
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.916,
+          "std": 0.0,
+          "median": 0.916,
+          "p05": 0.916,
+          "p95": 0.916,
+          "min": 0.916,
+          "max": 0.916
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9207,
+          "std": 0.0,
+          "median": 0.9207,
+          "p05": 0.9207,
+          "p95": 0.9207,
+          "min": 0.9207,
+          "max": 0.9207
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.8774,
+          "std": 0.0,
+          "median": 0.8774,
+          "p05": 0.8774,
+          "p95": 0.8774,
+          "min": 0.8774,
+          "max": 0.8774
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9216,
+          "std": 0.0,
+          "median": 0.9216,
+          "p05": 0.9216,
+          "p95": 0.9216,
+          "min": 0.9216,
+          "max": 0.9216
+        },
+        "methods": {
+          "best_4edge_hull_huber": 1
+        }
+      },
+      "2003a": {
+        "n": 25,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.04,
+        "corner_px": {
+          "n": 25,
+          "mean": 18.1151,
+          "std": 11.4244,
+          "median": 16.932,
+          "p05": 3.2836,
+          "p95": 33.0764,
+          "min": 3.249,
+          "max": 44.509
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.0596,
+          "std": 0.0402,
+          "median": 0.0518,
+          "p05": 0.01,
+          "p95": 0.1173,
+          "min": 0.0097,
+          "max": 0.1565
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.5454,
+          "std": 0.0679,
+          "median": 1.5759,
+          "p05": 1.3816,
+          "p95": 1.59,
+          "min": 1.3464,
+          "max": 1.5955
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.912,
+          "std": 0.0076,
+          "median": 0.9127,
+          "p05": 0.9005,
+          "p95": 0.9206,
+          "min": 0.8862,
+          "max": 0.9208
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.8635,
+          "std": 0.0472,
+          "median": 0.8748,
+          "p05": 0.7993,
+          "p95": 0.923,
+          "min": 0.7442,
+          "max": 0.9239
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.6823,
+          "std": 0.128,
+          "median": 0.6727,
+          "p05": 0.5177,
+          "p95": 0.8938,
+          "min": 0.5001,
+          "max": 0.9092
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.841,
+          "std": 0.0678,
+          "median": 0.8468,
+          "p05": 0.741,
+          "p95": 0.9358,
+          "min": 0.7342,
+          "max": 0.9391
+        },
+        "methods": {
+          "best_4edge_hull_huber": 11,
+          "best_refined_4edge_hull_huber": 7,
+          "best_subpixel_4edge": 3,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_4edge": 3
+        }
+      },
+      "3001a": {
+        "n": 24,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0833,
+        "corner_px": {
+          "n": 24,
+          "mean": 19.0143,
+          "std": 12.3144,
+          "median": 15.416,
+          "p05": 4.1197,
+          "p95": 33.8212,
+          "min": 3.925,
+          "max": 49.384
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0636,
+          "std": 0.0441,
+          "median": 0.05,
+          "p05": 0.0123,
+          "p95": 0.1172,
+          "min": 0.0117,
+          "max": 0.1817
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5461,
+          "std": 0.083,
+          "median": 1.5854,
+          "p05": 1.3954,
+          "p95": 1.6026,
+          "min": 1.3383,
+          "max": 1.6342
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.9281,
+          "std": 0.0092,
+          "median": 0.9314,
+          "p05": 0.9105,
+          "p95": 0.9363,
+          "min": 0.8994,
+          "max": 0.9365
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8818,
+          "std": 0.0466,
+          "median": 0.8905,
+          "p05": 0.8071,
+          "p95": 0.9368,
+          "min": 0.7432,
+          "max": 0.9379
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.6916,
+          "std": 0.1032,
+          "median": 0.6735,
+          "p05": 0.5205,
+          "p95": 0.8692,
+          "min": 0.5147,
+          "max": 0.8786
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8311,
+          "std": 0.0608,
+          "median": 0.8266,
+          "p05": 0.732,
+          "p95": 0.9241,
+          "min": 0.7307,
+          "max": 0.9266
+        },
+        "methods": {
+          "best_4edge_hull_huber": 7,
+          "best_refined_4edge_hull_huber": 6,
+          "best_refined_subpixel_minAreaRect": 1,
+          "best_subpixel_4edge": 6,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_4edge": 3
+        }
+      },
+      "3004a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 4.187,
+          "std": 0.0,
+          "median": 4.187,
+          "p05": 4.187,
+          "p95": 4.187,
+          "min": 4.187,
+          "max": 4.187
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0127,
+          "std": 0.0,
+          "median": 0.0127,
+          "p05": 0.0127,
+          "p95": 0.0127,
+          "min": 0.0127,
+          "max": 0.0127
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5969,
+          "std": 0.0,
+          "median": 1.5969,
+          "p05": 1.5969,
+          "p95": 1.5969,
+          "min": 1.5969,
+          "max": 1.5969
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.935,
+          "std": 0.0,
+          "median": 0.935,
+          "p05": 0.935,
+          "p95": 0.935,
+          "min": 0.935,
+          "max": 0.935
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9478,
+          "std": 0.0,
+          "median": 0.9478,
+          "p05": 0.9478,
+          "p95": 0.9478,
+          "min": 0.9478,
+          "max": 0.9478
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.8685,
+          "std": 0.0,
+          "median": 0.8685,
+          "p05": 0.8685,
+          "p95": 0.8685,
+          "min": 0.8685,
+          "max": 0.8685
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9031,
+          "std": 0.0,
+          "median": 0.9031,
+          "p05": 0.9031,
+          "p95": 0.9031,
+          "min": 0.9031,
+          "max": 0.9031
+        },
+        "methods": {
+          "best_refined_4edge_hull_huber": 1
+        }
+      },
+      "4001a": {
+        "n": 24,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0833,
+        "corner_px": {
+          "n": 24,
+          "mean": 18.188,
+          "std": 10.2897,
+          "median": 16.7595,
+          "p05": 3.7907,
+          "p95": 31.3218,
+          "min": 0.0,
+          "max": 31.549
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0595,
+          "std": 0.0353,
+          "median": 0.0517,
+          "p05": 0.0116,
+          "p95": 0.1057,
+          "min": 0.0,
+          "max": 0.1074
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5663,
+          "std": 0.084,
+          "median": 1.587,
+          "p05": 1.3636,
+          "p95": 1.6856,
+          "min": 1.3524,
+          "max": 1.724
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.9208,
+          "std": 0.0077,
+          "median": 0.9214,
+          "p05": 0.9085,
+          "p95": 0.9288,
+          "min": 0.8929,
+          "max": 0.9294
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8668,
+          "std": 0.0439,
+          "median": 0.8644,
+          "p05": 0.7946,
+          "p95": 0.9297,
+          "min": 0.7853,
+          "max": 0.9309
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.671,
+          "std": 0.1324,
+          "median": 0.6416,
+          "p05": 0.5164,
+          "p95": 0.9041,
+          "min": 0.4538,
+          "max": 0.9309
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8255,
+          "std": 0.062,
+          "median": 0.8275,
+          "p05": 0.7383,
+          "p95": 0.9221,
+          "min": 0.7165,
+          "max": 0.9327
+        },
+        "methods": {
+          "best_4edge_hull_huber": 12,
+          "best_approx_approxPolyDP_0.008": 1,
+          "best_refined_4edge_hull_huber": 4,
+          "best_refined_subpixel_4edge": 1,
+          "best_subpixel_4edge": 2,
+          "best_subpixel_approx": 1,
+          "best_subpixel_minAreaRect": 2,
+          "best_vp_4edge": 1
+        }
+      },
+      "4002a": {
+        "n": 25,
+        "quality_ok_rate": 0.96,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 25,
+          "mean": 16.7391,
+          "std": 10.4729,
+          "median": 12.093,
+          "p05": 3.9722,
+          "p95": 30.9068,
+          "min": 3.931,
+          "max": 33.661
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.0553,
+          "std": 0.0362,
+          "median": 0.039,
+          "p05": 0.0119,
+          "p95": 0.1042,
+          "min": 0.0118,
+          "max": 0.1157
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.5555,
+          "std": 0.1157,
+          "median": 1.5936,
+          "p05": 1.3535,
+          "p95": 1.6171,
+          "min": 1.2129,
+          "max": 1.8314
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.9257,
+          "std": 0.0132,
+          "median": 0.9279,
+          "p05": 0.8997,
+          "p95": 0.942,
+          "min": 0.887,
+          "max": 0.9487
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.8879,
+          "std": 0.032,
+          "median": 0.8939,
+          "p05": 0.8337,
+          "p95": 0.9277,
+          "min": 0.8242,
+          "max": 0.9418
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.6839,
+          "std": 0.1168,
+          "median": 0.7048,
+          "p05": 0.5114,
+          "p95": 0.8596,
+          "min": 0.505,
+          "max": 0.8637
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.8493,
+          "std": 0.0604,
+          "median": 0.847,
+          "p05": 0.7598,
+          "p95": 0.9396,
+          "min": 0.7498,
+          "max": 0.9397
+        },
+        "methods": {
+          "best_4edge_hull_huber": 13,
+          "best_refined_4edge_hull_huber": 5,
+          "best_subpixel_4edge": 1,
+          "best_subpixel_approx": 3,
+          "best_vp_4edge": 3
+        }
+      },
+      "4003a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 3.911,
+          "std": 0.0,
+          "median": 3.911,
+          "p05": 3.911,
+          "p95": 3.911,
+          "min": 3.911,
+          "max": 3.911
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0117,
+          "std": 0.0,
+          "median": 0.0117,
+          "p05": 0.0117,
+          "p95": 0.0117,
+          "min": 0.0117,
+          "max": 0.0117
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5933,
+          "std": 0.0,
+          "median": 1.5933,
+          "p05": 1.5933,
+          "p95": 1.5933,
+          "min": 1.5933,
+          "max": 1.5933
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.9327,
+          "std": 0.0,
+          "median": 0.9327,
+          "p05": 0.9327,
+          "p95": 0.9327,
+          "min": 0.9327,
+          "max": 0.9327
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9347,
+          "std": 0.0,
+          "median": 0.9347,
+          "p05": 0.9347,
+          "p95": 0.9347,
+          "min": 0.9347,
+          "max": 0.9347
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.8793,
+          "std": 0.0,
+          "median": 0.8793,
+          "p05": 0.8793,
+          "p95": 0.8793,
+          "min": 0.8793,
+          "max": 0.8793
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9363,
+          "std": 0.0,
+          "median": 0.9363,
+          "p05": 0.9363,
+          "p95": 0.9363,
+          "min": 0.9363,
+          "max": 0.9363
+        },
+        "methods": {
+          "best_4edge_hull_huber": 1
+        }
+      },
+      "5001a": {
+        "n": 24,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.25,
+        "corner_px": {
+          "n": 24,
+          "mean": 16.9233,
+          "std": 11.919,
+          "median": 12.416,
+          "p05": 3.791,
+          "p95": 35.2018,
+          "min": 0.0,
+          "max": 43.015
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0562,
+          "std": 0.0417,
+          "median": 0.0406,
+          "p05": 0.0113,
+          "p95": 0.1206,
+          "min": 0.0,
+          "max": 0.1519
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5298,
+          "std": 0.0883,
+          "median": 1.5881,
+          "p05": 1.3755,
+          "p95": 1.5934,
+          "min": 1.342,
+          "max": 1.606
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.917,
+          "std": 0.0128,
+          "median": 0.9228,
+          "p05": 0.8925,
+          "p95": 0.9271,
+          "min": 0.8807,
+          "max": 0.9296
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8894,
+          "std": 0.0338,
+          "median": 0.8997,
+          "p05": 0.8435,
+          "p95": 0.9303,
+          "min": 0.8088,
+          "max": 0.9304
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.7239,
+          "std": 0.109,
+          "median": 0.7151,
+          "p05": 0.5766,
+          "p95": 0.8729,
+          "min": 0.5523,
+          "max": 0.9272
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8289,
+          "std": 0.0627,
+          "median": 0.8126,
+          "p05": 0.7539,
+          "p95": 0.9207,
+          "min": 0.7381,
+          "max": 0.9208
+        },
+        "methods": {
+          "best_approx_approxPolyDP_0.008": 1,
+          "best_refined_subpixel_4edge": 1,
+          "best_refined_subpixel_minAreaRect": 1,
+          "best_refined_vp_4edge": 1,
+          "best_subpixel_4edge": 13,
+          "best_subpixel_approx": 2,
+          "best_subpixel_minAreaRect": 5
+        }
+      },
+      "5006a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 3.915,
+          "std": 0.0,
+          "median": 3.915,
+          "p05": 3.915,
+          "p95": 3.915,
+          "min": 3.915,
+          "max": 3.915
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0118,
+          "std": 0.0,
+          "median": 0.0118,
+          "p05": 0.0118,
+          "p95": 0.0118,
+          "min": 0.0118,
+          "max": 0.0118
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5953,
+          "std": 0.0,
+          "median": 1.5953,
+          "p05": 1.5953,
+          "p95": 1.5953,
+          "min": 1.5953,
+          "max": 1.5953
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.9346,
+          "std": 0.0,
+          "median": 0.9346,
+          "p05": 0.9346,
+          "p95": 0.9346,
+          "min": 0.9346,
+          "max": 0.9346
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9373,
+          "std": 0.0,
+          "median": 0.9373,
+          "p05": 0.9373,
+          "p95": 0.9373,
+          "min": 0.9373,
+          "max": 0.9373
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.8467,
+          "std": 0.0,
+          "median": 0.8467,
+          "p05": 0.8467,
+          "p95": 0.8467,
+          "min": 0.8467,
+          "max": 0.8467
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9315,
+          "std": 0.0,
+          "median": 0.9315,
+          "p05": 0.9315,
+          "p95": 0.9315,
+          "min": 0.9315,
+          "max": 0.9315
+        },
+        "methods": {
+          "best_refined_4edge_hull_huber": 1
+        }
+      },
+      "5007a": {
+        "n": 24,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0833,
+        "corner_px": {
+          "n": 24,
+          "mean": 17.4829,
+          "std": 9.939,
+          "median": 17.6745,
+          "p05": 4.1613,
+          "p95": 29.2368,
+          "min": 4.115,
+          "max": 31.327
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.058,
+          "std": 0.0344,
+          "median": 0.0581,
+          "p05": 0.0126,
+          "p95": 0.0982,
+          "min": 0.0124,
+          "max": 0.1065
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.564,
+          "std": 0.073,
+          "median": 1.5895,
+          "p05": 1.3692,
+          "p95": 1.6208,
+          "min": 1.3447,
+          "max": 1.6376
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.9297,
+          "std": 0.0118,
+          "median": 0.9331,
+          "p05": 0.9215,
+          "p95": 0.9367,
+          "min": 0.8763,
+          "max": 0.9371
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8911,
+          "std": 0.0345,
+          "median": 0.8956,
+          "p05": 0.8377,
+          "p95": 0.9346,
+          "min": 0.8097,
+          "max": 0.935
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.6589,
+          "std": 0.1131,
+          "median": 0.637,
+          "p05": 0.4971,
+          "p95": 0.8266,
+          "min": 0.4736,
+          "max": 0.8294
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8621,
+          "std": 0.0596,
+          "median": 0.862,
+          "p05": 0.769,
+          "p95": 0.9397,
+          "min": 0.758,
+          "max": 0.9411
+        },
+        "methods": {
+          "best_4edge_hull_huber": 15,
+          "best_refined_4edge_hull_huber": 4,
+          "best_subpixel_4edge": 2,
+          "best_subpixel_approx": 1,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "5011a": {
+        "n": 25,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.08,
+        "corner_px": {
+          "n": 25,
+          "mean": 17.5528,
+          "std": 10.8088,
+          "median": 14.226,
+          "p05": 3.589,
+          "p95": 32.1938,
+          "min": 3.104,
+          "max": 32.637
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.0576,
+          "std": 0.037,
+          "median": 0.0434,
+          "p05": 0.0107,
+          "p95": 0.1077,
+          "min": 0.0101,
+          "max": 0.1114
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.5502,
+          "std": 0.0758,
+          "median": 1.5887,
+          "p05": 1.3785,
+          "p95": 1.5945,
+          "min": 1.3222,
+          "max": 1.604
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.9332,
+          "std": 0.0046,
+          "median": 0.9338,
+          "p05": 0.9254,
+          "p95": 0.9417,
+          "min": 0.9231,
+          "max": 0.9436
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.8894,
+          "std": 0.039,
+          "median": 0.8852,
+          "p05": 0.8349,
+          "p95": 0.9416,
+          "min": 0.8303,
+          "max": 0.9473
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.7074,
+          "std": 0.1209,
+          "median": 0.6923,
+          "p05": 0.5378,
+          "p95": 0.8937,
+          "min": 0.5287,
+          "max": 0.8972
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.8618,
+          "std": 0.054,
+          "median": 0.8502,
+          "p05": 0.7902,
+          "p95": 0.9448,
+          "min": 0.7799,
+          "max": 0.9457
+        },
+        "methods": {
+          "best_4edge_hull_huber": 5,
+          "best_refined_4edge_hull_huber": 13,
+          "best_refined_subpixel_4edge": 1,
+          "best_refined_subpixel_minAreaRect": 1,
+          "best_subpixel_4edge": 3,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_4edge": 1
+        }
+      },
+      "6001a": {
+        "n": 24,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0417,
+        "corner_px": {
+          "n": 24,
+          "mean": 18.4914,
+          "std": 11.0268,
+          "median": 18.701,
+          "p05": 4.8098,
+          "p95": 30.2372,
+          "min": 3.428,
+          "max": 43.692
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0614,
+          "std": 0.0389,
+          "median": 0.0595,
+          "p05": 0.0143,
+          "p95": 0.1029,
+          "min": 0.0113,
+          "max": 0.1564
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.55,
+          "std": 0.0806,
+          "median": 1.5873,
+          "p05": 1.3824,
+          "p95": 1.6093,
+          "min": 1.3445,
+          "max": 1.6148
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.926,
+          "std": 0.0099,
+          "median": 0.9268,
+          "p05": 0.9134,
+          "p95": 0.9408,
+          "min": 0.8921,
+          "max": 0.9412
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8746,
+          "std": 0.0394,
+          "median": 0.8728,
+          "p05": 0.8054,
+          "p95": 0.9256,
+          "min": 0.7968,
+          "max": 0.9287
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.6817,
+          "std": 0.1019,
+          "median": 0.6794,
+          "p05": 0.5329,
+          "p95": 0.8438,
+          "min": 0.5155,
+          "max": 0.8657
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8443,
+          "std": 0.0504,
+          "median": 0.8421,
+          "p05": 0.7755,
+          "p95": 0.9306,
+          "min": 0.7696,
+          "max": 0.9402
+        },
+        "methods": {
+          "best_4edge_hull_huber": 12,
+          "best_refined_4edge_hull_huber": 5,
+          "best_subpixel_4edge": 2,
+          "best_subpixel_approx": 2,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_4edge": 2
+        }
+      },
+      "6004a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 3.534,
+          "std": 0.0,
+          "median": 3.534,
+          "p05": 3.534,
+          "p95": 3.534,
+          "min": 3.534,
+          "max": 3.534
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0107,
+          "std": 0.0,
+          "median": 0.0107,
+          "p05": 0.0107,
+          "p95": 0.0107,
+          "min": 0.0107,
+          "max": 0.0107
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5902,
+          "std": 0.0,
+          "median": 1.5902,
+          "p05": 1.5902,
+          "p95": 1.5902,
+          "min": 1.5902,
+          "max": 1.5902
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.9212,
+          "std": 0.0,
+          "median": 0.9212,
+          "p05": 0.9212,
+          "p95": 0.9212,
+          "min": 0.9212,
+          "max": 0.9212
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9314,
+          "std": 0.0,
+          "median": 0.9314,
+          "p05": 0.9314,
+          "p95": 0.9314,
+          "min": 0.9314,
+          "max": 0.9314
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.8693,
+          "std": 0.0,
+          "median": 0.8693,
+          "p05": 0.8693,
+          "p95": 0.8693,
+          "min": 0.8693,
+          "max": 0.8693
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9167,
+          "std": 0.0,
+          "median": 0.9167,
+          "p05": 0.9167,
+          "p95": 0.9167,
+          "min": 0.9167,
+          "max": 0.9167
+        },
+        "methods": {
+          "best_4edge_hull_huber": 1
+        }
+      },
+      "6010a": {
+        "n": 24,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0833,
+        "corner_px": {
+          "n": 24,
+          "mean": 19.9515,
+          "std": 10.968,
+          "median": 19.5885,
+          "p05": 4.0624,
+          "p95": 37.4427,
+          "min": 3.094,
+          "max": 41.457
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0662,
+          "std": 0.0379,
+          "median": 0.0653,
+          "p05": 0.0123,
+          "p95": 0.1293,
+          "min": 0.01,
+          "max": 0.138
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5641,
+          "std": 0.0685,
+          "median": 1.5966,
+          "p05": 1.4203,
+          "p95": 1.624,
+          "min": 1.4091,
+          "max": 1.6379
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.9066,
+          "std": 0.0076,
+          "median": 0.9073,
+          "p05": 0.892,
+          "p95": 0.9176,
+          "min": 0.8915,
+          "max": 0.9192
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8675,
+          "std": 0.03,
+          "median": 0.8666,
+          "p05": 0.8196,
+          "p95": 0.9149,
+          "min": 0.8072,
+          "max": 0.9179
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.6445,
+          "std": 0.1004,
+          "median": 0.6184,
+          "p05": 0.5091,
+          "p95": 0.8226,
+          "min": 0.5024,
+          "max": 0.894
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.798,
+          "std": 0.0478,
+          "median": 0.8065,
+          "p05": 0.7177,
+          "p95": 0.8749,
+          "min": 0.6881,
+          "max": 0.883
+        },
+        "methods": {
+          "best_4edge_hull_huber": 7,
+          "best_refined_4edge_hull_huber": 9,
+          "best_refined_subpixel_4edge": 1,
+          "best_subpixel_4edge": 2,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_4edge": 3,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "7001a": {
+        "n": 25,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 25,
+          "mean": 19.3364,
+          "std": 9.8995,
+          "median": 17.335,
+          "p05": 6.1506,
+          "p95": 32.7372,
+          "min": 5.8,
+          "max": 33.142
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.0637,
+          "std": 0.0342,
+          "median": 0.0577,
+          "p05": 0.0185,
+          "p95": 0.1114,
+          "min": 0.0174,
+          "max": 0.1134
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.5407,
+          "std": 0.0764,
+          "median": 1.5767,
+          "p05": 1.3675,
+          "p95": 1.5913,
+          "min": 1.3421,
+          "max": 1.6474
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.9429,
+          "std": 0.0127,
+          "median": 0.9379,
+          "p05": 0.9272,
+          "p95": 0.9639,
+          "min": 0.9228,
+          "max": 0.9666
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.8896,
+          "std": 0.0381,
+          "median": 0.8889,
+          "p05": 0.8395,
+          "p95": 0.9387,
+          "min": 0.7993,
+          "max": 0.9389
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.6468,
+          "std": 0.0979,
+          "median": 0.6356,
+          "p05": 0.5254,
+          "p95": 0.8257,
+          "min": 0.4982,
+          "max": 0.8279
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.8297,
+          "std": 0.0558,
+          "median": 0.8128,
+          "p05": 0.7578,
+          "p95": 0.9182,
+          "min": 0.7296,
+          "max": 0.9218
+        },
+        "methods": {
+          "best_4edge_hull_huber": 3,
+          "best_refined_4edge_hull_huber": 15,
+          "best_subpixel_4edge": 2,
+          "best_vp_4edge": 5
+        }
+      },
+      "7004a": {
+        "n": 24,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.125,
+        "corner_px": {
+          "n": 24,
+          "mean": 18.6562,
+          "std": 12.0236,
+          "median": 14.948,
+          "p05": 5.5056,
+          "p95": 34.1822,
+          "min": 2.869,
+          "max": 40.905
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0615,
+          "std": 0.0416,
+          "median": 0.0459,
+          "p05": 0.0165,
+          "p95": 0.1152,
+          "min": 0.0082,
+          "max": 0.1426
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5432,
+          "std": 0.0808,
+          "median": 1.5817,
+          "p05": 1.3595,
+          "p95": 1.5908,
+          "min": 1.3239,
+          "max": 1.6043
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.916,
+          "std": 0.0119,
+          "median": 0.9209,
+          "p05": 0.8967,
+          "p95": 0.9281,
+          "min": 0.8798,
+          "max": 0.9282
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8736,
+          "std": 0.0437,
+          "median": 0.8754,
+          "p05": 0.7992,
+          "p95": 0.9241,
+          "min": 0.7922,
+          "max": 0.9241
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.6601,
+          "std": 0.1275,
+          "median": 0.6504,
+          "p05": 0.4732,
+          "p95": 0.8216,
+          "min": 0.4528,
+          "max": 0.8309
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8402,
+          "std": 0.0658,
+          "median": 0.8268,
+          "p05": 0.772,
+          "p95": 0.9343,
+          "min": 0.7401,
+          "max": 0.9349
+        },
+        "methods": {
+          "best_4edge_hull_huber": 7,
+          "best_refined_4edge_hull_huber": 11,
+          "best_refined_subpixel_minAreaRect": 1,
+          "best_subpixel_4edge": 2,
+          "best_subpixel_approx": 1,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "7010a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 4.239,
+          "std": 0.0,
+          "median": 4.239,
+          "p05": 4.239,
+          "p95": 4.239,
+          "min": 4.239,
+          "max": 4.239
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0127,
+          "std": 0.0,
+          "median": 0.0127,
+          "p05": 0.0127,
+          "p95": 0.0127,
+          "min": 0.0127,
+          "max": 0.0127
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5986,
+          "std": 0.0,
+          "median": 1.5986,
+          "p05": 1.5986,
+          "p95": 1.5986,
+          "min": 1.5986,
+          "max": 1.5986
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.926,
+          "std": 0.0,
+          "median": 0.926,
+          "p05": 0.926,
+          "p95": 0.926,
+          "min": 0.926,
+          "max": 0.926
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9325,
+          "std": 0.0,
+          "median": 0.9325,
+          "p05": 0.9325,
+          "p95": 0.9325,
+          "min": 0.9325,
+          "max": 0.9325
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.8425,
+          "std": 0.0,
+          "median": 0.8425,
+          "p05": 0.8425,
+          "p95": 0.8425,
+          "min": 0.8425,
+          "max": 0.8425
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9212,
+          "std": 0.0,
+          "median": 0.9212,
+          "p05": 0.9212,
+          "p95": 0.9212,
+          "min": 0.9212,
+          "max": 0.9212
+        },
+        "methods": {
+          "best_refined_4edge_hull_huber": 1
+        }
+      },
+      "8001a": {
+        "n": 24,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 24,
+          "mean": 18.2296,
+          "std": 11.0428,
+          "median": 19.8035,
+          "p05": 3.7416,
+          "p95": 33.8918,
+          "min": 2.931,
+          "max": 34.815
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0599,
+          "std": 0.0379,
+          "median": 0.0629,
+          "p05": 0.0118,
+          "p95": 0.1166,
+          "min": 0.0094,
+          "max": 0.1203
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5284,
+          "std": 0.0842,
+          "median": 1.5683,
+          "p05": 1.3362,
+          "p95": 1.5833,
+          "min": 1.3276,
+          "max": 1.5841
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.9204,
+          "std": 0.0085,
+          "median": 0.9227,
+          "p05": 0.9077,
+          "p95": 0.9278,
+          "min": 0.8888,
+          "max": 0.9298
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8777,
+          "std": 0.0431,
+          "median": 0.8625,
+          "p05": 0.8241,
+          "p95": 0.9286,
+          "min": 0.7948,
+          "max": 0.9289
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.6901,
+          "std": 0.1323,
+          "median": 0.6424,
+          "p05": 0.5342,
+          "p95": 0.8744,
+          "min": 0.5222,
+          "max": 0.913
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8337,
+          "std": 0.0555,
+          "median": 0.823,
+          "p05": 0.7724,
+          "p95": 0.9169,
+          "min": 0.7635,
+          "max": 0.9183
+        },
+        "methods": {
+          "best_4edge_hull_huber": 5,
+          "best_refined_4edge_hull_huber": 12,
+          "best_subpixel_4edge": 4,
+          "best_subpixel_approx": 1,
+          "best_vp_4edge": 2
+        }
+      },
+      "8005a": {
+        "n": 25,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.04,
+        "corner_px": {
+          "n": 25,
+          "mean": 20.1584,
+          "std": 11.6074,
+          "median": 18.288,
+          "p05": 6.3106,
+          "p95": 38.9754,
+          "min": 6.046,
+          "max": 40.803
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.067,
+          "std": 0.0411,
+          "median": 0.0597,
+          "p05": 0.0189,
+          "p95": 0.1372,
+          "min": 0.0181,
+          "max": 0.1422
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.5253,
+          "std": 0.0748,
+          "median": 1.5628,
+          "p05": 1.3622,
+          "p95": 1.5788,
+          "min": 1.3404,
+          "max": 1.582
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.9018,
+          "std": 0.006,
+          "median": 0.9038,
+          "p05": 0.8905,
+          "p95": 0.908,
+          "min": 0.8839,
+          "max": 0.9119
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.8432,
+          "std": 0.0543,
+          "median": 0.8495,
+          "p05": 0.7827,
+          "p95": 0.9073,
+          "min": 0.6532,
+          "max": 0.9107
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.6545,
+          "std": 0.0966,
+          "median": 0.6191,
+          "p05": 0.5225,
+          "p95": 0.8261,
+          "min": 0.4921,
+          "max": 0.8538
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.8416,
+          "std": 0.0575,
+          "median": 0.8147,
+          "p05": 0.7683,
+          "p95": 0.9276,
+          "min": 0.7509,
+          "max": 0.9281
+        },
+        "methods": {
+          "best_4edge_hull_huber": 13,
+          "best_refined_4edge_hull_huber": 3,
+          "best_refined_vp_4edge": 1,
+          "best_subpixel_4edge": 5,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_4edge": 2
+        }
+      },
+      "8006a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 4.033,
+          "std": 0.0,
+          "median": 4.033,
+          "p05": 4.033,
+          "p95": 4.033,
+          "min": 4.033,
+          "max": 4.033
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.012,
+          "std": 0.0,
+          "median": 0.012,
+          "p05": 0.012,
+          "p95": 0.012,
+          "min": 0.012,
+          "max": 0.012
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5853,
+          "std": 0.0,
+          "median": 1.5853,
+          "p05": 1.5853,
+          "p95": 1.5853,
+          "min": 1.5853,
+          "max": 1.5853
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.9158,
+          "std": 0.0,
+          "median": 0.9158,
+          "p05": 0.9158,
+          "p95": 0.9158,
+          "min": 0.9158,
+          "max": 0.9158
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9178,
+          "std": 0.0,
+          "median": 0.9178,
+          "p05": 0.9178,
+          "p95": 0.9178,
+          "min": 0.9178,
+          "max": 0.9178
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.8545,
+          "std": 0.0,
+          "median": 0.8545,
+          "p05": 0.8545,
+          "p95": 0.8545,
+          "min": 0.8545,
+          "max": 0.8545
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9368,
+          "std": 0.0,
+          "median": 0.9368,
+          "p05": 0.9368,
+          "p95": 0.9368,
+          "min": 0.9368,
+          "max": 0.9368
+        },
+        "methods": {
+          "best_refined_4edge_hull_huber": 1
+        }
+      },
+      "8007a": {
+        "n": 24,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0833,
+        "corner_px": {
+          "n": 24,
+          "mean": 18.5116,
+          "std": 10.9062,
+          "median": 17.5755,
+          "p05": 5.0312,
+          "p95": 31.5682,
+          "min": 4.786,
+          "max": 39.322
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0612,
+          "std": 0.0382,
+          "median": 0.056,
+          "p05": 0.0151,
+          "p95": 0.1057,
+          "min": 0.0143,
+          "max": 0.1384
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5551,
+          "std": 0.0637,
+          "median": 1.5888,
+          "p05": 1.4076,
+          "p95": 1.5917,
+          "min": 1.3702,
+          "max": 1.612
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.9111,
+          "std": 0.0099,
+          "median": 0.9148,
+          "p05": 0.8887,
+          "p95": 0.9221,
+          "min": 0.8838,
+          "max": 0.9228
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8728,
+          "std": 0.0367,
+          "median": 0.8742,
+          "p05": 0.8069,
+          "p95": 0.9215,
+          "min": 0.8011,
+          "max": 0.9223
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.7037,
+          "std": 0.1066,
+          "median": 0.6689,
+          "p05": 0.5784,
+          "p95": 0.8806,
+          "min": 0.5671,
+          "max": 0.8959
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8426,
+          "std": 0.0703,
+          "median": 0.837,
+          "p05": 0.7396,
+          "p95": 0.9359,
+          "min": 0.7386,
+          "max": 0.9396
+        },
+        "methods": {
+          "best_4edge_hull_huber": 5,
+          "best_refined_4edge_hull_huber": 12,
+          "best_refined_subpixel_minAreaRect": 2,
+          "best_subpixel_4edge": 2,
+          "best_vp_4edge": 3
+        }
+      }
+    }
+  },
+  "pred": {
+    "all": {
+      "n": 422,
+      "quality_ok_rate": 0.8294,
+      "fallback_rate": 0.1114,
+      "corner_px": {
+        "n": 422,
+        "mean": 28.7181,
+        "std": 33.1131,
+        "median": 20.291,
+        "p05": 3.8802,
+        "p95": 117.4573,
+        "min": 2.957,
+        "max": 169.045
+      },
+      "corner_norm": {
+        "n": 422,
+        "mean": 0.0951,
+        "std": 0.1117,
+        "median": 0.0675,
+        "p05": 0.0117,
+        "p95": 0.4017,
+        "min": 0.0093,
+        "max": 0.5893
+      },
+      "projected_ar": {
+        "n": 422,
+        "mean": 1.5505,
+        "std": 0.2559,
+        "median": 1.5814,
+        "p05": 1.3473,
+        "p95": 1.6124,
+        "min": 1.0697,
+        "max": 6.3479
+      },
+      "extent_iou": {
+        "n": 422,
+        "mean": 0.7961,
+        "std": 0.1872,
+        "median": 0.886,
+        "p05": 0.3994,
+        "p95": 0.9203,
+        "min": 0.0126,
+        "max": 0.9497
+      },
+      "fg_coverage": {
+        "n": 422,
+        "mean": 0.779,
+        "std": 0.1759,
+        "median": 0.8421,
+        "p05": 0.4168,
+        "p95": 0.9193,
+        "min": 0.013,
+        "max": 0.9496
+      },
+      "fg_border": {
+        "n": 422,
+        "mean": 0.5449,
+        "std": 0.1903,
+        "median": 0.5617,
+        "p05": 0.1836,
+        "p95": 0.7987,
+        "min": 0.0476,
+        "max": 0.8573
+      },
+      "score": {
+        "n": 422,
+        "mean": 0.7735,
+        "std": 0.147,
+        "median": 0.8035,
+        "p05": 0.4522,
+        "p95": 0.9301,
+        "min": 0.2763,
+        "max": 0.9399
+      },
+      "methods": {
+        "best_4edge_hull_huber": 68,
+        "best_approx_approxPolyDP_0.05": 2,
+        "best_approx_extent_approxPolyDP_0.02": 1,
+        "best_minAreaRect_extent": 5,
+        "best_minAreaRect_hull_fallback": 1,
+        "best_minAreaRect_tray": 2,
+        "best_refined_4edge_hull_huber": 120,
+        "best_refined_minAreaRect_extent": 1,
+        "best_refined_minAreaRect_hull_fallback": 3,
+        "best_refined_minAreaRect_tray": 1,
+        "best_refined_subpixel_4edge": 13,
+        "best_refined_subpixel_approx": 2,
+        "best_refined_subpixel_minAreaRect": 3,
+        "best_refined_vp_4edge": 5,
+        "best_refined_vp_approx": 1,
+        "best_refined_vp_minAreaRect": 5,
+        "best_subpixel_4edge": 123,
+        "best_subpixel_approx": 6,
+        "best_subpixel_minAreaRect": 13,
+        "best_vp_4edge": 28,
+        "best_vp_approx": 6,
+        "best_vp_minAreaRect": 13
+      }
+    },
+    "approx_gt_only": {
+      "n": 421,
+      "quality_ok_rate": 0.8314,
+      "fallback_rate": 0.1116,
+      "corner_px": {
+        "n": 421,
+        "mean": 28.532,
+        "std": 32.9312,
+        "median": 20.284,
+        "p05": 3.88,
+        "p95": 117.494,
+        "min": 2.957,
+        "max": 169.045
+      },
+      "corner_norm": {
+        "n": 421,
+        "mean": 0.0946,
+        "std": 0.1114,
+        "median": 0.067,
+        "p05": 0.0117,
+        "p95": 0.4018,
+        "min": 0.0093,
+        "max": 0.5893
+      },
+      "projected_ar": {
+        "n": 421,
+        "mean": 1.5508,
+        "std": 0.2562,
+        "median": 1.5816,
+        "p05": 1.3472,
+        "p95": 1.6124,
+        "min": 1.0697,
+        "max": 6.3479
+      },
+      "extent_iou": {
+        "n": 421,
+        "mean": 0.7966,
+        "std": 0.1872,
+        "median": 0.8861,
+        "p05": 0.3993,
+        "p95": 0.9203,
+        "min": 0.0126,
+        "max": 0.9497
+      },
+      "fg_coverage": {
+        "n": 421,
+        "mean": 0.7793,
+        "std": 0.1761,
+        "median": 0.8422,
+        "p05": 0.4159,
+        "p95": 0.9193,
+        "min": 0.013,
+        "max": 0.9496
+      },
+      "fg_border": {
+        "n": 421,
+        "mean": 0.5452,
+        "std": 0.1904,
+        "median": 0.5623,
+        "p05": 0.1835,
+        "p95": 0.7987,
+        "min": 0.0476,
+        "max": 0.8573
+      },
+      "score": {
+        "n": 421,
+        "mean": 0.7742,
+        "std": 0.1464,
+        "median": 0.8045,
+        "p05": 0.4522,
+        "p95": 0.9302,
+        "min": 0.2763,
+        "max": 0.9399
+      },
+      "methods": {
+        "best_4edge_hull_huber": 68,
+        "best_approx_approxPolyDP_0.05": 2,
+        "best_approx_extent_approxPolyDP_0.02": 1,
+        "best_minAreaRect_extent": 5,
+        "best_minAreaRect_hull_fallback": 1,
+        "best_minAreaRect_tray": 2,
+        "best_refined_4edge_hull_huber": 119,
+        "best_refined_minAreaRect_extent": 1,
+        "best_refined_minAreaRect_hull_fallback": 3,
+        "best_refined_minAreaRect_tray": 1,
+        "best_refined_subpixel_4edge": 13,
+        "best_refined_subpixel_approx": 2,
+        "best_refined_subpixel_minAreaRect": 3,
+        "best_refined_vp_4edge": 5,
+        "best_refined_vp_approx": 1,
+        "best_refined_vp_minAreaRect": 5,
+        "best_subpixel_4edge": 123,
+        "best_subpixel_approx": 6,
+        "best_subpixel_minAreaRect": 13,
+        "best_vp_4edge": 28,
+        "best_vp_approx": 6,
+        "best_vp_minAreaRect": 13
+      }
+    },
+    "by_scene": {
+      "1001a": {
+        "n": 25,
+        "quality_ok_rate": 0.88,
+        "fallback_rate": 0.2,
+        "corner_px": {
+          "n": 25,
+          "mean": 28.0709,
+          "std": 36.2354,
+          "median": 19.557,
+          "p05": 3.9038,
+          "p95": 115.2764,
+          "min": 3.684,
+          "max": 156.373
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.0934,
+          "std": 0.1247,
+          "median": 0.0637,
+          "p05": 0.0123,
+          "p95": 0.3992,
+          "min": 0.011,
+          "max": 0.5292
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.5718,
+          "std": 0.0685,
+          "median": 1.5874,
+          "p05": 1.4326,
+          "p95": 1.6245,
+          "min": 1.3945,
+          "max": 1.7632
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.8233,
+          "std": 0.177,
+          "median": 0.8951,
+          "p05": 0.4968,
+          "p95": 0.9122,
+          "min": 0.1362,
+          "max": 0.9201
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.7999,
+          "std": 0.1733,
+          "median": 0.8552,
+          "p05": 0.5012,
+          "p95": 0.9114,
+          "min": 0.1186,
+          "max": 0.9198
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.5476,
+          "std": 0.1776,
+          "median": 0.5747,
+          "p05": 0.2475,
+          "p95": 0.7751,
+          "min": 0.1353,
+          "max": 0.7913
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.7887,
+          "std": 0.1387,
+          "median": 0.8229,
+          "p05": 0.4557,
+          "p95": 0.9226,
+          "min": 0.4521,
+          "max": 0.9235
+        },
+        "methods": {
+          "best_4edge_hull_huber": 6,
+          "best_minAreaRect_extent": 1,
+          "best_refined_4edge_hull_huber": 5,
+          "best_refined_minAreaRect_hull_fallback": 1,
+          "best_subpixel_4edge": 7,
+          "best_subpixel_minAreaRect": 3,
+          "best_vp_4edge": 2
+        }
+      },
+      "1005a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 6.031,
+          "std": 0.0,
+          "median": 6.031,
+          "p05": 6.031,
+          "p95": 6.031,
+          "min": 6.031,
+          "max": 6.031
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0181,
+          "std": 0.0,
+          "median": 0.0181,
+          "p05": 0.0181,
+          "p95": 0.0181,
+          "min": 0.0181,
+          "max": 0.0181
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5767,
+          "std": 0.0,
+          "median": 1.5767,
+          "p05": 1.5767,
+          "p95": 1.5767,
+          "min": 1.5767,
+          "max": 1.5767
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.9018,
+          "std": 0.0,
+          "median": 0.9018,
+          "p05": 0.9018,
+          "p95": 0.9018,
+          "min": 0.9018,
+          "max": 0.9018
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9133,
+          "std": 0.0,
+          "median": 0.9133,
+          "p05": 0.9133,
+          "p95": 0.9133,
+          "min": 0.9133,
+          "max": 0.9133
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.8021,
+          "std": 0.0,
+          "median": 0.8021,
+          "p05": 0.8021,
+          "p95": 0.8021,
+          "min": 0.8021,
+          "max": 0.8021
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.8923,
+          "std": 0.0,
+          "median": 0.8923,
+          "p05": 0.8923,
+          "p95": 0.8923,
+          "min": 0.8923,
+          "max": 0.8923
+        },
+        "methods": {
+          "best_subpixel_4edge": 1
+        }
+      },
+      "1006a": {
+        "n": 24,
+        "quality_ok_rate": 0.75,
+        "fallback_rate": 0.0833,
+        "corner_px": {
+          "n": 24,
+          "mean": 39.3405,
+          "std": 47.7328,
+          "median": 20.6875,
+          "p05": 5.1645,
+          "p95": 143.1329,
+          "min": 3.232,
+          "max": 152.744
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.1317,
+          "std": 0.1636,
+          "median": 0.0646,
+          "p05": 0.0154,
+          "p95": 0.4833,
+          "min": 0.0103,
+          "max": 0.515
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5114,
+          "std": 0.1081,
+          "median": 1.5762,
+          "p05": 1.2545,
+          "p95": 1.5839,
+          "min": 1.232,
+          "max": 1.6082
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.79,
+          "std": 0.138,
+          "median": 0.8714,
+          "p05": 0.5513,
+          "p95": 0.9031,
+          "min": 0.5209,
+          "max": 0.9039
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.7815,
+          "std": 0.1289,
+          "median": 0.8368,
+          "p05": 0.5589,
+          "p95": 0.9092,
+          "min": 0.528,
+          "max": 0.9105
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.5376,
+          "std": 0.1823,
+          "median": 0.487,
+          "p05": 0.2932,
+          "p95": 0.7879,
+          "min": 0.2628,
+          "max": 0.7904
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.7473,
+          "std": 0.1649,
+          "median": 0.7885,
+          "p05": 0.4489,
+          "p95": 0.9194,
+          "min": 0.4288,
+          "max": 0.9205
+        },
+        "methods": {
+          "best_refined_4edge_hull_huber": 9,
+          "best_refined_minAreaRect_hull_fallback": 1,
+          "best_refined_subpixel_4edge": 3,
+          "best_subpixel_4edge": 8,
+          "best_vp_4edge": 2,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "2001a": {
+        "n": 24,
+        "quality_ok_rate": 0.75,
+        "fallback_rate": 0.0417,
+        "corner_px": {
+          "n": 24,
+          "mean": 32.407,
+          "std": 35.9349,
+          "median": 21.036,
+          "p05": 4.199,
+          "p95": 104.6657,
+          "min": 3.448,
+          "max": 151.503
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.1074,
+          "std": 0.1206,
+          "median": 0.0683,
+          "p05": 0.0125,
+          "p95": 0.3511,
+          "min": 0.0103,
+          "max": 0.505
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5327,
+          "std": 0.0936,
+          "median": 1.5726,
+          "p05": 1.3682,
+          "p95": 1.6215,
+          "min": 1.3606,
+          "max": 1.7429
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.7675,
+          "std": 0.1531,
+          "median": 0.8587,
+          "p05": 0.4997,
+          "p95": 0.9006,
+          "min": 0.4358,
+          "max": 0.9031
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.7677,
+          "std": 0.1391,
+          "median": 0.8268,
+          "p05": 0.5114,
+          "p95": 0.9053,
+          "min": 0.4331,
+          "max": 0.9112
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.5392,
+          "std": 0.1802,
+          "median": 0.5605,
+          "p05": 0.2276,
+          "p95": 0.7781,
+          "min": 0.1882,
+          "max": 0.8359
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.7425,
+          "std": 0.1459,
+          "median": 0.7838,
+          "p05": 0.4529,
+          "p95": 0.9098,
+          "min": 0.4495,
+          "max": 0.9152
+        },
+        "methods": {
+          "best_4edge_hull_huber": 4,
+          "best_approx_approxPolyDP_0.05": 1,
+          "best_refined_4edge_hull_huber": 6,
+          "best_subpixel_4edge": 8,
+          "best_vp_4edge": 2,
+          "best_vp_approx": 2,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "2002a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 5.091,
+          "std": 0.0,
+          "median": 5.091,
+          "p05": 5.091,
+          "p95": 5.091,
+          "min": 5.091,
+          "max": 5.091
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0152,
+          "std": 0.0,
+          "median": 0.0152,
+          "p05": 0.0152,
+          "p95": 0.0152,
+          "min": 0.0152,
+          "max": 0.0152
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.589,
+          "std": 0.0,
+          "median": 1.589,
+          "p05": 1.589,
+          "p95": 1.589,
+          "min": 1.589,
+          "max": 1.589
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.8944,
+          "std": 0.0,
+          "median": 0.8944,
+          "p05": 0.8944,
+          "p95": 0.8944,
+          "min": 0.8944,
+          "max": 0.8944
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9009,
+          "std": 0.0,
+          "median": 0.9009,
+          "p05": 0.9009,
+          "p95": 0.9009,
+          "min": 0.9009,
+          "max": 0.9009
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.7742,
+          "std": 0.0,
+          "median": 0.7742,
+          "p05": 0.7742,
+          "p95": 0.7742,
+          "min": 0.7742,
+          "max": 0.7742
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9186,
+          "std": 0.0,
+          "median": 0.9186,
+          "p05": 0.9186,
+          "p95": 0.9186,
+          "min": 0.9186,
+          "max": 0.9186
+        },
+        "methods": {
+          "best_4edge_hull_huber": 1
+        }
+      },
+      "2003a": {
+        "n": 25,
+        "quality_ok_rate": 0.92,
+        "fallback_rate": 0.04,
+        "corner_px": {
+          "n": 25,
+          "mean": 23.6763,
+          "std": 25.6965,
+          "median": 15.978,
+          "p05": 3.1502,
+          "p95": 71.535,
+          "min": 2.957,
+          "max": 119.306
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.0782,
+          "std": 0.0869,
+          "median": 0.0489,
+          "p05": 0.0096,
+          "p95": 0.2368,
+          "min": 0.0093,
+          "max": 0.4018
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.517,
+          "std": 0.0911,
+          "median": 1.574,
+          "p05": 1.3518,
+          "p95": 1.5864,
+          "min": 1.347,
+          "max": 1.5906
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.8105,
+          "std": 0.1432,
+          "median": 0.8707,
+          "p05": 0.4975,
+          "p95": 0.9026,
+          "min": 0.3966,
+          "max": 0.9052
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.7885,
+          "std": 0.131,
+          "median": 0.8312,
+          "p05": 0.5188,
+          "p95": 0.9065,
+          "min": 0.4639,
+          "max": 0.9089
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.5751,
+          "std": 0.1754,
+          "median": 0.5703,
+          "p05": 0.2496,
+          "p95": 0.8094,
+          "min": 0.2215,
+          "max": 0.8123
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.7962,
+          "std": 0.1227,
+          "median": 0.8164,
+          "p05": 0.6012,
+          "p95": 0.9339,
+          "min": 0.4412,
+          "max": 0.9345
+        },
+        "methods": {
+          "best_4edge_hull_huber": 3,
+          "best_refined_4edge_hull_huber": 8,
+          "best_refined_subpixel_minAreaRect": 1,
+          "best_refined_vp_4edge": 1,
+          "best_subpixel_4edge": 8,
+          "best_subpixel_approx": 1,
+          "best_vp_4edge": 3
+        }
+      },
+      "3001a": {
+        "n": 24,
+        "quality_ok_rate": 0.9167,
+        "fallback_rate": 0.0833,
+        "corner_px": {
+          "n": 24,
+          "mean": 23.6837,
+          "std": 18.0939,
+          "median": 25.8815,
+          "p05": 4.0348,
+          "p95": 56.2778,
+          "min": 3.381,
+          "max": 78.001
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0789,
+          "std": 0.0614,
+          "median": 0.085,
+          "p05": 0.0121,
+          "p95": 0.1933,
+          "min": 0.0101,
+          "max": 0.2496
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5349,
+          "std": 0.096,
+          "median": 1.5896,
+          "p05": 1.3651,
+          "p95": 1.6021,
+          "min": 1.3217,
+          "max": 1.6033
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.8108,
+          "std": 0.192,
+          "median": 0.8981,
+          "p05": 0.4206,
+          "p95": 0.9395,
+          "min": 0.2035,
+          "max": 0.9467
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.7954,
+          "std": 0.1778,
+          "median": 0.8604,
+          "p05": 0.4382,
+          "p95": 0.93,
+          "min": 0.2082,
+          "max": 0.9418
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.6051,
+          "std": 0.1475,
+          "median": 0.5705,
+          "p05": 0.4094,
+          "p95": 0.8238,
+          "min": 0.1848,
+          "max": 0.8302
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.7913,
+          "std": 0.1136,
+          "median": 0.8158,
+          "p05": 0.5827,
+          "p95": 0.9218,
+          "min": 0.5027,
+          "max": 0.9233
+        },
+        "methods": {
+          "best_4edge_hull_huber": 2,
+          "best_refined_4edge_hull_huber": 1,
+          "best_refined_minAreaRect_extent": 1,
+          "best_subpixel_4edge": 18,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_4edge": 1
+        }
+      },
+      "3004a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 4.203,
+          "std": 0.0,
+          "median": 4.203,
+          "p05": 4.203,
+          "p95": 4.203,
+          "min": 4.203,
+          "max": 4.203
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0128,
+          "std": 0.0,
+          "median": 0.0128,
+          "p05": 0.0128,
+          "p95": 0.0128,
+          "min": 0.0128,
+          "max": 0.0128
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.597,
+          "std": 0.0,
+          "median": 1.597,
+          "p05": 1.597,
+          "p95": 1.597,
+          "min": 1.597,
+          "max": 1.597
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.9228,
+          "std": 0.0,
+          "median": 0.9228,
+          "p05": 0.9228,
+          "p95": 0.9228,
+          "min": 0.9228,
+          "max": 0.9228
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9294,
+          "std": 0.0,
+          "median": 0.9294,
+          "p05": 0.9294,
+          "p95": 0.9294,
+          "min": 0.9294,
+          "max": 0.9294
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.6725,
+          "std": 0.0,
+          "median": 0.6725,
+          "p05": 0.6725,
+          "p95": 0.6725,
+          "min": 0.6725,
+          "max": 0.6725
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.8983,
+          "std": 0.0,
+          "median": 0.8983,
+          "p05": 0.8983,
+          "p95": 0.8983,
+          "min": 0.8983,
+          "max": 0.8983
+        },
+        "methods": {
+          "best_subpixel_4edge": 1
+        }
+      },
+      "4001a": {
+        "n": 24,
+        "quality_ok_rate": 0.75,
+        "fallback_rate": 0.1667,
+        "corner_px": {
+          "n": 24,
+          "mean": 34.7263,
+          "std": 34.7771,
+          "median": 25.6545,
+          "p05": 5.0862,
+          "p95": 115.6078,
+          "min": 3.821,
+          "max": 124.615
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.1125,
+          "std": 0.112,
+          "median": 0.0853,
+          "p05": 0.0154,
+          "p95": 0.3537,
+          "min": 0.0115,
+          "max": 0.4226
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.57,
+          "std": 0.0982,
+          "median": 1.5926,
+          "p05": 1.3921,
+          "p95": 1.6633,
+          "min": 1.3206,
+          "max": 1.834
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.7965,
+          "std": 0.1596,
+          "median": 0.8881,
+          "p05": 0.4809,
+          "p95": 0.914,
+          "min": 0.4615,
+          "max": 0.9162
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.7743,
+          "std": 0.1348,
+          "median": 0.8255,
+          "p05": 0.4916,
+          "p95": 0.9129,
+          "min": 0.4773,
+          "max": 0.9192
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.5235,
+          "std": 0.1837,
+          "median": 0.5585,
+          "p05": 0.1627,
+          "p95": 0.7474,
+          "min": 0.1289,
+          "max": 0.7889
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.7349,
+          "std": 0.1531,
+          "median": 0.7525,
+          "p05": 0.4368,
+          "p95": 0.9203,
+          "min": 0.4184,
+          "max": 0.9282
+        },
+        "methods": {
+          "best_4edge_hull_huber": 6,
+          "best_approx_approxPolyDP_0.05": 1,
+          "best_minAreaRect_tray": 2,
+          "best_refined_4edge_hull_huber": 3,
+          "best_refined_subpixel_4edge": 2,
+          "best_refined_subpixel_approx": 1,
+          "best_refined_vp_4edge": 1,
+          "best_subpixel_4edge": 4,
+          "best_subpixel_approx": 1,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_4edge": 1,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "4002a": {
+        "n": 25,
+        "quality_ok_rate": 0.92,
+        "fallback_rate": 0.08,
+        "corner_px": {
+          "n": 25,
+          "mean": 20.5622,
+          "std": 21.3961,
+          "median": 13.09,
+          "p05": 3.974,
+          "p95": 32.9106,
+          "min": 3.935,
+          "max": 113.826
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.0684,
+          "std": 0.0731,
+          "median": 0.0423,
+          "p05": 0.0119,
+          "p95": 0.1127,
+          "min": 0.0118,
+          "max": 0.3857
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.5608,
+          "std": 0.0929,
+          "median": 1.5936,
+          "p05": 1.3869,
+          "p95": 1.6141,
+          "min": 1.3295,
+          "max": 1.8076
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.8574,
+          "std": 0.1109,
+          "median": 0.904,
+          "p05": 0.5819,
+          "p95": 0.9252,
+          "min": 0.5236,
+          "max": 0.9357
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.8335,
+          "std": 0.1049,
+          "median": 0.8646,
+          "p05": 0.5932,
+          "p95": 0.9095,
+          "min": 0.5215,
+          "max": 0.9155
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.5927,
+          "std": 0.1476,
+          "median": 0.6034,
+          "p05": 0.3043,
+          "p95": 0.7847,
+          "min": 0.246,
+          "max": 0.8191
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.8157,
+          "std": 0.107,
+          "median": 0.831,
+          "p05": 0.6313,
+          "p95": 0.933,
+          "min": 0.4863,
+          "max": 0.9346
+        },
+        "methods": {
+          "best_4edge_hull_huber": 3,
+          "best_refined_4edge_hull_huber": 11,
+          "best_refined_subpixel_approx": 1,
+          "best_subpixel_4edge": 6,
+          "best_subpixel_minAreaRect": 2,
+          "best_vp_4edge": 2
+        }
+      },
+      "4003a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 3.814,
+          "std": 0.0,
+          "median": 3.814,
+          "p05": 3.814,
+          "p95": 3.814,
+          "min": 3.814,
+          "max": 3.814
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0115,
+          "std": 0.0,
+          "median": 0.0115,
+          "p05": 0.0115,
+          "p95": 0.0115,
+          "min": 0.0115,
+          "max": 0.0115
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5934,
+          "std": 0.0,
+          "median": 1.5934,
+          "p05": 1.5934,
+          "p95": 1.5934,
+          "min": 1.5934,
+          "max": 1.5934
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.9107,
+          "std": 0.0,
+          "median": 0.9107,
+          "p05": 0.9107,
+          "p95": 0.9107,
+          "min": 0.9107,
+          "max": 0.9107
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9169,
+          "std": 0.0,
+          "median": 0.9169,
+          "p05": 0.9169,
+          "p95": 0.9169,
+          "min": 0.9169,
+          "max": 0.9169
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.8176,
+          "std": 0.0,
+          "median": 0.8176,
+          "p05": 0.8176,
+          "p95": 0.8176,
+          "min": 0.8176,
+          "max": 0.8176
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9336,
+          "std": 0.0,
+          "median": 0.9336,
+          "p05": 0.9336,
+          "p95": 0.9336,
+          "min": 0.9336,
+          "max": 0.9336
+        },
+        "methods": {
+          "best_subpixel_4edge": 1
+        }
+      },
+      "5001a": {
+        "n": 24,
+        "quality_ok_rate": 0.8333,
+        "fallback_rate": 0.125,
+        "corner_px": {
+          "n": 24,
+          "mean": 26.5012,
+          "std": 25.8107,
+          "median": 21.1385,
+          "p05": 3.8881,
+          "p95": 81.0566,
+          "min": 3.783,
+          "max": 114.414
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0881,
+          "std": 0.0878,
+          "median": 0.0696,
+          "p05": 0.0116,
+          "p95": 0.2742,
+          "min": 0.0112,
+          "max": 0.3859
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5456,
+          "std": 0.1107,
+          "median": 1.587,
+          "p05": 1.3621,
+          "p95": 1.6189,
+          "min": 1.3256,
+          "max": 1.8782
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.7879,
+          "std": 0.1904,
+          "median": 0.8754,
+          "p05": 0.4968,
+          "p95": 0.9121,
+          "min": 0.1591,
+          "max": 0.9141
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.7758,
+          "std": 0.1788,
+          "median": 0.8391,
+          "p05": 0.514,
+          "p95": 0.9182,
+          "min": 0.1564,
+          "max": 0.9197
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.5152,
+          "std": 0.1994,
+          "median": 0.526,
+          "p05": 0.2305,
+          "p95": 0.793,
+          "min": 0.0689,
+          "max": 0.8453
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.7595,
+          "std": 0.1527,
+          "median": 0.795,
+          "p05": 0.4483,
+          "p95": 0.9135,
+          "min": 0.3616,
+          "max": 0.9173
+        },
+        "methods": {
+          "best_4edge_hull_huber": 3,
+          "best_minAreaRect_extent": 1,
+          "best_refined_4edge_hull_huber": 7,
+          "best_refined_vp_4edge": 1,
+          "best_subpixel_4edge": 9,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_approx": 1,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "5006a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 3.919,
+          "std": 0.0,
+          "median": 3.919,
+          "p05": 3.919,
+          "p95": 3.919,
+          "min": 3.919,
+          "max": 3.919
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0118,
+          "std": 0.0,
+          "median": 0.0118,
+          "p05": 0.0118,
+          "p95": 0.0118,
+          "min": 0.0118,
+          "max": 0.0118
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5952,
+          "std": 0.0,
+          "median": 1.5952,
+          "p05": 1.5952,
+          "p95": 1.5952,
+          "min": 1.5952,
+          "max": 1.5952
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.9149,
+          "std": 0.0,
+          "median": 0.9149,
+          "p05": 0.9149,
+          "p95": 0.9149,
+          "min": 0.9149,
+          "max": 0.9149
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9211,
+          "std": 0.0,
+          "median": 0.9211,
+          "p05": 0.9211,
+          "p95": 0.9211,
+          "min": 0.9211,
+          "max": 0.9211
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.7981,
+          "std": 0.0,
+          "median": 0.7981,
+          "p05": 0.7981,
+          "p95": 0.7981,
+          "min": 0.7981,
+          "max": 0.7981
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.925,
+          "std": 0.0,
+          "median": 0.925,
+          "p05": 0.925,
+          "p95": 0.925,
+          "min": 0.925,
+          "max": 0.925
+        },
+        "methods": {
+          "best_subpixel_4edge": 1
+        }
+      },
+      "5007a": {
+        "n": 24,
+        "quality_ok_rate": 0.8333,
+        "fallback_rate": 0.125,
+        "corner_px": {
+          "n": 24,
+          "mean": 19.5373,
+          "std": 14.5588,
+          "median": 18.3845,
+          "p05": 4.2661,
+          "p95": 30.6804,
+          "min": 4.195,
+          "max": 72.768
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0645,
+          "std": 0.0482,
+          "median": 0.06,
+          "p05": 0.0129,
+          "p95": 0.1041,
+          "min": 0.0127,
+          "max": 0.2344
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5315,
+          "std": 0.1104,
+          "median": 1.5836,
+          "p05": 1.2646,
+          "p95": 1.592,
+          "min": 1.2359,
+          "max": 1.6304
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.7734,
+          "std": 0.2763,
+          "median": 0.9049,
+          "p05": 0.135,
+          "p95": 0.9243,
+          "min": 0.0976,
+          "max": 0.925
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.7607,
+          "std": 0.2521,
+          "median": 0.8698,
+          "p05": 0.1478,
+          "p95": 0.9171,
+          "min": 0.1001,
+          "max": 0.9224
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.5181,
+          "std": 0.212,
+          "median": 0.6119,
+          "p05": 0.0693,
+          "p95": 0.7278,
+          "min": 0.0493,
+          "max": 0.7529
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8039,
+          "std": 0.1527,
+          "median": 0.8554,
+          "p05": 0.4714,
+          "p95": 0.935,
+          "min": 0.3828,
+          "max": 0.9358
+        },
+        "methods": {
+          "best_4edge_hull_huber": 10,
+          "best_refined_4edge_hull_huber": 7,
+          "best_refined_minAreaRect_tray": 1,
+          "best_refined_subpixel_minAreaRect": 1,
+          "best_subpixel_4edge": 2,
+          "best_subpixel_approx": 2,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "5011a": {
+        "n": 25,
+        "quality_ok_rate": 0.88,
+        "fallback_rate": 0.04,
+        "corner_px": {
+          "n": 25,
+          "mean": 22.2268,
+          "std": 20.7956,
+          "median": 15.07,
+          "p05": 3.5116,
+          "p95": 64.28,
+          "min": 3.118,
+          "max": 92.276
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.0731,
+          "std": 0.0698,
+          "median": 0.046,
+          "p05": 0.0106,
+          "p95": 0.2127,
+          "min": 0.0102,
+          "max": 0.3075
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.5425,
+          "std": 0.0871,
+          "median": 1.5888,
+          "p05": 1.3503,
+          "p95": 1.5939,
+          "min": 1.3221,
+          "max": 1.6245
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.8457,
+          "std": 0.1424,
+          "median": 0.9046,
+          "p05": 0.5197,
+          "p95": 0.9184,
+          "min": 0.3309,
+          "max": 0.9189
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.8231,
+          "std": 0.1354,
+          "median": 0.8575,
+          "p05": 0.5178,
+          "p95": 0.9214,
+          "min": 0.3314,
+          "max": 0.9235
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.574,
+          "std": 0.1784,
+          "median": 0.5605,
+          "p05": 0.2045,
+          "p95": 0.8005,
+          "min": 0.062,
+          "max": 0.8158
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.8285,
+          "std": 0.0891,
+          "median": 0.8311,
+          "p05": 0.6589,
+          "p95": 0.939,
+          "min": 0.5941,
+          "max": 0.9399
+        },
+        "methods": {
+          "best_4edge_hull_huber": 4,
+          "best_refined_4edge_hull_huber": 12,
+          "best_refined_subpixel_4edge": 1,
+          "best_refined_vp_4edge": 2,
+          "best_refined_vp_minAreaRect": 1,
+          "best_subpixel_4edge": 2,
+          "best_vp_4edge": 3
+        }
+      },
+      "6001a": {
+        "n": 24,
+        "quality_ok_rate": 0.8333,
+        "fallback_rate": 0.0833,
+        "corner_px": {
+          "n": 24,
+          "mean": 31.3444,
+          "std": 33.5243,
+          "median": 25.4545,
+          "p05": 4.3784,
+          "p95": 114.0486,
+          "min": 3.421,
+          "max": 134.902
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.104,
+          "std": 0.112,
+          "median": 0.0851,
+          "p05": 0.0131,
+          "p95": 0.3869,
+          "min": 0.0113,
+          "max": 0.4383
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5355,
+          "std": 0.0966,
+          "median": 1.5913,
+          "p05": 1.345,
+          "p95": 1.6089,
+          "min": 1.27,
+          "max": 1.6123
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.7848,
+          "std": 0.1979,
+          "median": 0.8912,
+          "p05": 0.3374,
+          "p95": 0.9138,
+          "min": 0.2204,
+          "max": 0.9211
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.7631,
+          "std": 0.1694,
+          "median": 0.8314,
+          "p05": 0.4533,
+          "p95": 0.8997,
+          "min": 0.2159,
+          "max": 0.9147
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.5253,
+          "std": 0.1845,
+          "median": 0.5875,
+          "p05": 0.189,
+          "p95": 0.7321,
+          "min": 0.1169,
+          "max": 0.7981
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.7776,
+          "std": 0.1377,
+          "median": 0.8131,
+          "p05": 0.5079,
+          "p95": 0.9252,
+          "min": 0.4472,
+          "max": 0.9307
+        },
+        "methods": {
+          "best_4edge_hull_huber": 8,
+          "best_refined_4edge_hull_huber": 4,
+          "best_refined_subpixel_4edge": 1,
+          "best_refined_vp_minAreaRect": 1,
+          "best_subpixel_4edge": 3,
+          "best_subpixel_approx": 1,
+          "best_vp_4edge": 3,
+          "best_vp_approx": 2,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "6004a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 3.816,
+          "std": 0.0,
+          "median": 3.816,
+          "p05": 3.816,
+          "p95": 3.816,
+          "min": 3.816,
+          "max": 3.816
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0115,
+          "std": 0.0,
+          "median": 0.0115,
+          "p05": 0.0115,
+          "p95": 0.0115,
+          "min": 0.0115,
+          "max": 0.0115
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5898,
+          "std": 0.0,
+          "median": 1.5898,
+          "p05": 1.5898,
+          "p95": 1.5898,
+          "min": 1.5898,
+          "max": 1.5898
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.9202,
+          "std": 0.0,
+          "median": 0.9202,
+          "p05": 0.9202,
+          "p95": 0.9202,
+          "min": 0.9202,
+          "max": 0.9202
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9359,
+          "std": 0.0,
+          "median": 0.9359,
+          "p05": 0.9359,
+          "p95": 0.9359,
+          "min": 0.9359,
+          "max": 0.9359
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.7294,
+          "std": 0.0,
+          "median": 0.7294,
+          "p05": 0.7294,
+          "p95": 0.7294,
+          "min": 0.7294,
+          "max": 0.7294
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9232,
+          "std": 0.0,
+          "median": 0.9232,
+          "p05": 0.9232,
+          "p95": 0.9232,
+          "min": 0.9232,
+          "max": 0.9232
+        },
+        "methods": {
+          "best_subpixel_4edge": 1
+        }
+      },
+      "6010a": {
+        "n": 24,
+        "quality_ok_rate": 0.75,
+        "fallback_rate": 0.125,
+        "corner_px": {
+          "n": 24,
+          "mean": 37.7485,
+          "std": 41.8858,
+          "median": 24.352,
+          "p05": 5.3254,
+          "p95": 130.4694,
+          "min": 3.885,
+          "max": 169.045
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.1259,
+          "std": 0.1436,
+          "median": 0.0829,
+          "p05": 0.0162,
+          "p95": 0.4358,
+          "min": 0.0117,
+          "max": 0.5893
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.7539,
+          "std": 0.9615,
+          "median": 1.5964,
+          "p05": 1.4167,
+          "p95": 1.6273,
+          "min": 1.2725,
+          "max": 6.3479
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.7461,
+          "std": 0.2152,
+          "median": 0.877,
+          "p05": 0.3251,
+          "p95": 0.9017,
+          "min": 0.1371,
+          "max": 0.9034
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.7282,
+          "std": 0.2109,
+          "median": 0.8331,
+          "p05": 0.3378,
+          "p95": 0.9098,
+          "min": 0.0916,
+          "max": 0.9121
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.508,
+          "std": 0.2077,
+          "median": 0.5405,
+          "p05": 0.136,
+          "p95": 0.7923,
+          "min": 0.0879,
+          "max": 0.8573
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.7169,
+          "std": 0.1406,
+          "median": 0.7581,
+          "p05": 0.4314,
+          "p95": 0.8693,
+          "min": 0.3329,
+          "max": 0.8825
+        },
+        "methods": {
+          "best_4edge_hull_huber": 3,
+          "best_minAreaRect_extent": 1,
+          "best_refined_4edge_hull_huber": 6,
+          "best_refined_subpixel_4edge": 2,
+          "best_refined_vp_approx": 1,
+          "best_subpixel_4edge": 8,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_4edge": 1,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "7001a": {
+        "n": 25,
+        "quality_ok_rate": 0.84,
+        "fallback_rate": 0.12,
+        "corner_px": {
+          "n": 25,
+          "mean": 22.3172,
+          "std": 14.3558,
+          "median": 24.412,
+          "p05": 6.1728,
+          "p95": 40.8336,
+          "min": 5.813,
+          "max": 70.953
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.0737,
+          "std": 0.0489,
+          "median": 0.0798,
+          "p05": 0.0185,
+          "p95": 0.1391,
+          "min": 0.0174,
+          "max": 0.2362
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.5804,
+          "std": 0.1605,
+          "median": 1.5827,
+          "p05": 1.4018,
+          "p95": 1.7649,
+          "min": 1.279,
+          "max": 2.227
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.7697,
+          "std": 0.2912,
+          "median": 0.9031,
+          "p05": 0.0864,
+          "p95": 0.944,
+          "min": 0.0126,
+          "max": 0.9497
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.7423,
+          "std": 0.2788,
+          "median": 0.8503,
+          "p05": 0.1318,
+          "p95": 0.9463,
+          "min": 0.013,
+          "max": 0.9496
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.5066,
+          "std": 0.1988,
+          "median": 0.518,
+          "p05": 0.1005,
+          "p95": 0.7294,
+          "min": 0.0476,
+          "max": 0.7623
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.7553,
+          "std": 0.1718,
+          "median": 0.7972,
+          "p05": 0.3434,
+          "p95": 0.92,
+          "min": 0.2763,
+          "max": 0.9238
+        },
+        "methods": {
+          "best_4edge_hull_huber": 6,
+          "best_approx_extent_approxPolyDP_0.02": 1,
+          "best_refined_4edge_hull_huber": 11,
+          "best_refined_vp_minAreaRect": 2,
+          "best_subpixel_4edge": 2,
+          "best_vp_4edge": 1,
+          "best_vp_approx": 1,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "7004a": {
+        "n": 24,
+        "quality_ok_rate": 0.7083,
+        "fallback_rate": 0.2083,
+        "corner_px": {
+          "n": 24,
+          "mean": 38.4169,
+          "std": 47.0433,
+          "median": 15.096,
+          "p05": 5.4657,
+          "p95": 135.7036,
+          "min": 3.287,
+          "max": 149.637
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.1264,
+          "std": 0.1573,
+          "median": 0.048,
+          "p05": 0.0162,
+          "p95": 0.4574,
+          "min": 0.0107,
+          "max": 0.5057
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5032,
+          "std": 0.0932,
+          "median": 1.5724,
+          "p05": 1.37,
+          "p95": 1.5964,
+          "min": 1.3456,
+          "max": 1.5976
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.7565,
+          "std": 0.2004,
+          "median": 0.8808,
+          "p05": 0.307,
+          "p95": 0.9085,
+          "min": 0.2455,
+          "max": 0.9157
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.7458,
+          "std": 0.1903,
+          "median": 0.82,
+          "p05": 0.3103,
+          "p95": 0.9104,
+          "min": 0.2279,
+          "max": 0.9147
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.5044,
+          "std": 0.1969,
+          "median": 0.4956,
+          "p05": 0.2543,
+          "p95": 0.7629,
+          "min": 0.0611,
+          "max": 0.7778
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.7374,
+          "std": 0.1725,
+          "median": 0.7702,
+          "p05": 0.4538,
+          "p95": 0.93,
+          "min": 0.4501,
+          "max": 0.931
+        },
+        "methods": {
+          "best_4edge_hull_huber": 3,
+          "best_minAreaRect_hull_fallback": 1,
+          "best_refined_4edge_hull_huber": 7,
+          "best_refined_minAreaRect_hull_fallback": 1,
+          "best_refined_subpixel_4edge": 1,
+          "best_subpixel_4edge": 6,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_4edge": 2,
+          "best_vp_minAreaRect": 2
+        }
+      },
+      "7010a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 4.232,
+          "std": 0.0,
+          "median": 4.232,
+          "p05": 4.232,
+          "p95": 4.232,
+          "min": 4.232,
+          "max": 4.232
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.0127,
+          "std": 0.0,
+          "median": 0.0127,
+          "p05": 0.0127,
+          "p95": 0.0127,
+          "min": 0.0127,
+          "max": 0.0127
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5985,
+          "std": 0.0,
+          "median": 1.5985,
+          "p05": 1.5985,
+          "p95": 1.5985,
+          "min": 1.5985,
+          "max": 1.5985
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.9263,
+          "std": 0.0,
+          "median": 0.9263,
+          "p05": 0.9263,
+          "p95": 0.9263,
+          "min": 0.9263,
+          "max": 0.9263
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9346,
+          "std": 0.0,
+          "median": 0.9346,
+          "p05": 0.9346,
+          "p95": 0.9346,
+          "min": 0.9346,
+          "max": 0.9346
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.7561,
+          "std": 0.0,
+          "median": 0.7561,
+          "p05": 0.7561,
+          "p95": 0.7561,
+          "min": 0.7561,
+          "max": 0.7561
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9211,
+          "std": 0.0,
+          "median": 0.9211,
+          "p05": 0.9211,
+          "p95": 0.9211,
+          "min": 0.9211,
+          "max": 0.9211
+        },
+        "methods": {
+          "best_refined_4edge_hull_huber": 1
+        }
+      },
+      "8001a": {
+        "n": 24,
+        "quality_ok_rate": 0.8333,
+        "fallback_rate": 0.1667,
+        "corner_px": {
+          "n": 24,
+          "mean": 33.8443,
+          "std": 40.6286,
+          "median": 19.812,
+          "p05": 3.5466,
+          "p95": 127.2486,
+          "min": 3.386,
+          "max": 144.522
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.1117,
+          "std": 0.1356,
+          "median": 0.063,
+          "p05": 0.0114,
+          "p95": 0.4211,
+          "min": 0.0108,
+          "max": 0.4831
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5238,
+          "std": 0.0729,
+          "median": 1.5676,
+          "p05": 1.3711,
+          "p95": 1.5736,
+          "min": 1.3351,
+          "max": 1.5837
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.7902,
+          "std": 0.1755,
+          "median": 0.8803,
+          "p05": 0.504,
+          "p95": 0.9062,
+          "min": 0.219,
+          "max": 0.909
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.7753,
+          "std": 0.1691,
+          "median": 0.8306,
+          "p05": 0.5054,
+          "p95": 0.914,
+          "min": 0.2132,
+          "max": 0.9165
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.5295,
+          "std": 0.205,
+          "median": 0.523,
+          "p05": 0.1942,
+          "p95": 0.8047,
+          "min": 0.0645,
+          "max": 0.8105
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.7489,
+          "std": 0.1668,
+          "median": 0.7812,
+          "p05": 0.4057,
+          "p95": 0.9127,
+          "min": 0.3321,
+          "max": 0.9135
+        },
+        "methods": {
+          "best_4edge_hull_huber": 2,
+          "best_minAreaRect_extent": 2,
+          "best_refined_4edge_hull_huber": 4,
+          "best_refined_subpixel_4edge": 1,
+          "best_refined_vp_minAreaRect": 1,
+          "best_subpixel_4edge": 11,
+          "best_vp_4edge": 2,
+          "best_vp_minAreaRect": 1
+        }
+      },
+      "8005a": {
+        "n": 25,
+        "quality_ok_rate": 0.68,
+        "fallback_rate": 0.16,
+        "corner_px": {
+          "n": 25,
+          "mean": 40.7442,
+          "std": 42.0302,
+          "median": 24.641,
+          "p05": 6.4494,
+          "p95": 121.0976,
+          "min": 5.936,
+          "max": 142.632
+        },
+        "corner_norm": {
+          "n": 25,
+          "mean": 0.1364,
+          "std": 0.1427,
+          "median": 0.0827,
+          "p05": 0.0195,
+          "p95": 0.406,
+          "min": 0.0178,
+          "max": 0.4758
+        },
+        "projected_ar": {
+          "n": 25,
+          "mean": 1.4808,
+          "std": 0.1393,
+          "median": 1.5683,
+          "p05": 1.2265,
+          "p95": 1.5958,
+          "min": 1.0697,
+          "max": 1.6691
+        },
+        "extent_iou": {
+          "n": 25,
+          "mean": 0.7409,
+          "std": 0.1807,
+          "median": 0.8528,
+          "p05": 0.415,
+          "p95": 0.8955,
+          "min": 0.3064,
+          "max": 0.8971
+        },
+        "fg_coverage": {
+          "n": 25,
+          "mean": 0.7213,
+          "std": 0.1788,
+          "median": 0.7965,
+          "p05": 0.4025,
+          "p95": 0.8984,
+          "min": 0.2819,
+          "max": 0.8995
+        },
+        "fg_border": {
+          "n": 25,
+          "mean": 0.5001,
+          "std": 0.2285,
+          "median": 0.5096,
+          "p05": 0.1285,
+          "p95": 0.8085,
+          "min": 0.091,
+          "max": 0.812
+        },
+        "score": {
+          "n": 25,
+          "mean": 0.7381,
+          "std": 0.1642,
+          "median": 0.7731,
+          "p05": 0.4533,
+          "p95": 0.9238,
+          "min": 0.4432,
+          "max": 0.9251
+        },
+        "methods": {
+          "best_4edge_hull_huber": 3,
+          "best_refined_4edge_hull_huber": 7,
+          "best_refined_subpixel_4edge": 1,
+          "best_refined_subpixel_minAreaRect": 1,
+          "best_subpixel_4edge": 8,
+          "best_subpixel_approx": 1,
+          "best_subpixel_minAreaRect": 1,
+          "best_vp_4edge": 1,
+          "best_vp_minAreaRect": 2
+        }
+      },
+      "8006a": {
+        "n": 1,
+        "quality_ok_rate": 1.0,
+        "fallback_rate": 0.0,
+        "corner_px": {
+          "n": 1,
+          "mean": 4.038,
+          "std": 0.0,
+          "median": 4.038,
+          "p05": 4.038,
+          "p95": 4.038,
+          "min": 4.038,
+          "max": 4.038
+        },
+        "corner_norm": {
+          "n": 1,
+          "mean": 0.012,
+          "std": 0.0,
+          "median": 0.012,
+          "p05": 0.012,
+          "p95": 0.012,
+          "min": 0.012,
+          "max": 0.012
+        },
+        "projected_ar": {
+          "n": 1,
+          "mean": 1.5854,
+          "std": 0.0,
+          "median": 1.5854,
+          "p05": 1.5854,
+          "p95": 1.5854,
+          "min": 1.5854,
+          "max": 1.5854
+        },
+        "extent_iou": {
+          "n": 1,
+          "mean": 0.8993,
+          "std": 0.0,
+          "median": 0.8993,
+          "p05": 0.8993,
+          "p95": 0.8993,
+          "min": 0.8993,
+          "max": 0.8993
+        },
+        "fg_coverage": {
+          "n": 1,
+          "mean": 0.9068,
+          "std": 0.0,
+          "median": 0.9068,
+          "p05": 0.9068,
+          "p95": 0.9068,
+          "min": 0.9068,
+          "max": 0.9068
+        },
+        "fg_border": {
+          "n": 1,
+          "mean": 0.8123,
+          "std": 0.0,
+          "median": 0.8123,
+          "p05": 0.8123,
+          "p95": 0.8123,
+          "min": 0.8123,
+          "max": 0.8123
+        },
+        "score": {
+          "n": 1,
+          "mean": 0.9341,
+          "std": 0.0,
+          "median": 0.9341,
+          "p05": 0.9341,
+          "p95": 0.9341,
+          "min": 0.9341,
+          "max": 0.9341
+        },
+        "methods": {
+          "best_refined_4edge_hull_huber": 1
+        }
+      },
+      "8007a": {
+        "n": 24,
+        "quality_ok_rate": 0.9583,
+        "fallback_rate": 0.0833,
+        "corner_px": {
+          "n": 24,
+          "mean": 21.7814,
+          "std": 21.2235,
+          "median": 17.2235,
+          "p05": 4.864,
+          "p95": 37.8648,
+          "min": 4.662,
+          "max": 109.765
+        },
+        "corner_norm": {
+          "n": 24,
+          "mean": 0.0722,
+          "std": 0.072,
+          "median": 0.0548,
+          "p05": 0.0145,
+          "p95": 0.1325,
+          "min": 0.0139,
+          "max": 0.3675
+        },
+        "projected_ar": {
+          "n": 24,
+          "mean": 1.5514,
+          "std": 0.0828,
+          "median": 1.5889,
+          "p05": 1.3541,
+          "p95": 1.6106,
+          "min": 1.3308,
+          "max": 1.6124
+        },
+        "extent_iou": {
+          "n": 24,
+          "mean": 0.8411,
+          "std": 0.0921,
+          "median": 0.8801,
+          "p05": 0.69,
+          "p95": 0.9006,
+          "min": 0.5064,
+          "max": 0.9015
+        },
+        "fg_coverage": {
+          "n": 24,
+          "mean": 0.8186,
+          "std": 0.0868,
+          "median": 0.8336,
+          "p05": 0.7041,
+          "p95": 0.9021,
+          "min": 0.5188,
+          "max": 0.9044
+        },
+        "fg_border": {
+          "n": 24,
+          "mean": 0.5858,
+          "std": 0.1411,
+          "median": 0.5753,
+          "p05": 0.3586,
+          "p95": 0.7866,
+          "min": 0.3402,
+          "max": 0.7968
+        },
+        "score": {
+          "n": 24,
+          "mean": 0.8147,
+          "std": 0.1074,
+          "median": 0.8225,
+          "p05": 0.6779,
+          "p95": 0.9318,
+          "min": 0.4856,
+          "max": 0.9332
+        },
+        "methods": {
+          "best_4edge_hull_huber": 1,
+          "best_refined_4edge_hull_huber": 10,
+          "best_refined_subpixel_4edge": 1,
+          "best_subpixel_4edge": 8,
+          "best_subpixel_minAreaRect": 2,
+          "best_vp_4edge": 2
+        }
+      }
+    }
+  },
+  "_meta": {
+    "elapsed_sec": 201.8,
+    "limit": null,
+    "step": 3,
+    "pred": true,
+    "out_w": 480,
+    "out_h": 297
+  }
+}

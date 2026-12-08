@@ -1,0 +1,15 @@
+real frames: 1249 in 11.5s (9.2 ms/frame)
+conf gate: 5th percentile of val scenes = 0.0535 (n=146)
+
+== R3 summary ==
+synthetic_all: n=7477 median=1.188 px mean=2.691 good_rate=0.9782 AUROC=0.814 conf_med=0.0627
+synthetic_test: n=48 median=1.619 px mean=2.254 good_rate=1.0 AUROC=¡ª conf_med=0.0587
+real_all: n=1249 median=2.628 px mean=3.271 good_rate=0.9872 AUROC=0.655 conf_med=0.0821
+real_test: n=8 median=1.325 px mean=1.531 good_rate=1.0 AUROC=¡ª conf_med=0.0561
+synthetic_val: n=875 median=1.599 px mean=6.600 good_rate=0.9303 AUROC=0.759 conf_med=0.0602
+
+== comparison (median corner px, source=gt) ==
+synthetic_test: n=48 baseline=3.932 r2=3.865 r3=1.619
+synthetic_all_sampled: n=240 baseline=12.160 r2=8.662 r3=1.272
+real_r2_sample: n=422 baseline=20.069 r2=16.380 r3=2.610
+real_test: n=8 baseline=3.944 r2=4.110 r3=1.325

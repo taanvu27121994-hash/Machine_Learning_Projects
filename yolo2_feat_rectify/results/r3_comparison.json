@@ -1,0 +1,40 @@
+{
+ "synthetic_test": {
+  "n": 48,
+  "baseline_median": 3.932,
+  "r2_median": 3.8645,
+  "r3_median": 1.6185,
+  "baseline_mean": 5.117729166666667,
+  "r2_mean": 4.220520833333333,
+  "r3_mean": 2.2537083333333334
+ },
+ "synthetic_all_sampled": {
+  "n": 240,
+  "baseline_median": 12.16,
+  "r2_median": 8.6615,
+  "r3_median": 1.2719999999999998,
+  "baseline_mean": 15.066012500000001,
+  "r2_mean": 13.50375,
+  "r3_mean": 1.6573833333333334
+ },
+ "real_r2_sample": {
+  "n": 422,
+  "baseline_median": 20.069499999999998,
+  "r2_median": 16.380000000000003,
+  "r3_median": 2.6100000000000003,
+  "baseline_mean": 19.747336492890994,
+  "r2_mean": 18.128362559241705,
+  "r3_mean": 3.1376872037914687
+ },
+ "real_test": {
+  "n": 8,
+  "baseline_median": 3.9435000000000002,
+  "r2_median": 4.11,
+  "r3_median": 1.325,
+  "baseline_mean": 4.4971250000000005,
+  "r2_mean": 4.282500000000001,
+  "r3_mean": 1.5314999999999999
+ },
+ "synthetic_test_rows": 48,
+ "real_sample_rows": 422
+}

@@ -1,0 +1,10 @@
+{
+ "val_scenes": [
+  "8001a",
+  "8007a"
+ ],
+ "train": 1087,
+ "val": 145,
+ "test_trainable": 8,
+ "test_total": 8
+}

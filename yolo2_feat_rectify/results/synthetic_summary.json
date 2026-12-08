@@ -1,0 +1,404 @@
+{
+  "gt/baseline": {
+    "n": 240,
+    "quality_ok_rate": 0.8667,
+    "geom_valid_rate": 0.8667,
+    "corner_px": {
+      "n": 240,
+      "mean": 15.066,
+      "std": 10.6151,
+      "median": 12.16,
+      "p05": 3.6502,
+      "p95": 32.3462,
+      "min": 0.995,
+      "max": 42.421
+    },
+    "corner_norm": {
+      "n": 240,
+      "mean": 0.0526,
+      "std": 0.0395,
+      "median": 0.0379,
+      "p05": 0.0117,
+      "p95": 0.1199,
+      "min": 0.0028,
+      "max": 0.1522
+    },
+    "projected_ar": {
+      "n": 240,
+      "mean": 1.5831,
+      "std": 0.2138,
+      "median": 1.5899,
+      "p05": 1.1779,
+      "p95": 1.89,
+      "min": 1.0335,
+      "max": 2.2129
+    },
+    "extent_iou": {
+      "n": 240,
+      "mean": 0.8738,
+      "std": 0.0581,
+      "median": 0.8953,
+      "p05": 0.74,
+      "p95": 0.9317,
+      "min": 0.6761,
+      "max": 0.9366
+    },
+    "fg_coverage": {
+      "n": 240,
+      "mean": 0.8766,
+      "std": 0.0595,
+      "median": 0.9007,
+      "p05": 0.7464,
+      "p95": 0.9353,
+      "min": 0.6763,
+      "max": 0.9486
+    },
+    "fg_border": {
+      "n": 240,
+      "mean": 0.6568,
+      "std": 0.1753,
+      "median": 0.7042,
+      "p05": 0.2815,
+      "p95": 0.8577,
+      "min": 0.1518,
+      "max": 0.9006
+    },
+    "score": {
+      "n": 0
+    },
+    "methods": {
+      "4edge_hull_huber": 192,
+      "minAreaRect_hull_fallback": 48
+    },
+    "area_cv": {
+      "n": 38,
+      "mean": 0.0245,
+      "std": 0.0382,
+      "median": 0.0095,
+      "p05": 0.0017,
+      "p95": 0.106,
+      "min": 0.0013,
+      "max": 0.1767
+    },
+    "area_cv_mean": 0.0245,
+    "area_cv_groups": 38,
+    "quality_precision_good": 0.4856,
+    "quality_recall_good": 0.9902,
+    "auroc_good_by_score": null
+  },
+  "gt/r2": {
+    "n": 240,
+    "quality_ok_rate": 0.8583,
+    "geom_valid_rate": 0.8625,
+    "corner_px": {
+      "n": 240,
+      "mean": 13.5038,
+      "std": 11.2928,
+      "median": 8.6615,
+      "p05": 3.4407,
+      "p95": 35.3553,
+      "min": 0.289,
+      "max": 42.421
+    },
+    "corner_norm": {
+      "n": 240,
+      "mean": 0.0468,
+      "std": 0.0409,
+      "median": 0.0291,
+      "p05": 0.0112,
+      "p95": 0.1213,
+      "min": 0.0011,
+      "max": 0.1522
+    },
+    "projected_ar": {
+      "n": 240,
+      "mean": 1.5863,
+      "std": 0.1971,
+      "median": 1.5907,
+      "p05": 1.2231,
+      "p95": 1.8865,
+      "min": 1.02,
+      "max": 2.0096
+    },
+    "extent_iou": {
+      "n": 240,
+      "mean": 0.8929,
+      "std": 0.0395,
+      "median": 0.9038,
+      "p05": 0.8241,
+      "p95": 0.9325,
+      "min": 0.6823,
+      "max": 0.9381
+    },
+    "fg_coverage": {
+      "n": 240,
+      "mean": 0.8939,
+      "std": 0.0438,
+      "median": 0.9065,
+      "p05": 0.8193,
+      "p95": 0.9366,
+      "min": 0.6789,
+      "max": 0.9486
+    },
+    "fg_border": {
+      "n": 240,
+      "mean": 0.7445,
+      "std": 0.1183,
+      "median": 0.7638,
+      "p05": 0.5899,
+      "p95": 0.8769,
+      "min": 0.1518,
+      "max": 0.9415
+    },
+    "score": {
+      "n": 240,
+      "mean": 0.8773,
+      "std": 0.0524,
+      "median": 0.8824,
+      "p05": 0.8095,
+      "p95": 0.9319,
+      "min": 0.5716,
+      "max": 0.9474
+    },
+    "methods": {
+      "best_4edge_hull_huber": 62,
+      "best_approx_approxPolyDP_0.008": 2,
+      "best_minAreaRect_hull_fallback": 6,
+      "best_refined_4edge_hull_huber": 79,
+      "best_refined_approx_approxPolyDP_0.008": 2,
+      "best_refined_minAreaRect_hull_fallback": 1,
+      "best_refined_vp_4edge": 1,
+      "best_refined_vp_approx": 2,
+      "best_subpixel_4edge": 61,
+      "best_subpixel_approx": 8,
+      "best_subpixel_minAreaRect": 8,
+      "best_vp_4edge": 4,
+      "best_vp_approx": 3,
+      "best_vp_minAreaRect": 1
+    },
+    "area_cv": {
+      "n": 37,
+      "mean": 0.0182,
+      "std": 0.0397,
+      "median": 0.0043,
+      "p05": 0.0014,
+      "p95": 0.1296,
+      "min": 0.0012,
+      "max": 0.1763
+    },
+    "area_cv_mean": 0.0182,
+    "area_cv_groups": 37,
+    "quality_precision_good": 0.4903,
+    "quality_recall_good": 0.8145,
+    "auroc_good_by_score": 0.8724276974416018
+  },
+  "pred/baseline": {
+    "n": 240,
+    "quality_ok_rate": 0.6792,
+    "geom_valid_rate": 0.6792,
+    "corner_px": {
+      "n": 184,
+      "mean": 32.3389,
+      "std": 42.4317,
+      "median": 11.5955,
+      "p05": 2.6496,
+      "p95": 127.6632,
+      "min": 1.492,
+      "max": 168.169
+    },
+    "corner_norm": {
+      "n": 184,
+      "mean": 0.1111,
+      "std": 0.148,
+      "median": 0.037,
+      "p05": 0.0091,
+      "p95": 0.4502,
+      "min": 0.0049,
+      "max": 0.5025
+    },
+    "projected_ar": {
+      "n": 184,
+      "mean": 1.596,
+      "std": 0.2061,
+      "median": 1.5819,
+      "p05": 1.2308,
+      "p95": 1.9027,
+      "min": 1.0403,
+      "max": 2.2129
+    },
+    "extent_iou": {
+      "n": 184,
+      "mean": 0.7384,
+      "std": 0.1731,
+      "median": 0.8015,
+      "p05": 0.4133,
+      "p95": 0.9267,
+      "min": 0.2728,
+      "max": 0.9539
+    },
+    "fg_coverage": {
+      "n": 184,
+      "mean": 0.7442,
+      "std": 0.1772,
+      "median": 0.8145,
+      "p05": 0.4222,
+      "p95": 0.928,
+      "min": 0.2744,
+      "max": 0.9575
+    },
+    "fg_border": {
+      "n": 184,
+      "mean": 0.4901,
+      "std": 0.1926,
+      "median": 0.5349,
+      "p05": 0.1633,
+      "p95": 0.7408,
+      "min": 0.0982,
+      "max": 0.7722
+    },
+    "score": {
+      "n": 0
+    },
+    "methods": {
+      "4edge_hull_huber": 140,
+      "minAreaRect_hull_fallback": 44,
+      "no_tray_pixels": 9,
+      "tray_too_small": 47
+    },
+    "area_cv": {
+      "n": 31,
+      "mean": 0.2164,
+      "std": 0.1485,
+      "median": 0.1454,
+      "p05": 0.0649,
+      "p95": 0.5136,
+      "min": 0.0538,
+      "max": 0.5977
+    },
+    "area_cv_mean": 0.2164,
+    "area_cv_groups": 31,
+    "quality_precision_good": 0.4663,
+    "quality_recall_good": 1.0,
+    "auroc_good_by_score": null
+  },
+  "pred/r2": {
+    "n": 240,
+    "quality_ok_rate": 0.6083,
+    "geom_valid_rate": 0.8,
+    "corner_px": {
+      "n": 227,
+      "mean": 35.036,
+      "std": 42.6845,
+      "median": 13.813,
+      "p05": 3.378,
+      "p95": 134.4491,
+      "min": 2.452,
+      "max": 187.524
+    },
+    "corner_norm": {
+      "n": 227,
+      "mean": 0.1228,
+      "std": 0.1509,
+      "median": 0.0419,
+      "p05": 0.0111,
+      "p95": 0.4721,
+      "min": 0.008,
+      "max": 0.554
+    },
+    "projected_ar": {
+      "n": 227,
+      "mean": 1.6226,
+      "std": 0.3281,
+      "median": 1.5952,
+      "p05": 1.2398,
+      "p95": 1.8958,
+      "min": 1.0033,
+      "max": 4.5882
+    },
+    "extent_iou": {
+      "n": 227,
+      "mean": 0.623,
+      "std": 0.2635,
+      "median": 0.6894,
+      "p05": 0.113,
+      "p95": 0.9136,
+      "min": 0.017,
+      "max": 0.9539
+    },
+    "fg_coverage": {
+      "n": 227,
+      "mean": 0.6285,
+      "std": 0.266,
+      "median": 0.7015,
+      "p05": 0.1032,
+      "p95": 0.9167,
+      "min": 0.01,
+      "max": 0.9575
+    },
+    "fg_border": {
+      "n": 227,
+      "mean": 0.3097,
+      "std": 0.2338,
+      "median": 0.2398,
+      "p05": 0.036,
+      "p95": 0.7375,
+      "min": 0.0086,
+      "max": 0.8036
+    },
+    "score": {
+      "n": 227,
+      "mean": 0.7552,
+      "std": 0.1642,
+      "median": 0.8163,
+      "p05": 0.4056,
+      "p95": 0.927,
+      "min": 0.2472,
+      "max": 0.941
+    },
+    "methods": {
+      "best_4edge_hull_huber": 20,
+      "best_approx_approxPolyDP_0.05": 1,
+      "best_approx_extent_approxPolyDP_0.008": 1,
+      "best_minAreaRect_extent": 7,
+      "best_minAreaRect_tray": 3,
+      "best_refined_4edge_hull_huber": 26,
+      "best_refined_minAreaRect_hull_fallback": 6,
+      "best_refined_minAreaRect_tray": 2,
+      "best_refined_subpixel_4edge": 7,
+      "best_refined_subpixel_approx": 1,
+      "best_refined_subpixel_minAreaRect": 9,
+      "best_refined_vp_approx": 2,
+      "best_refined_vp_minAreaRect": 8,
+      "best_subpixel_4edge": 79,
+      "best_subpixel_approx": 3,
+      "best_subpixel_minAreaRect": 30,
+      "best_vp_4edge": 10,
+      "best_vp_approx": 1,
+      "best_vp_minAreaRect": 11,
+      "no_candidate": 13
+    },
+    "area_cv": {
+      "n": 25,
+      "mean": 0.1856,
+      "std": 0.0833,
+      "median": 0.1696,
+      "p05": 0.0906,
+      "p95": 0.348,
+      "min": 0.0497,
+      "max": 0.3579
+    },
+    "area_cv_mean": 0.1856,
+    "area_cv_groups": 25,
+    "quality_precision_good": 0.5548,
+    "quality_recall_good": 0.9,
+    "auroc_good_by_score": 0.8858475263584753
+  },
+  "_meta": {
+    "elapsed_sec": 117.1,
+    "views": 6,
+    "out_w": 480,
+    "out_h": 297,
+    "train_step": 40,
+    "pred": true
+  }
+}

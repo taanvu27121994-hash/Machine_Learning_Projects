@@ -1,0 +1,7 @@
+# Training environment (recreate with pip install torch torchvision)
+.venv/
+# Python caches
+__pycache__/
+*.pyc
+# Same weights as best.pt, kept locally only
+checkpoints/r3/last.pt
